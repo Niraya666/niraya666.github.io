@@ -11,8 +11,15 @@
     </image>
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 29 Oct 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0800</lastBuildDate>
     <atom:link href="https://niraya666.github.io/tags/%E6%9C%88%E5%88%8A/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2026-11 月刊</title>
+      <link>https://niraya666.github.io/monthly/2026-11-monthly/</link>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0800</pubDate>
+      <guid>https://niraya666.github.io/monthly/2026-11-monthly/</guid>
+      <description>本期关注 Claude Fable 5.2、Gemini 4、MiniMax H3-Image 和 Inkling 2 Mini，选读四篇关于 Agent 记忆与上下文管理的论文，并收录开源项目、阅读摘录和 11 月歌单。</description>
+    </item>
     <item>
       <title>2026-10 月刊</title>
       <link>https://niraya666.github.io/monthly/2026-10-monthly/</link>

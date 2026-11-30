@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="zh-cn" dir="auto">
+
+<head><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="index, follow">
+<title>2026-11 月刊 | LZY Blog</title>
+<meta name="keywords" content="月刊">
+<meta name="description" content="本期关注 Claude Fable 5.2、Gemini 4、MiniMax H3-Image 和 Inkling 2 Mini，选读四篇关于 Agent 记忆与上下文管理的论文，并收录开源项目、阅读摘录和 11 月歌单。">
+<meta name="author" content="LZY">
+<link rel="canonical" href="https://niraya666.github.io/monthly/2026-11-monthly/">
+<meta name="google-site-verification" content="M1YUxY_qHBmACigKjjJbDVeIPpRzBmrbklcOs1NvowQ">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.b609c58d5c11bb90b1a54e04005d74ad1ddf22165eb79f5533967e57df9c3b50.css" integrity="sha256-tgnFjVwRu5CxpU4EAF10rR3fIhZet59VM5Z&#43;V9&#43;cO1A=" rel="preload stylesheet" as="style">
+<link rel="icon" href="https://niraya666.github.io/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="https://niraya666.github.io/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://niraya666.github.io/favicon-32x32.png">
+<link rel="apple-touch-icon" href="https://niraya666.github.io/apple-touch-icon.png">
+<link rel="mask-icon" href="https://niraya666.github.io/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" hreflang="zh-cn" href="https://niraya666.github.io/monthly/2026-11-monthly/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+    <style>
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --theme: rgb(29, 30, 32);
+                --entry: rgb(46, 46, 51);
+                --primary: rgb(218, 218, 219);
+                --secondary: rgb(155, 156, 157);
+                --tertiary: rgb(65, 66, 68);
+                --content: rgb(196, 196, 197);
+                --code-block-bg: rgb(46, 46, 51);
+                --code-bg: rgb(55, 56, 62);
+                --border: rgb(51, 51, 51);
+            }
+
+            .list {
+                background: var(--theme);
+            }
+
+            .list:not(.dark)::-webkit-scrollbar-track {
+                background: 0 0;
+            }
+
+            .list:not(.dark)::-webkit-scrollbar-thumb {
+                border-color: var(--theme);
+            }
+        }
+
+    </style>
+</noscript>
+
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-9KEC0300HT"></script>
+      <script>
+        var doNotTrack = false;
+        if ( false ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-9KEC0300HT');
+        }
+      </script><meta property="og:title" content="2026-11 月刊" />
+<meta property="og:description" content="本期关注 Claude Fable 5.2、Gemini 4、MiniMax H3-Image 和 Inkling 2 Mini，选读四篇关于 Agent 记忆与上下文管理的论文，并收录开源项目、阅读摘录和 11 月歌单。" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://niraya666.github.io/monthly/2026-11-monthly/" />
+<meta property="og:image" content="https://niraya666.github.io/img/monthly/2026/2026-11-cover.png" /><meta property="article:section" content="monthly" />
+<meta property="article:published_time" content="2026-11-28T00:00:00+08:00" />
+<meta property="article:modified_time" content="2026-11-28T00:00:00+08:00" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://niraya666.github.io/img/monthly/2026/2026-11-cover.png" />
+<meta name="twitter:title" content="2026-11 月刊"/>
+<meta name="twitter:description" content="本期关注 Claude Fable 5.2、Gemini 4、MiniMax H3-Image 和 Inkling 2 Mini，选读四篇关于 Agent 记忆与上下文管理的论文，并收录开源项目、阅读摘录和 11 月歌单。"/>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position":  1 ,
+      "name": "Monthlies",
+      "item": "https://niraya666.github.io/monthly/"
+    }, 
+    {
+      "@type": "ListItem",
+      "position":  2 ,
+      "name": "2026-11 月刊",
+      "item": "https://niraya666.github.io/monthly/2026-11-monthly/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "2026-11 月刊",
+  "name": "2026-11 月刊",
+  "description": "本期关注 Claude Fable 5.2、Gemini 4、MiniMax H3-Image 和 Inkling 2 Mini，选读四篇关于 Agent 记忆与上下文管理的论文，并收录开源项目、阅读摘录和 11 月歌单。",
+  "keywords": [
+    "月刊"
+  ],
+  "articleBody": "值得关注的模型和新技术 Claude Fable 5.2: Anthropic 11 月 9 日发布的旗舰模型，提升了复杂编程、视觉推理和长程任务执行能力，可协调子 Agent 并验证结果。标准 API 的输入和输出单价均比 Fable 5.1 低 20%。\nGemini 4 Hydrogen: Google 11 月 12 日发布的低延迟多模态模型，支持 1M token 上下文，面向日常编程和多步 Agent 任务。Antigravity Orchestrator 可在同一会话中切换 Carbon 和 Hydrogen，也可由 Carbon 协调、Hydrogen 并行执行和验证。\nGemini 4 Neon: Google 11 月 18 日发布的多模态推理模型，兼顾复杂编程的推理深度和完成速度，可在同一个 1M token 上下文中处理表格、PDF、音频和视频。\nMiniMax H3-Image: MiniMax 11 月开放权重的 H3 系列图像模型，经蒸馏后只需 6 个采样步即可直接生成约 1600 万像素的图像，并支持最多 16 张参考图和图像编辑。\nInkling 2 Mini: Thinking Machines Lab 11 月 20 日以 Apache 2.0 许可发布的 26.4B 参数 MoE 模型。循环 Transformer 让 token 三次通过共享中间层，主要权重采用原生 NVFP4，模型占用约 20 GB 内存。\n值得关注的开源项目 T3 Code: 从桌面、网页或手机管理运行在自己电脑或服务器上的 Claude Code、Codex 等编码 Agent，可远程审批操作、为任务创建独立 Git worktree，并审阅代码差异。\nHallmark: 面向 Claude Code、Codex 和 Cursor 的网页设计 Skill，提供设计主题和开放授权照片，还能在浏览器中检查对比度、键盘焦点和响应式布局。\nffmpeg-skill: 把剪切、加字幕、调整画幅和响度归一化等 FFmpeg 操作封装成支持 MCP 的本地工具，让编码 Agent 编辑视频并核验导出文件的时长、尺寸和音频。\nSolidCraft: 用纯 Rust 编写的开源参数化 3D CAD 工具，支持约束草图、编辑历史特征和导出 STEP 文件，Agent 可通过内置 MCP 服务操作模型。\nAG-UI: 连接 AI Agent 和前端应用的开放协议，以统一的事件格式传递流式消息、工具调用和状态更新，并支持人工确认，让不同 Agent 框架复用同一套前端接入方式。\n值得关注的研究和论文 Self-Improvement Memory Enables Continual Recursive Self-Improvement arXiv:2611.18856\n更换执行模型或任务集后，优化器如何判断 Agent harness 的哪些改动值得保留？Self-Improvement Memory（SIM）按问题记录历次改动的理由和验证结果，帮助优化器在新环境中接着改进原有 harness。优化过程固定执行模型的权重。\n优化器如何继承经验\n按问题组织记录：每个问题都附有诊断和历次尝试。每次尝试记录改动及理由、预期修复哪些任务、实际修复或漏掉哪些任务，以及对应的评测结果。改动入选后预测落空或出现退化，也会留下记录。 提案和筛选共用记录：提案者根据当前实现、失败轨迹和 SIM 提出候选改动，说明它要解决的问题。选择器结合实测结果、复杂度和回归风险，决定下一轮采用哪个版本。 切换环境后继续更新：各迁移组从同一份已优化的源 harness 出发，分别只继承 harness、额外继承根因诊断，或继承完整记忆并持续更新。各组都能收到目标阶段的常规反馈。优化集用于筛选候选，留出集用于报告结果。 §3 · 附录 C.3 迁移收益与适用边界\n在相同轮次和候选预算下，完整 SIM 的最终得分比只继承 harness 高。六组跨数据集实验高 2.43–4.35 分，四组从 Opus 5.5 换到 Gemini 3.8 Flash 的跨模型实验高 3.60–11.33 分。在 Terminal-Bench 2.1 → 4 的编码实验中，研究者从十次独立的源运行出发，将完整 SIM 与只继承 harness 逐一配对。完整 SIM 在十组配对中胜出九组，目标留出集 pass@1 平均高 2.36 个百分点（95% CI 1.05–3.68，p = 0.003）。 §4 · 表 3\n迁移未必带来更好的起点。在 FewShotAll 分类任务中，源 harness 在目标集上的起始得分为 72.92，低于种子 harness 的 75.72。优化结束后，只继承 harness 的一组得 74.12，从头优化的一组得 75.92，完整 SIM 得 77.92。这项结果来自单次实验，迁移也要求 harness 接口兼容。继承旧记录和追加新记录各自贡献了多少，仍需进一步检验。 表 5 · 局限\nDon’t Just Trust Your Memory: Evidence-Linked Memory Reduces Memory-Induced Degradation in LLM Agents arXiv:2611.14320\n从过往运行中提炼的经验可能漏掉适用条件，让 Agent 在原本能做对的任务上犯错。WikiTrace 为每条经验保留通往成败分析和完整操作轨迹的链接，Agent 可以在动手前查看证据，判断这条经验是否适用。\n从经验回查原始运行\n构建：从每次历史运行中独立提炼至多三条规则，记录建议和适用条件。库中分别存放原始轨迹、模型生成的成败分析和经验规则，通过链接串起三层。记忆库在测试前建好，测试期间保持冻结。 读取：Agent 一开始能看到全部经验和三次相似运行的链接。遇到细节不足、经验冲突、规则来自失败运行或当前操作失败时，可以打开只读记录，对照历史与当前状态再决定如何行动。 §3 · 附录 B 回查证据能减少多少错误\n论文用 Pi 和 DeepSeek-V4-Flash 在五个基准的八个测试套件上评估，每种设置运行三次。结果按各套件原有指标计分，再等权平均。WikiTrace 得 90.2，只提供相同经验正文的 Insights Only 得 87.0，无记忆组得 79.5。作者以三次无记忆运行中至少两次成功的任务为参照，这些任务在加入记忆后的失败率由 Insights Only 的 6.5% 降至 WikiTrace 的 4.5%。WikiTrace 的平均单题测试成本为 Insights Only 的 1.17 倍。 表 1 · 图 5 · §5.4\n在 PlanCraft 的一个任务里，只读经验的 Agent 误把合成按钮的预览当成已完成的合成，取走按钮后耗掉木板，进而判定任务无法完成。WikiTrace 发现经验相互冲突，回查成功和失败的轨迹后确认继续加木板会更新预览，最终合成了金合欢木半砖。实验测量的是来源标记、原始记录和查证提示的联合效果。所有规则都进入初始上下文，记忆库扩大后如何筛选规则仍是个问题。 §4.1 · 图 11\nYou don’t need long context arXiv:2611.05306\n长流程任务会积累大量操作记录，长文问答也可能提供远多于当前步骤所需的材料。论文把文件、工具状态和工作产物留在外部环境，让模型通过进度摘要接续任务，并按需读取材料，再测量通过率和推理开销如何变化。\n三种上下文管理策略\nFull-History Accumulation（FHA）：在同一会话保留全部动作和观察，作为基线。 End-of-Conversation Compaction（EoCC）：上下文达到阈值时，用窗口预留的空间生成进度摘要。新会话保留原任务，并用摘要里的已验证事实、文件路径、改动和下一步在同一环境继续执行。 Single-Action Compaction（SAC）：做完一次工具操作就更新摘要并开启新会话。模型据此恢复进度，必要时按路径查证或重新读取工具输出。 §2.4 · 图 3 · 附录 A 每次操作后压缩上下文的效果\n研究者记录每项任务中单次模型调用的最大上下文长度，再取各任务的中位数。FHA 与 SAC 使用相同的外部环境，文件等工作产物可持续更新。 表 2\n模型与基准 通过率（FHA → SAC） 峰值中位数（FHA → SAC） Claude Opus 4.5 · SWE-bench Verified 70.0% → 70.2% 32K → 8K Claude Opus 4.5 · Terminal-Bench 2.1 47.2% → 51.8% 27K → 9K GPT-5.6 Sol · SWE-bench Verified 84.4% → 82.4% 18K → 7K GPT-5.6 Sol · Terminal-Bench 2.1 87.6% → 84.3% 17K → 8K 对每组模型与基准，研究者还从多档阈值中选出表现最好的 EoCC 设置。表中四组 SAC 的通过率都低于这项对照。窗口过小也可能让模型反复压缩上下文，难以推进任务。Qwen3-Coder-Next 在 16K 窗口、12K 压缩阈值下，SWE-bench Verified 的通过率从 53.0% 降到 3.6%，而 Terminal-Bench 在同一设置下略有提升。 表 2 · 附录 D\n按需读文档与推理成本\n长文实验让 Agent 搜索原文件，再按范围读取。两款模型在本次 NIAH 评测中都达到 100%，期间均未触发压缩，因此这组结果主要反映按需读取的效果。 §4 · 表 14\n在同一套 H100 硬件上自托管 Qwen3-Coder-Next 时，将配置窗口从 256K 缩到 16K，持续解码吞吐为原来的 7 倍。按标准 API 费率计费时，缓存命中和生成进度摘要也会影响账单，部分压缩设置的费用反而更高。 图 4 · 附录 B · 附录 C\nCan LLM Agents Organize Their Own Memory? arXiv:2611.11929\nSoMem 让 Agent 把长期互动整理成可修订的 Markdown 主题笔记。模型决定如何归并和更新事实，运行时维护原文、引用和索引的一致性。作答时，Agent 可以顺着引用核对原始记录。\n记忆如何写入、校验和读取\n写入：新互动原样追加到 Source。Writer 根据新信息创建、改写、合并或移动 Topic 段落。每段有稳定的 ID，关键陈述附有事件时间和原文引用，长期偏好或常设要求可放入容量有限的 Core。 校验：修改先暂存。运行时确认原始记录仍完整、日期和路径有效、引用可以解析，再提交修改，并根据段落的时间和链接生成 Timeline、Graph 与 Recent 等视图。 读取：Reader 可用关键词或向量搜索找到主题文档，按行读取命中段落，再顺着引用核对原始互动。更换 Reader 模型后也能沿用同一份记忆。 §2 · 附录 A · 表 6 主题组织和原始证据各自有什么用\n主实验用 GPT-6 Luna 建库和作答，由 GPT-4o-mini 判分。 附录 B\n长期记忆基准 最强对照 SoMem LoCoMo 准确率 E-mem 86.30% 88.96% BEAM-100K 平均 nugget 得分 Full Context 50.92% 54.02% LongMemEval-S 准确率 LightMem 74.50% 76.50% LoCoMo 的消融实验固定同一份记忆和 Reader，只调整查询时能访问的内容。完整配置得 88.96%，屏蔽 Source 后得 80.32%，只开放 Source 时得 86.04%，说明主题组织与原文访问可以互补。单独屏蔽 Recent、Timeline 或 Graph 时，分差的配对置信区间都跨零。去掉组件后重新建库的效果仍未评估。 表 5 · 表 9\n运行时能检查引用是否可读。摘要是否忠实于原文、事件改期后哪条记录仍然有效，则要由模型结合证据判断。评测主要考察历史对话问答，各方法的查询预算也未统一。按作者对 LoCoMo 的估算，采用统一费率且不计缓存折扣时，SoMem 建库加查询约 230 美元，Mem0 约 7 美元。 §6 · 附录 D.2\n推荐内容 实用工具 zlib: Z-Library 的开源命令行客户端，可按语言和格式筛选书目、编辑电子书元数据、发送到 Kindle 或导入微信读书，也提供 MCP 和 Claude Code、Codex 插件。\nHermit CRM: 面向独立经营者和自由职业者的本地 CRM，把公司、联系人、销售进度和往来记录存成 Markdown，用 Git 管理历史，可通过浏览器、CLI 或 MCP 操作。\nStemDeck: 用 Demucs 在本地把歌曲拆成人声、鼓、贝斯、吉他和钢琴等声部，支持单独试听、循环、保调慢放和分轨移调，方便练习、扒谱和混音。\nagent-desktop: Vercel Labs 为 AI Agent 开发的桌面自动化 CLI，把 macOS、Windows 和 Linux 应用的无障碍树转成带元素引用的 JSON，让 Agent 能定位控件、点击或输入，再读取界面确认结果。\n互动体验 Worker 755: 一款角色反转的浏览器游戏。大语言模型当经理，玩家当它的子 Agent，在模拟终端完成任务，按经理的反馈返工，最后收到一份由 AI 写的绩效评估。\n深度文章 Organizing Intelligence Alex Imas、Andrew Koh 和 Shane Legg 用一个经济模型讨论 AI 如何改变企业规模和工资。AI 更擅长完成任务时，企业可能变小。AI 更擅长协调大规模协作时，市场则可能向少数大型 AI 密集型企业集中。企业调整规模和人员构成后，工资的变化方向甚至可能与组织结构固定时相反。\nWhen AI is more capable than the average human, organizations of complementary humans can nonetheless outperform AI.\nBuilding always-on agents Anthropic 的 William Hu 拆解了常驻 Agent 如何按需运行。事件或定时任务唤醒 Agent，处理完成后，Agent 将状态写回持久存储。文章还介绍了如何在审批前保存进度、收到答复后恢复执行，以及何时该通知用户。\nThe surrounding architecture of an always-on agent has five core primitives: an event inbox, timers, memory, permissions, and an outbox.\nOpenAI 如何保障 OpenClaw 等持久运行的智能体的安全 OpenAI 以内部 OpenClaw 部署为例，介绍如何隔离控制平面和 Agent 的执行环境，并结合沙盒、自动审查和审计日志约束常驻 Agent。为每个 Agent 分配独立身份，运维人员就能区分它与用户发起的动作，并在需要时停用其推理权限。\n我们需要将可信的确定性逻辑与不可信的 LLM 执行过程隔离开来。\n影音记录 精选歌单 2026-11 精选歌单：15 首，约 70 分钟。\n书\u0026阅读摘录 The components of agent memory Memory is, occasionally, a prediction.\nFor stronger models, giving them freedom to judge salience was more effective than setting fixed rules in advance, and those rules could end up weakening performance.\nThe transcript gave Claude a ground truth to validate its memory against.\nDreaming gives Claude an opportunity to look backward and use compute to organize its memory, correct mistakes, and maintain representations that allow future sessions to access memory more readily.\n浏览器操控的苦涩教训 代码天然能够表达循环、判断、异常捕获与工具串联。\n一旦模型能用代码观察、操作和验证一个环境，它就可以把整个浏览器交互当成一个纯粹的编程问题来解决。\n有没有可能，模型根本就不需要这些脚手架，提供详细的工具反而可能限制了模型的发挥？\n这一年多下来，我们设计过很多工具，也推翻过很多方案，积累了很多经验。 但当模型的 Coding 能力提升后，我们原来所积累的工程经验与复杂设计，在几天之间被大语言模型的智能通过另外一条路线击垮。\nSuper-agent 设计探索：迈向更自主的 Agent 系统 一个人通常只能同时跟进 3 到 5 个活跃 Session。在这种设计下，单任务的上限取决于模型能力，多任务的上限取决于人的注意力。\n**高效：**交互响应迅速，同时能并行、高质量地完成多个复杂任务。\n**主动：**无需等待用户逐条下达指令，能持续观察环境事件并主动推进值得处理的事项，不需要介入时则保持安静。\n**持久：**始终在线、直接接入用户真实的工作环境，并在长期运行中遇到异常时自动恢复\n[大模型 67] Ai研发组织体系如何腐化 最终组织甚至会产生一种非常诡异的现象：所有人好像都在努力工作，讲的也是真话，但最终产出是假的\n信息失真发生在“向上汇报”，目标失真发生在“向下分解”\n一套好的汇报系统，汇报不要搞得像各组成果展示，而只要有核心人员能充分讨论细节，能发现其中的卡点，找到行动路径\n要让大家感受到，汇报坏消息切实能带来进步\n模型一代 比如，工厂管理者将无人车间称作对流水线的工人的解放，戴锦华质问道，“请问你把他们解放到哪里去了？”\n上课无非是为了知识或者绩点，这些翘掉的课在知识上“没有用”，AI的迭代速度已经超过了课程更新的速度；从绩点上看，用AI自学甚至比认认真真上课效率更高，能获得更高的绩点。\n老师似乎不再是获得知识必须经过的中介\nAI加速了旧制度的瓦解，可新的标准却还没有诞生，年轻的博士生们也进退两难\n后 AI 时代最重要的问题 智力在历史上第一次脱离肉身，从劳动要素变成了资本要素。\nAI带来的内容供给繁荣，不仅不会削弱这种头部通吃，反而会加剧它。\n热闹是空前的，但新人想靠一部部作品熬成下一个被记住的名字，哪怕从概率意义上简单算算，也已经难上了一千倍、一万倍。\n创作工具确实平权了，但分发入口没有平权，算力分配没有平权，分钱的方式更没有平权。\n",
+  "wordCount" : "5361",
+  "inLanguage": "zh-cn",
+  "image":"https://niraya666.github.io/img/monthly/2026/2026-11-cover.png","datePublished": "2026-11-28T00:00:00+08:00",
+  "dateModified": "2026-11-28T00:00:00+08:00",
+  "author":{
+    "@type": "Person",
+    "name": "LZY"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://niraya666.github.io/monthly/2026-11-monthly/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "LZY Blog",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://niraya666.github.io/favicon.ico"
+    }
+  }
+}
+</script>
+</head>
+
+<body class="" id="top">
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.body.classList.add('dark');
+    } else if (localStorage.getItem("pref-theme") === "light") {
+        document.body.classList.remove('dark')
+    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.body.classList.add('dark');
+    }
+
+</script>
+
+<header class="header">
+    <nav class="nav">
+        <div class="logo">
+            <a href="https://niraya666.github.io/" accesskey="h" title="LZY Blog (Alt + H)">LZY Blog</a>
+            <div class="logo-switches">
+                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
+                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+                <ul class="lang-switch"><li>|</li>
+                    <li>
+                        <a href="https://niraya666.github.io/en/" title="English"
+                            aria-label="English">English</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <ul id="menu">
+            <li>
+                <a href="https://niraya666.github.io/posts/" title="AI">
+                    <span>AI</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://niraya666.github.io/archives" title="Archive">
+                    <span>Archive</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://niraya666.github.io/search/" title="Search (Alt &#43; /)" accesskey=/>
+                    <span>Search</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://niraya666.github.io/tags/" title="Tags">
+                    <span>Tags</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://niraya666.github.io/monthly/" title="月刊">
+                    <span>月刊</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://niraya666.github.io/travel/" title="游记">
+                    <span>游记</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://niraya666.github.io/travel-map/" title="足迹">
+                    <span>足迹</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://niraya666.github.io/musik/" title="Musik!">
+                    <span>Musik!</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://niraya666.github.io/essay/" title="杂文">
+                    <span>杂文</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://niraya666.github.io/about/" title="About">
+                    <span>About</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main class="main">
+
+<article class="post-single">
+  <header class="post-header">
+    <div class="breadcrumbs"><a href="https://niraya666.github.io/">Home</a>&nbsp;»&nbsp;<a href="https://niraya666.github.io/monthly/">Monthlies</a></div>
+    <h1 class="post-title entry-hint-parent">
+      2026-11 月刊
+    </h1>
+    <div class="post-description">
+      本期关注 Claude Fable 5.2、Gemini 4、MiniMax H3-Image 和 Inkling 2 Mini，选读四篇关于 Agent 记忆与上下文管理的论文，并收录开源项目、阅读摘录和 11 月歌单。
+    </div>
+    <div class="post-meta"><span title='2026-11-28 00:00:00 +0800 +08'>November 28, 2026</span>&nbsp;·&nbsp;11 min&nbsp;·&nbsp;LZY
+
+</div>
+  </header> 
+<figure class="entry-cover"><a href="https://niraya666.github.io/img/monthly/2026/2026-11-cover.png" target="_blank"
+            rel="noopener noreferrer"><img loading="eager" src="https://niraya666.github.io/img/monthly/2026/2026-11-cover.png" alt="夕阳穿过云层，照亮上海陆家嘴天际线"></a>
+        
+</figure><div class="toc">
+    <details >
+        <summary accesskey="c" title="(Alt + C)">
+            <span class="details">Table of Contents</span>
+        </summary>
+
+        <div class="inner"><ul>
+                <li>
+                    <a href="#%e5%80%bc%e5%be%97%e5%85%b3%e6%b3%a8%e7%9a%84%e6%a8%a1%e5%9e%8b%e5%92%8c%e6%96%b0%e6%8a%80%e6%9c%af" aria-label="值得关注的模型和新技术">值得关注的模型和新技术</a></li>
+                <li>
+                    <a href="#%e5%80%bc%e5%be%97%e5%85%b3%e6%b3%a8%e7%9a%84%e5%bc%80%e6%ba%90%e9%a1%b9%e7%9b%ae" aria-label="值得关注的开源项目">值得关注的开源项目</a></li>
+                <li>
+                    <a href="#%e5%80%bc%e5%be%97%e5%85%b3%e6%b3%a8%e7%9a%84%e7%a0%94%e7%a9%b6%e5%92%8c%e8%ae%ba%e6%96%87" aria-label="值得关注的研究和论文">值得关注的研究和论文</a><ul>
+                        
+                <li>
+                    <a href="#self-improvement-memory-enables-continual-recursive-self-improvement" aria-label="Self-Improvement Memory Enables Continual Recursive Self-Improvement">Self-Improvement Memory Enables Continual Recursive Self-Improvement</a></li>
+                <li>
+                    <a href="#dont-just-trust-your-memory-evidence-linked-memory-reduces-memory-induced-degradation-in-llm-agents" aria-label="Don’t Just Trust Your Memory: Evidence-Linked Memory Reduces Memory-Induced Degradation in LLM Agents">Don’t Just Trust Your Memory: Evidence-Linked Memory Reduces Memory-Induced Degradation in LLM Agents</a></li>
+                <li>
+                    <a href="#you-dont-need-long-context" aria-label="You don’t need long context">You don’t need long context</a></li>
+                <li>
+                    <a href="#can-llm-agents-organize-their-own-memory" aria-label="Can LLM Agents Organize Their Own Memory?">Can LLM Agents Organize Their Own Memory?</a></li></ul>
+                </li>
+                <li>
+                    <a href="#%e6%8e%a8%e8%8d%90%e5%86%85%e5%ae%b9" aria-label="推荐内容">推荐内容</a><ul>
+                        
+                <li>
+                    <a href="#%e5%ae%9e%e7%94%a8%e5%b7%a5%e5%85%b7" aria-label="实用工具">实用工具</a></li>
+                <li>
+                    <a href="#%e4%ba%92%e5%8a%a8%e4%bd%93%e9%aa%8c" aria-label="互动体验">互动体验</a></li>
+                <li>
+                    <a href="#%e6%b7%b1%e5%ba%a6%e6%96%87%e7%ab%a0" aria-label="深度文章">深度文章</a><ul>
+                        
+                <li>
+                    <a href="#organizing-intelligencehttpsarxivorgabs261105417" aria-label="Organizing Intelligence">Organizing Intelligence</a></li>
+                <li>
+                    <a href="#building-always-on-agentshttpsclaudecomresourcesarticlesbuilding-always-on-agents" aria-label="Building always-on agents">Building always-on agents</a></li>
+                <li>
+                    <a href="#openai-%e5%a6%82%e4%bd%95%e4%bf%9d%e9%9a%9c-openclaw-%e7%ad%89%e6%8c%81%e4%b9%85%e8%bf%90%e8%a1%8c%e7%9a%84%e6%99%ba%e8%83%bd%e4%bd%93%e7%9a%84%e5%ae%89%e5%85%a8httpsdevelopersopenaicomzh-hansblogsecuring-persistent-agents-like-openclaw-at-openai" aria-label="OpenAI 如何保障 OpenClaw 等持久运行的智能体的安全">OpenAI 如何保障 OpenClaw 等持久运行的智能体的安全</a></li></ul>
+                </li></ul>
+                </li>
+                <li>
+                    <a href="#%e5%bd%b1%e9%9f%b3%e8%ae%b0%e5%bd%95" aria-label="影音记录">影音记录</a><ul>
+                        
+                <li>
+                    <a href="#%e7%b2%be%e9%80%89%e6%ad%8c%e5%8d%95" aria-label="精选歌单">精选歌单</a></li></ul>
+                </li>
+                <li>
+                    <a href="#%e4%b9%a6%e9%98%85%e8%af%bb%e6%91%98%e5%bd%95" aria-label="书&amp;阅读摘录">书&amp;阅读摘录</a><ul>
+                        
+                <li>
+                    <a href="#the-components-of-agent-memoryhttpswwwanthropiccomresearchcomponents-of-agent-memory" aria-label="The components of agent memory">The components of agent memory</a></li>
+                <li>
+                    <a href="#%e6%b5%8f%e8%a7%88%e5%99%a8%e6%93%8d%e6%8e%a7%e7%9a%84%e8%8b%a6%e6%b6%a9%e6%95%99%e8%ae%adhttpswwwliaocaoxuezhecomarticlethe-bitter-lesson-of-browser-use" aria-label="浏览器操控的苦涩教训">浏览器操控的苦涩教训</a></li>
+                <li>
+                    <a href="#super-agent-%e8%ae%be%e8%ae%a1%e6%8e%a2%e7%b4%a2%e8%bf%88%e5%90%91%e6%9b%b4%e8%87%aa%e4%b8%bb%e7%9a%84-agent-%e7%b3%bb%e7%bb%9fhttpsmpweixinqqcomszos7glrewphfcjengxxcdg" aria-label="Super-agent 设计探索：迈向更自主的 Agent 系统">Super-agent 设计探索：迈向更自主的 Agent 系统</a></li>
+                <li>
+                    <a href="#%e5%a4%a7%e6%a8%a1%e5%9e%8b-67-ai%e7%a0%94%e5%8f%91%e7%bb%84%e7%bb%87%e4%bd%93%e7%b3%bb%e5%a6%82%e4%bd%95%e8%85%90%e5%8c%96httpszhuanlanzhihucomp2089733945625666587" aria-label="[大模型 67] Ai研发组织体系如何腐化">[大模型 67] Ai研发组织体系如何腐化</a></li>
+                <li>
+                    <a href="#%e6%a8%a1%e5%9e%8b%e4%b8%80%e4%bb%a3httpsmpweixinqqcomsznh_iobh8qyllmcelcqruw" aria-label="模型一代">模型一代</a></li>
+                <li>
+                    <a href="#%e5%90%8e-ai-%e6%97%b6%e4%bb%a3%e6%9c%80%e9%87%8d%e8%a6%81%e7%9a%84%e9%97%ae%e9%a2%98httpsmpweixinqqcomscx4glqrtxpibuv6miaa-9w" aria-label="后 AI 时代最重要的问题">后 AI 时代最重要的问题</a>
+                </li>
+            </ul>
+            </li>
+            </ul>
+        </div>
+    </details>
+</div>
+
+  <div class="post-content"><h2 id="值得关注的模型和新技术">值得关注的模型和新技术<a hidden class="anchor" aria-hidden="true" href="#值得关注的模型和新技术">#</a></h2>
+<p><a href="https://www.anthropic.com/claude/fable">Claude Fable 5.2</a>: Anthropic 11 月 9 日发布的旗舰模型，提升了复杂编程、视觉推理和长程任务执行能力，可协调子 Agent 并验证结果。标准 API 的输入和输出单价均比 Fable 5.1 低 20%。</p>
+<p><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/">Gemini 4 Hydrogen</a>: Google 11 月 12 日发布的低延迟多模态模型，支持 1M token 上下文，面向日常编程和多步 Agent 任务。Antigravity Orchestrator 可在同一会话中切换 Carbon 和 Hydrogen，也可由 Carbon 协调、Hydrogen 并行执行和验证。</p>
+<p><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/">Gemini 4 Neon</a>: Google 11 月 18 日发布的多模态推理模型，兼顾复杂编程的推理深度和完成速度，可在同一个 1M token 上下文中处理表格、PDF、音频和视频。</p>
+<p><a href="https://huggingface.co/MiniMaxAI/MiniMax-H3-Image">MiniMax H3-Image</a>: MiniMax 11 月开放权重的 H3 系列图像模型，经蒸馏后只需 6 个采样步即可直接生成约 1600 万像素的图像，并支持最多 16 张参考图和图像编辑。</p>
+<p><a href="https://huggingface.co/thinkingmachines/Inkling-2-Mini">Inkling 2 Mini</a>: Thinking Machines Lab 11 月 20 日以 Apache 2.0 许可发布的 26.4B 参数 MoE 模型。循环 Transformer 让 token 三次通过共享中间层，主要权重采用原生 NVFP4，模型占用约 20 GB 内存。</p>
+<h2 id="值得关注的开源项目">值得关注的开源项目<a hidden class="anchor" aria-hidden="true" href="#值得关注的开源项目">#</a></h2>
+<p><a href="https://github.com/pingdotgg/t3code">T3 Code</a>: 从桌面、网页或手机管理运行在自己电脑或服务器上的 Claude Code、Codex 等编码 Agent，可远程审批操作、为任务创建独立 Git worktree，并审阅代码差异。</p>
+<p><a href="https://github.com/Nutlope/hallmark">Hallmark</a>: 面向 Claude Code、Codex 和 Cursor 的网页设计 Skill，提供设计主题和开放授权照片，还能在浏览器中检查对比度、键盘焦点和响应式布局。</p>
+<p><a href="https://github.com/kajisho5/ffmpeg-skill">ffmpeg-skill</a>: 把剪切、加字幕、调整画幅和响度归一化等 FFmpeg 操作封装成支持 MCP 的本地工具，让编码 Agent 编辑视频并核验导出文件的时长、尺寸和音频。</p>
+<p><a href="https://github.com/tangency-labs/solidcraft">SolidCraft</a>: 用纯 Rust 编写的开源参数化 3D CAD 工具，支持约束草图、编辑历史特征和导出 STEP 文件，Agent 可通过内置 MCP 服务操作模型。</p>
+<p><a href="https://github.com/ag-ui-protocol/ag-ui">AG-UI</a>: 连接 AI Agent 和前端应用的开放协议，以统一的事件格式传递流式消息、工具调用和状态更新，并支持人工确认，让不同 Agent 框架复用同一套前端接入方式。</p>
+<h2 id="值得关注的研究和论文">值得关注的研究和论文<a hidden class="anchor" aria-hidden="true" href="#值得关注的研究和论文">#</a></h2>
+<h3 id="self-improvement-memory-enables-continual-recursive-self-improvement">Self-Improvement Memory Enables Continual Recursive Self-Improvement<a hidden class="anchor" aria-hidden="true" href="#self-improvement-memory-enables-continual-recursive-self-improvement">#</a></h3>
+<p>arXiv:<a href="https://arxiv.org/abs/2611.18856v1">2611.18856</a></p>
+<p>更换执行模型或任务集后，优化器如何判断 Agent harness 的哪些改动值得保留？Self-Improvement Memory（SIM）按问题记录历次改动的理由和验证结果，帮助优化器在新环境中接着改进原有 harness。优化过程固定执行模型的权重。</p>
+<p><strong>优化器如何继承经验</strong></p>
+<ol>
+<li><strong>按问题组织记录</strong>：每个问题都附有诊断和历次尝试。每次尝试记录改动及理由、预期修复哪些任务、实际修复或漏掉哪些任务，以及对应的评测结果。改动入选后预测落空或出现退化，也会留下记录。</li>
+<li><strong>提案和筛选共用记录</strong>：提案者根据当前实现、失败轨迹和 SIM 提出候选改动，说明它要解决的问题。选择器结合实测结果、复杂度和回归风险，决定下一轮采用哪个版本。</li>
+<li><strong>切换环境后继续更新</strong>：各迁移组从同一份已优化的源 harness 出发，分别只继承 harness、额外继承根因诊断，或继承完整记忆并持续更新。各组都能收到目标阶段的常规反馈。优化集用于筛选候选，留出集用于报告结果。 <a href="https://arxiv.org/html/2611.18856v1#S3">§3</a> · <a href="https://arxiv.org/html/2611.18856v1#A3.SS3">附录 C.3</a></li>
+</ol>
+<p><strong>迁移收益与适用边界</strong></p>
+<p>在相同轮次和候选预算下，完整 SIM 的最终得分比只继承 harness 高。六组跨数据集实验高 <strong>2.43–4.35 分</strong>，四组从 Opus 5.5 换到 Gemini 3.8 Flash 的跨模型实验高 <strong>3.60–11.33 分</strong>。在 Terminal-Bench 2.1 → 4 的编码实验中，研究者从十次独立的源运行出发，将完整 SIM 与只继承 harness 逐一配对。完整 SIM 在十组配对中胜出九组，目标留出集 pass@1 平均高 <strong>2.36 个百分点</strong>（95% CI 1.05–3.68，p = 0.003）。 <a href="https://arxiv.org/html/2611.18856v1#S4">§4</a> · <a href="https://arxiv.org/html/2611.18856v1#S4.T3">表 3</a></p>
+<p>迁移未必带来更好的起点。在 FewShotAll 分类任务中，源 harness 在目标集上的起始得分为 72.92，低于种子 harness 的 75.72。优化结束后，只继承 harness 的一组得 74.12，从头优化的一组得 75.92，完整 SIM 得 77.92。这项结果来自单次实验，迁移也要求 harness 接口兼容。继承旧记录和追加新记录各自贡献了多少，仍需进一步检验。 <a href="https://arxiv.org/html/2611.18856v1#A5.T5">表 5</a> · <a href="https://arxiv.org/html/2611.18856v1#Sx1">局限</a></p>
+<hr>
+<h3 id="dont-just-trust-your-memory-evidence-linked-memory-reduces-memory-induced-degradation-in-llm-agents">Don’t Just Trust Your Memory: Evidence-Linked Memory Reduces Memory-Induced Degradation in LLM Agents<a hidden class="anchor" aria-hidden="true" href="#dont-just-trust-your-memory-evidence-linked-memory-reduces-memory-induced-degradation-in-llm-agents">#</a></h3>
+<p>arXiv:<a href="https://arxiv.org/abs/2611.14320v1">2611.14320</a></p>
+<p>从过往运行中提炼的经验可能漏掉适用条件，让 Agent 在原本能做对的任务上犯错。WikiTrace 为每条经验保留通往成败分析和完整操作轨迹的链接，Agent 可以在动手前查看证据，判断这条经验是否适用。</p>
+<p><strong>从经验回查原始运行</strong></p>
+<ul>
+<li><strong>构建</strong>：从每次历史运行中独立提炼至多三条规则，记录建议和适用条件。库中分别存放原始轨迹、模型生成的成败分析和经验规则，通过链接串起三层。记忆库在测试前建好，测试期间保持冻结。</li>
+<li><strong>读取</strong>：Agent 一开始能看到全部经验和三次相似运行的链接。遇到细节不足、经验冲突、规则来自失败运行或当前操作失败时，可以打开只读记录，对照历史与当前状态再决定如何行动。 <a href="https://arxiv.org/html/2611.14320v1#S3">§3</a> · <a href="https://arxiv.org/html/2611.14320v1#A2">附录 B</a></li>
+</ul>
+<p><strong>回查证据能减少多少错误</strong></p>
+<p>论文用 Pi 和 DeepSeek-V4-Flash 在五个基准的八个测试套件上评估，每种设置运行三次。结果按各套件原有指标计分，再等权平均。WikiTrace 得 <strong>90.2</strong>，只提供相同经验正文的 Insights Only 得 <strong>87.0</strong>，无记忆组得 <strong>79.5</strong>。作者以三次无记忆运行中至少两次成功的任务为参照，这些任务在加入记忆后的失败率由 Insights Only 的 <strong>6.5%</strong> 降至 WikiTrace 的 <strong>4.5%</strong>。WikiTrace 的平均单题测试成本为 Insights Only 的 <strong>1.17 倍</strong>。 <a href="https://arxiv.org/html/2611.14320v1#S3.T1">表 1</a> · <a href="https://arxiv.org/html/2611.14320v1#S4.F5">图 5</a> · <a href="https://arxiv.org/html/2611.14320v1#S5.SS4">§5.4</a></p>
+<p>在 PlanCraft 的一个任务里，只读经验的 Agent 误把合成按钮的预览当成已完成的合成，取走按钮后耗掉木板，进而判定任务无法完成。WikiTrace 发现经验相互冲突，回查成功和失败的轨迹后确认继续加木板会更新预览，最终合成了金合欢木半砖。实验测量的是来源标记、原始记录和查证提示的联合效果。所有规则都进入初始上下文，记忆库扩大后如何筛选规则仍是个问题。 <a href="https://arxiv.org/html/2611.14320v1#S4.SS1">§4.1</a> · <a href="https://arxiv.org/html/2611.14320v1#S5.F11">图 11</a></p>
+<hr>
+<h3 id="you-dont-need-long-context">You don’t need long context<a hidden class="anchor" aria-hidden="true" href="#you-dont-need-long-context">#</a></h3>
+<p>arXiv:<a href="https://arxiv.org/abs/2611.05306v1">2611.05306</a></p>
+<p>长流程任务会积累大量操作记录，长文问答也可能提供远多于当前步骤所需的材料。论文把文件、工具状态和工作产物留在外部环境，让模型通过进度摘要接续任务，并按需读取材料，再测量通过率和推理开销如何变化。</p>
+<p><strong>三种上下文管理策略</strong></p>
+<ul>
+<li><strong>Full-History Accumulation（FHA）</strong>：在同一会话保留全部动作和观察，作为基线。</li>
+<li><strong>End-of-Conversation Compaction（EoCC）</strong>：上下文达到阈值时，用窗口预留的空间生成进度摘要。新会话保留原任务，并用摘要里的已验证事实、文件路径、改动和下一步在同一环境继续执行。</li>
+<li><strong>Single-Action Compaction（SAC）</strong>：做完一次工具操作就更新摘要并开启新会话。模型据此恢复进度，必要时按路径查证或重新读取工具输出。 <a href="https://arxiv.org/html/2611.05306v1#S2.SS4">§2.4</a> · <a href="https://arxiv.org/html/2611.05306v1#S2.F3">图 3</a> · <a href="https://arxiv.org/html/2611.05306v1#A1">附录 A</a></li>
+</ul>
+<p><strong>每次操作后压缩上下文的效果</strong></p>
+<p>研究者记录每项任务中单次模型调用的最大上下文长度，再取各任务的中位数。FHA 与 SAC 使用相同的外部环境，文件等工作产物可持续更新。 <a href="https://arxiv.org/html/2611.05306v1#S5.T2.fig1">表 2</a></p>
+<table>
+  <thead>
+      <tr>
+          <th style="text-align: left">模型与基准</th>
+          <th style="text-align: right">通过率（FHA → SAC）</th>
+          <th style="text-align: right">峰值中位数（FHA → SAC）</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: left">Claude Opus 4.5 · SWE-bench Verified</td>
+          <td style="text-align: right">70.0% → 70.2%</td>
+          <td style="text-align: right">32K → 8K</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Claude Opus 4.5 · Terminal-Bench 2.1</td>
+          <td style="text-align: right">47.2% → 51.8%</td>
+          <td style="text-align: right">27K → 9K</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">GPT-5.6 Sol · SWE-bench Verified</td>
+          <td style="text-align: right">84.4% → 82.4%</td>
+          <td style="text-align: right">18K → 7K</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">GPT-5.6 Sol · Terminal-Bench 2.1</td>
+          <td style="text-align: right">87.6% → 84.3%</td>
+          <td style="text-align: right">17K → 8K</td>
+      </tr>
+  </tbody>
+</table>
+<p>对每组模型与基准，研究者还从多档阈值中选出表现最好的 EoCC 设置。表中四组 SAC 的通过率都低于这项对照。窗口过小也可能让模型反复压缩上下文，难以推进任务。Qwen3-Coder-Next 在 16K 窗口、12K 压缩阈值下，SWE-bench Verified 的通过率从 53.0% 降到 3.6%，而 Terminal-Bench 在同一设置下略有提升。 <a href="https://arxiv.org/html/2611.05306v1#S5.T2.fig1">表 2</a> · <a href="https://arxiv.org/html/2611.05306v1#A4">附录 D</a></p>
+<p><strong>按需读文档与推理成本</strong></p>
+<p>长文实验让 Agent 搜索原文件，再按范围读取。两款模型在本次 NIAH 评测中都达到 100%，期间均未触发压缩，因此这组结果主要反映按需读取的效果。 <a href="https://arxiv.org/html/2611.05306v1#S4">§4</a> · <a href="https://arxiv.org/html/2611.05306v1#A6.T14.fig1">表 14</a></p>
+<p>在同一套 H100 硬件上自托管 Qwen3-Coder-Next 时，将配置窗口从 256K 缩到 16K，持续解码吞吐为原来的 <strong>7 倍</strong>。按标准 API 费率计费时，缓存命中和生成进度摘要也会影响账单，部分压缩设置的费用反而更高。 <a href="https://arxiv.org/html/2611.05306v1#S2.F4">图 4</a> · <a href="https://arxiv.org/html/2611.05306v1#A2">附录 B</a> · <a href="https://arxiv.org/html/2611.05306v1#A3">附录 C</a></p>
+<hr>
+<h3 id="can-llm-agents-organize-their-own-memory">Can LLM Agents Organize Their Own Memory?<a hidden class="anchor" aria-hidden="true" href="#can-llm-agents-organize-their-own-memory">#</a></h3>
+<p>arXiv:<a href="https://arxiv.org/abs/2611.11929v1">2611.11929</a></p>
+<p>SoMem 让 Agent 把长期互动整理成可修订的 Markdown 主题笔记。模型决定如何归并和更新事实，运行时维护原文、引用和索引的一致性。作答时，Agent 可以顺着引用核对原始记录。</p>
+<p><strong>记忆如何写入、校验和读取</strong></p>
+<ol>
+<li><strong>写入</strong>：新互动原样追加到 Source。Writer 根据新信息创建、改写、合并或移动 Topic 段落。每段有稳定的 ID，关键陈述附有事件时间和原文引用，长期偏好或常设要求可放入容量有限的 Core。</li>
+<li><strong>校验</strong>：修改先暂存。运行时确认原始记录仍完整、日期和路径有效、引用可以解析，再提交修改，并根据段落的时间和链接生成 Timeline、Graph 与 Recent 等视图。</li>
+<li><strong>读取</strong>：Reader 可用关键词或向量搜索找到主题文档，按行读取命中段落，再顺着引用核对原始互动。更换 Reader 模型后也能沿用同一份记忆。 <a href="https://arxiv.org/html/2611.11929v1#S2">§2</a> · <a href="https://arxiv.org/html/2611.11929v1#A1">附录 A</a> · <a href="https://arxiv.org/html/2611.11929v1#S3.T6">表 6</a></li>
+</ol>
+<p><strong>主题组织和原始证据各自有什么用</strong></p>
+<p>主实验用 GPT-6 Luna 建库和作答，由 GPT-4o-mini 判分。 <a href="https://arxiv.org/html/2611.11929v1#A2">附录 B</a></p>
+<table>
+  <thead>
+      <tr>
+          <th style="text-align: left">长期记忆基准</th>
+          <th style="text-align: right">最强对照</th>
+          <th style="text-align: right">SoMem</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: left"><a href="https://arxiv.org/html/2611.11929v1#S3.T2">LoCoMo 准确率</a></td>
+          <td style="text-align: right">E-mem 86.30%</td>
+          <td style="text-align: right">88.96%</td>
+      </tr>
+      <tr>
+          <td style="text-align: left"><a href="https://arxiv.org/html/2611.11929v1#S3.T3">BEAM-100K 平均 nugget 得分</a></td>
+          <td style="text-align: right">Full Context 50.92%</td>
+          <td style="text-align: right">54.02%</td>
+      </tr>
+      <tr>
+          <td style="text-align: left"><a href="https://arxiv.org/html/2611.11929v1#S3.T4">LongMemEval-S 准确率</a></td>
+          <td style="text-align: right">LightMem 74.50%</td>
+          <td style="text-align: right">76.50%</td>
+      </tr>
+  </tbody>
+</table>
+<p>LoCoMo 的消融实验固定同一份记忆和 Reader，只调整查询时能访问的内容。完整配置得 <strong>88.96%</strong>，屏蔽 Source 后得 <strong>80.32%</strong>，只开放 Source 时得 <strong>86.04%</strong>，说明主题组织与原文访问可以互补。单独屏蔽 Recent、Timeline 或 Graph 时，分差的配对置信区间都跨零。去掉组件后重新建库的效果仍未评估。 <a href="https://arxiv.org/html/2611.11929v1#S3.T5">表 5</a> · <a href="https://arxiv.org/html/2611.11929v1#A3.T9">表 9</a></p>
+<p>运行时能检查引用是否可读。摘要是否忠实于原文、事件改期后哪条记录仍然有效，则要由模型结合证据判断。评测主要考察历史对话问答，各方法的查询预算也未统一。按作者对 LoCoMo 的估算，采用统一费率且不计缓存折扣时，SoMem 建库加查询约 <strong>230 美元</strong>，Mem0 约 <strong>7 美元</strong>。 <a href="https://arxiv.org/html/2611.11929v1#S6">§6</a> · <a href="https://arxiv.org/html/2611.11929v1#A4.SS2">附录 D.2</a></p>
+<h2 id="推荐内容">推荐内容<a hidden class="anchor" aria-hidden="true" href="#推荐内容">#</a></h2>
+<h3 id="实用工具">实用工具<a hidden class="anchor" aria-hidden="true" href="#实用工具">#</a></h3>
+<p><a href="https://github.com/heartleo/zlib">zlib</a>: Z-Library 的开源命令行客户端，可按语言和格式筛选书目、编辑电子书元数据、发送到 Kindle 或导入微信读书，也提供 MCP 和 Claude Code、Codex 插件。</p>
+<p><a href="https://hermitcrm.io/">Hermit CRM</a>: 面向独立经营者和自由职业者的本地 CRM，把公司、联系人、销售进度和往来记录存成 Markdown，用 Git 管理历史，可通过浏览器、CLI 或 MCP 操作。</p>
+<p><a href="https://github.com/stemdeckapp/stemdeck">StemDeck</a>: 用 Demucs 在本地把歌曲拆成人声、鼓、贝斯、吉他和钢琴等声部，支持单独试听、循环、保调慢放和分轨移调，方便练习、扒谱和混音。</p>
+<p><a href="https://github.com/vercel-labs/agent-desktop">agent-desktop</a>: Vercel Labs 为 AI Agent 开发的桌面自动化 CLI，把 macOS、Windows 和 Linux 应用的无障碍树转成带元素引用的 JSON，让 Agent 能定位控件、点击或输入，再读取界面确认结果。</p>
+<h3 id="互动体验">互动体验<a hidden class="anchor" aria-hidden="true" href="#互动体验">#</a></h3>
+<p><a href="https://worker755.com/">Worker 755</a>: 一款角色反转的浏览器游戏。大语言模型当经理，玩家当它的子 Agent，在模拟终端完成任务，按经理的反馈返工，最后收到一份由 AI 写的绩效评估。</p>
+<h3 id="深度文章">深度文章<a hidden class="anchor" aria-hidden="true" href="#深度文章">#</a></h3>
+<h4 id="organizing-intelligencehttpsarxivorgabs261105417"><a href="https://arxiv.org/abs/2611.05417">Organizing Intelligence</a><a hidden class="anchor" aria-hidden="true" href="#organizing-intelligencehttpsarxivorgabs261105417">#</a></h4>
+<p>Alex Imas、Andrew Koh 和 Shane Legg 用一个经济模型讨论 AI 如何改变企业规模和工资。AI 更擅长完成任务时，企业可能变小。AI 更擅长协调大规模协作时，市场则可能向少数大型 AI 密集型企业集中。企业调整规模和人员构成后，工资的变化方向甚至可能与组织结构固定时相反。</p>
+<blockquote>
+<p>When AI is more capable than the average human, organizations of complementary humans can nonetheless outperform AI.</p>
+</blockquote>
+<h4 id="building-always-on-agentshttpsclaudecomresourcesarticlesbuilding-always-on-agents"><a href="https://claude.com/resources/articles/building-always-on-agents">Building always-on agents</a><a hidden class="anchor" aria-hidden="true" href="#building-always-on-agentshttpsclaudecomresourcesarticlesbuilding-always-on-agents">#</a></h4>
+<p>Anthropic 的 William Hu 拆解了常驻 Agent 如何按需运行。事件或定时任务唤醒 Agent，处理完成后，Agent 将状态写回持久存储。文章还介绍了如何在审批前保存进度、收到答复后恢复执行，以及何时该通知用户。</p>
+<blockquote>
+<p>The surrounding architecture of an always-on agent has five core primitives: an event inbox, timers, memory, permissions, and an outbox.</p>
+</blockquote>
+<h4 id="openai-如何保障-openclaw-等持久运行的智能体的安全httpsdevelopersopenaicomzh-hansblogsecuring-persistent-agents-like-openclaw-at-openai"><a href="https://developers.openai.com/zh-Hans/blog/securing-persistent-agents-like-openclaw-at-openai">OpenAI 如何保障 OpenClaw 等持久运行的智能体的安全</a><a hidden class="anchor" aria-hidden="true" href="#openai-如何保障-openclaw-等持久运行的智能体的安全httpsdevelopersopenaicomzh-hansblogsecuring-persistent-agents-like-openclaw-at-openai">#</a></h4>
+<p>OpenAI 以内部 OpenClaw 部署为例，介绍如何隔离控制平面和 Agent 的执行环境，并结合沙盒、自动审查和审计日志约束常驻 Agent。为每个 Agent 分配独立身份，运维人员就能区分它与用户发起的动作，并在需要时停用其推理权限。</p>
+<blockquote>
+<p>我们需要将可信的确定性逻辑与不可信的 LLM 执行过程隔离开来。</p>
+</blockquote>
+<h2 id="影音记录">影音记录<a hidden class="anchor" aria-hidden="true" href="#影音记录">#</a></h2>
+<h3 id="精选歌单">精选歌单<a hidden class="anchor" aria-hidden="true" href="#精选歌单">#</a></h3>
+<p><a href="https://open.spotify.com/playlist/2VcsiZMdKRH63Jatn9WlsM">2026-11 精选歌单</a>：15 首，约 70 分钟。</p>
+<iframe title="2026-11 精选歌单" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/2VcsiZMdKRH63Jatn9WlsM?utm_source=generator" width="100%" height="460" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<h2 id="书阅读摘录">书&amp;阅读摘录<a hidden class="anchor" aria-hidden="true" href="#书阅读摘录">#</a></h2>
+<h3 id="the-components-of-agent-memoryhttpswwwanthropiccomresearchcomponents-of-agent-memory"><a href="https://www.anthropic.com/research/components-of-agent-memory">The components of agent memory</a><a hidden class="anchor" aria-hidden="true" href="#the-components-of-agent-memoryhttpswwwanthropiccomresearchcomponents-of-agent-memory">#</a></h3>
+<blockquote>
+<p>Memory is, occasionally, a prediction.</p>
+</blockquote>
+<blockquote>
+<p>For stronger models, giving them freedom to judge salience was more effective than setting fixed rules in advance, and those rules could end up weakening performance.</p>
+</blockquote>
+<blockquote>
+<p>The transcript gave Claude a ground truth to validate its memory against.</p>
+</blockquote>
+<blockquote>
+<p>Dreaming gives Claude an opportunity to look <em>backward</em> and use compute to organize its memory, correct mistakes, and maintain representations that allow future sessions to access memory more readily.</p>
+</blockquote>
+<h3 id="浏览器操控的苦涩教训httpswwwliaocaoxuezhecomarticlethe-bitter-lesson-of-browser-use"><a href="https://www.liaocaoxuezhe.com/article/the-bitter-lesson-of-browser-use/">浏览器操控的苦涩教训</a><a hidden class="anchor" aria-hidden="true" href="#浏览器操控的苦涩教训httpswwwliaocaoxuezhecomarticlethe-bitter-lesson-of-browser-use">#</a></h3>
+<blockquote>
+<p>代码天然能够表达循环、判断、异常捕获与工具串联。</p>
+</blockquote>
+<blockquote>
+<p>一旦模型能用代码观察、操作和验证一个环境，它就可以把整个浏览器交互当成一个纯粹的编程问题来解决。</p>
+</blockquote>
+<blockquote>
+<p><strong>有没有可能，模型根本就不需要这些脚手架，提供详细的工具反而可能限制了模型的发挥？</strong></p>
+</blockquote>
+<blockquote>
+<p>这一年多下来，我们设计过很多工具，也推翻过很多方案，积累了很多经验。 <strong>但当模型的 Coding 能力提升后，我们原来所积累的工程经验与复杂设计，在几天之间被大语言模型的智能通过另外一条路线击垮。</strong></p>
+</blockquote>
+<h3 id="super-agent-设计探索迈向更自主的-agent-系统httpsmpweixinqqcomszos7glrewphfcjengxxcdg"><a href="https://mp.weixin.qq.com/s/zoS7GlReWPhfCjENGxXCdg">Super-agent 设计探索：迈向更自主的 Agent 系统</a><a hidden class="anchor" aria-hidden="true" href="#super-agent-设计探索迈向更自主的-agent-系统httpsmpweixinqqcomszos7glrewphfcjengxxcdg">#</a></h3>
+<blockquote>
+<p>一个人通常只能同时跟进 3 到 5 个活跃 Session。在这种设计下，单任务的上限取决于模型能力，多任务的上限取决于人的注意力。</p>
+</blockquote>
+<blockquote>
+<p>**高效：**交互响应迅速，同时能并行、高质量地完成多个复杂任务。</p>
+</blockquote>
+<blockquote>
+<p>**主动：**无需等待用户逐条下达指令，能持续观察环境事件并主动推进值得处理的事项，不需要介入时则保持安静。</p>
+</blockquote>
+<blockquote>
+<p>**持久：**始终在线、直接接入用户真实的工作环境，并在长期运行中遇到异常时自动恢复</p>
+</blockquote>
+<h3 id="大模型-67-ai研发组织体系如何腐化httpszhuanlanzhihucomp2089733945625666587"><a href="https://zhuanlan.zhihu.com/p/2089733945625666587">[大模型 67] Ai研发组织体系如何腐化</a><a hidden class="anchor" aria-hidden="true" href="#大模型-67-ai研发组织体系如何腐化httpszhuanlanzhihucomp2089733945625666587">#</a></h3>
+<blockquote>
+<p>最终组织甚至会产生一种非常诡异的现象：所有人好像都在努力工作，讲的也是真话，但最终产出是假的</p>
+</blockquote>
+<blockquote>
+<p>信息失真发生在“向上汇报”，目标失真发生在“向下分解”</p>
+</blockquote>
+<blockquote>
+<p>一套好的汇报系统，汇报不要搞得像各组成果展示，而只要有核心人员能充分讨论细节，能发现其中的卡点，找到行动路径</p>
+</blockquote>
+<blockquote>
+<p>要让大家感受到，汇报坏消息切实能带来进步</p>
+</blockquote>
+<h3 id="模型一代httpsmpweixinqqcomsznh_iobh8qyllmcelcqruw"><a href="https://mp.weixin.qq.com/s/Znh_iOBH8QyllmcELcqRUw">模型一代</a><a hidden class="anchor" aria-hidden="true" href="#模型一代httpsmpweixinqqcomsznh_iobh8qyllmcelcqruw">#</a></h3>
+<blockquote>
+<p>比如，工厂管理者将无人车间称作对流水线的工人的解放，戴锦华质问道，“请问你把他们解放到哪里去了？”</p>
+</blockquote>
+<blockquote>
+<p>上课无非是为了知识或者绩点，这些翘掉的课在知识上“没有用”，AI的迭代速度已经超过了课程更新的速度；从绩点上看，用AI自学甚至比认认真真上课效率更高，能获得更高的绩点。</p>
+</blockquote>
+<blockquote>
+<p>老师似乎不再是获得知识必须经过的中介</p>
+</blockquote>
+<blockquote>
+<p>AI加速了旧制度的瓦解，可新的标准却还没有诞生，年轻的博士生们也进退两难</p>
+</blockquote>
+<h3 id="后-ai-时代最重要的问题httpsmpweixinqqcomscx4glqrtxpibuv6miaa-9w"><a href="https://mp.weixin.qq.com/s/Cx4glqRTxpIbUv6MiAA-9w">后 AI 时代最重要的问题</a><a hidden class="anchor" aria-hidden="true" href="#后-ai-时代最重要的问题httpsmpweixinqqcomscx4glqrtxpibuv6miaa-9w">#</a></h3>
+<blockquote>
+<p>智力在历史上第一次脱离肉身，从劳动要素变成了资本要素。</p>
+</blockquote>
+<blockquote>
+<p>AI带来的内容供给繁荣，不仅不会削弱这种头部通吃，反而会加剧它。</p>
+</blockquote>
+<blockquote>
+<p>热闹是空前的，但新人想靠一部部作品熬成下一个被记住的名字，哪怕从概率意义上简单算算，也已经难上了一千倍、一万倍。</p>
+</blockquote>
+<blockquote>
+<p>创作工具确实平权了，但分发入口没有平权，算力分配没有平权，分钱的方式更没有平权。</p>
+</blockquote>
+
+
+  </div>
+
+  <footer class="post-footer">
+    <ul class="post-tags">
+      <li><a href="https://niraya666.github.io/tags/%E6%9C%88%E5%88%8A/">月刊</a></li>
+    </ul>
+
+
+<ul class="share-buttons">
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share 2026-11 月刊 on x"
+            href="https://x.com/intent/tweet/?text=2026-11%20%e6%9c%88%e5%88%8a&amp;url=https%3a%2f%2fniraya666.github.io%2fmonthly%2f2026-11-monthly%2f&amp;hashtags=%e6%9c%88%e5%88%8a">
+            <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve" height="30px" width="30px" fill="currentColor">
+                <path
+                    d="M512 62.554 L 512 449.446 C 512 483.97 483.97 512 449.446 512 L 62.554 512 C 28.03 512 0 483.97 0 449.446 L 0 62.554 C 0 28.03 28.029 0 62.554 0 L 449.446 0 C 483.971 0 512 28.03 512 62.554 Z M 269.951 190.75 L 182.567 75.216 L 56 75.216 L 207.216 272.95 L 63.9 436.783 L 125.266 436.783 L 235.9 310.383 L 332.567 436.783 L 456 436.783 L 298.367 228.367 L 432.367 75.216 L 371.033 75.216 Z M 127.633 110 L 164.101 110 L 383.481 400.065 L 349.5 400.065 Z" />
+            </svg>
+        </a>
+    </li>
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share 2026-11 月刊 on linkedin"
+            href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https%3a%2f%2fniraya666.github.io%2fmonthly%2f2026-11-monthly%2f&amp;title=2026-11%20%e6%9c%88%e5%88%8a&amp;summary=2026-11%20%e6%9c%88%e5%88%8a&amp;source=https%3a%2f%2fniraya666.github.io%2fmonthly%2f2026-11-monthly%2f">
+            <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve" height="30px" width="30px" fill="currentColor">
+                <path
+                    d="M449.446,0c34.525,0 62.554,28.03 62.554,62.554l0,386.892c0,34.524 -28.03,62.554 -62.554,62.554l-386.892,0c-34.524,0 -62.554,-28.03 -62.554,-62.554l0,-386.892c0,-34.524 28.029,-62.554 62.554,-62.554l386.892,0Zm-288.985,423.278l0,-225.717l-75.04,0l0,225.717l75.04,0Zm270.539,0l0,-129.439c0,-69.333 -37.018,-101.586 -86.381,-101.586c-39.804,0 -57.634,21.891 -67.617,37.266l0,-31.958l-75.021,0c0.995,21.181 0,225.717 0,225.717l75.02,0l0,-126.056c0,-6.748 0.486,-13.492 2.474,-18.315c5.414,-13.475 17.767,-27.434 38.494,-27.434c27.135,0 38.007,20.707 38.007,51.037l0,120.768l75.024,0Zm-307.552,-334.556c-25.674,0 -42.448,16.879 -42.448,39.002c0,21.658 16.264,39.002 41.455,39.002l0.484,0c26.165,0 42.452,-17.344 42.452,-39.002c-0.485,-22.092 -16.241,-38.954 -41.943,-39.002Z" />
+            </svg>
+        </a>
+    </li>
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share 2026-11 月刊 on reddit"
+            href="https://reddit.com/submit?url=https%3a%2f%2fniraya666.github.io%2fmonthly%2f2026-11-monthly%2f&title=2026-11%20%e6%9c%88%e5%88%8a">
+            <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve" height="30px" width="30px" fill="currentColor">
+                <path
+                    d="M449.446,0c34.525,0 62.554,28.03 62.554,62.554l0,386.892c0,34.524 -28.03,62.554 -62.554,62.554l-386.892,0c-34.524,0 -62.554,-28.03 -62.554,-62.554l0,-386.892c0,-34.524 28.029,-62.554 62.554,-62.554l386.892,0Zm-3.446,265.638c0,-22.964 -18.616,-41.58 -41.58,-41.58c-11.211,0 -21.361,4.457 -28.841,11.666c-28.424,-20.508 -67.586,-33.757 -111.204,-35.278l18.941,-89.121l61.884,13.157c0.756,15.734 13.642,28.29 29.56,28.29c16.407,0 29.706,-13.299 29.706,-29.701c0,-16.403 -13.299,-29.702 -29.706,-29.702c-11.666,0 -21.657,6.792 -26.515,16.578l-69.105,-14.69c-1.922,-0.418 -3.939,-0.042 -5.585,1.036c-1.658,1.073 -2.811,2.761 -3.224,4.686l-21.152,99.438c-44.258,1.228 -84.046,14.494 -112.837,35.232c-7.468,-7.164 -17.589,-11.591 -28.757,-11.591c-22.965,0 -41.585,18.616 -41.585,41.58c0,16.896 10.095,31.41 24.568,37.918c-0.639,4.135 -0.99,8.328 -0.99,12.576c0,63.977 74.469,115.836 166.33,115.836c91.861,0 166.334,-51.859 166.334,-115.836c0,-4.218 -0.347,-8.387 -0.977,-12.493c14.564,-6.47 24.735,-21.034 24.735,-38.001Zm-119.474,108.193c-20.27,20.241 -59.115,21.816 -70.534,21.816c-11.428,0 -50.277,-1.575 -70.522,-21.82c-3.007,-3.008 -3.007,-7.882 0,-10.889c3.003,-2.999 7.882,-3.003 10.885,0c12.777,12.781 40.11,17.317 59.637,17.317c19.522,0 46.86,-4.536 59.657,-17.321c3.016,-2.999 7.886,-2.995 10.885,0.008c3.008,3.011 3.003,7.882 -0.008,10.889Zm-5.23,-48.781c-16.373,0 -29.701,-13.324 -29.701,-29.698c0,-16.381 13.328,-29.714 29.701,-29.714c16.378,0 29.706,13.333 29.706,29.714c0,16.374 -13.328,29.698 -29.706,29.698Zm-160.386,-29.702c0,-16.381 13.328,-29.71 29.714,-29.71c16.369,0 29.689,13.329 29.689,29.71c0,16.373 -13.32,29.693 -29.689,29.693c-16.386,0 -29.714,-13.32 -29.714,-29.693Z" />
+            </svg>
+        </a>
+    </li>
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share 2026-11 月刊 on facebook"
+            href="https://facebook.com/sharer/sharer.php?u=https%3a%2f%2fniraya666.github.io%2fmonthly%2f2026-11-monthly%2f">
+            <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve" height="30px" width="30px" fill="currentColor">
+                <path
+                    d="M449.446,0c34.525,0 62.554,28.03 62.554,62.554l0,386.892c0,34.524 -28.03,62.554 -62.554,62.554l-106.468,0l0,-192.915l66.6,0l12.672,-82.621l-79.272,0l0,-53.617c0,-22.603 11.073,-44.636 46.58,-44.636l36.042,0l0,-70.34c0,0 -32.71,-5.582 -63.982,-5.582c-65.288,0 -107.96,39.569 -107.96,111.204l0,62.971l-72.573,0l0,82.621l72.573,0l0,192.915l-191.104,0c-34.524,0 -62.554,-28.03 -62.554,-62.554l0,-386.892c0,-34.524 28.029,-62.554 62.554,-62.554l386.892,0Z" />
+            </svg>
+        </a>
+    </li>
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share 2026-11 月刊 on whatsapp"
+            href="https://api.whatsapp.com/send?text=2026-11%20%e6%9c%88%e5%88%8a%20-%20https%3a%2f%2fniraya666.github.io%2fmonthly%2f2026-11-monthly%2f">
+            <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve" height="30px" width="30px" fill="currentColor">
+                <path
+                    d="M449.446,0c34.525,0 62.554,28.03 62.554,62.554l0,386.892c0,34.524 -28.03,62.554 -62.554,62.554l-386.892,0c-34.524,0 -62.554,-28.03 -62.554,-62.554l0,-386.892c0,-34.524 28.029,-62.554 62.554,-62.554l386.892,0Zm-58.673,127.703c-33.842,-33.881 -78.847,-52.548 -126.798,-52.568c-98.799,0 -179.21,80.405 -179.249,179.234c-0.013,31.593 8.241,62.428 23.927,89.612l-25.429,92.884l95.021,-24.925c26.181,14.28 55.659,21.807 85.658,21.816l0.074,0c98.789,0 179.206,-80.413 179.247,-179.243c0.018,-47.895 -18.61,-92.93 -52.451,-126.81Zm-126.797,275.782l-0.06,0c-26.734,-0.01 -52.954,-7.193 -75.828,-20.767l-5.441,-3.229l-56.386,14.792l15.05,-54.977l-3.542,-5.637c-14.913,-23.72 -22.791,-51.136 -22.779,-79.287c0.033,-82.142 66.867,-148.971 149.046,-148.971c39.793,0.014 77.199,15.531 105.329,43.692c28.128,28.16 43.609,65.592 43.594,105.4c-0.034,82.149 -66.866,148.983 -148.983,148.984Zm81.721,-111.581c-4.479,-2.242 -26.499,-13.075 -30.604,-14.571c-4.105,-1.495 -7.091,-2.241 -10.077,2.241c-2.986,4.483 -11.569,14.572 -14.182,17.562c-2.612,2.988 -5.225,3.364 -9.703,1.12c-4.479,-2.241 -18.91,-6.97 -36.017,-22.23c-13.314,-11.876 -22.304,-26.542 -24.916,-31.026c-2.612,-4.484 -0.279,-6.908 1.963,-9.14c2.016,-2.007 4.48,-5.232 6.719,-7.847c2.24,-2.615 2.986,-4.484 4.479,-7.472c1.493,-2.99 0.747,-5.604 -0.374,-7.846c-1.119,-2.241 -10.077,-24.288 -13.809,-33.256c-3.635,-8.733 -7.327,-7.55 -10.077,-7.688c-2.609,-0.13 -5.598,-0.158 -8.583,-0.158c-2.986,0 -7.839,1.121 -11.944,5.604c-4.105,4.484 -15.675,15.32 -15.675,37.364c0,22.046 16.048,43.342 18.287,46.332c2.24,2.99 31.582,48.227 76.511,67.627c10.685,4.615 19.028,7.371 25.533,9.434c10.728,3.41 20.492,2.929 28.209,1.775c8.605,-1.285 26.499,-10.833 30.231,-21.295c3.732,-10.464 3.732,-19.431 2.612,-21.298c-1.119,-1.869 -4.105,-2.99 -8.583,-5.232Z" />
+            </svg>
+        </a>
+    </li>
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share 2026-11 月刊 on telegram"
+            href="https://telegram.me/share/url?text=2026-11%20%e6%9c%88%e5%88%8a&amp;url=https%3a%2f%2fniraya666.github.io%2fmonthly%2f2026-11-monthly%2f">
+            <svg version="1.1" xml:space="preserve" viewBox="2 2 28 28" height="30px" width="30px" fill="currentColor">
+                <path
+                    d="M26.49,29.86H5.5a3.37,3.37,0,0,1-2.47-1,3.35,3.35,0,0,1-1-2.47V5.48A3.36,3.36,0,0,1,3,3,3.37,3.37,0,0,1,5.5,2h21A3.38,3.38,0,0,1,29,3a3.36,3.36,0,0,1,1,2.46V26.37a3.35,3.35,0,0,1-1,2.47A3.38,3.38,0,0,1,26.49,29.86Zm-5.38-6.71a.79.79,0,0,0,.85-.66L24.73,9.24a.55.55,0,0,0-.18-.46.62.62,0,0,0-.41-.17q-.08,0-16.53,6.11a.59.59,0,0,0-.41.59.57.57,0,0,0,.43.52l4,1.24,1.61,4.83a.62.62,0,0,0,.63.43.56.56,0,0,0,.4-.17L16.54,20l4.09,3A.9.9,0,0,0,21.11,23.15ZM13.8,20.71l-1.21-4q8.72-5.55,8.78-5.55c.15,0,.23,0,.23.16a.18.18,0,0,1,0,.06s-2.51,2.3-7.52,6.8Z" />
+            </svg>
+        </a>
+    </li>
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share 2026-11 月刊 on ycombinator"
+            href="https://news.ycombinator.com/submitlink?t=2026-11%20%e6%9c%88%e5%88%8a&u=https%3a%2f%2fniraya666.github.io%2fmonthly%2f2026-11-monthly%2f">
+            <svg version="1.1" xml:space="preserve" width="30px" height="30px" viewBox="0 0 512 512" fill="currentColor"
+                xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+                <path
+                    d="M449.446 0C483.971 0 512 28.03 512 62.554L512 449.446C512 483.97 483.97 512 449.446 512L62.554 512C28.03 512 0 483.97 0 449.446L0 62.554C0 28.03 28.029 0 62.554 0L449.446 0ZM183.8767 87.9921H121.8427L230.6673 292.4508V424.0079H281.3328V292.4508L390.1575 87.9921H328.1233L256 238.2489z" />
+            </svg>
+        </a>
+    </li>
+</ul>
+
+  </footer>
+<div id="utterances">
+  <script src="https://utteranc.es/client.js"
+        repo="Niraya666/niraya666.github.io"
+        issue-term="pathname"
+        theme="preferred-color-scheme"
+        crossorigin="anonymous"
+        async>
+  </script>
+</div>
+
+
+<script type="text/javascript" id="MathJax-script" async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+<script>
+  MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']],
+      packages: {'[+]': ['ams']}
+    },
+    svg: {
+      fontCache: 'global'
+    }
+  };
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+
+</article>
+    </main>
+    
+<footer class="footer">
+    <span>&copy; 2026 <a href="https://niraya666.github.io/">LZY Blog</a></span>
+    <span>
+        Powered by
+        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
+    </span>
+</footer>
+<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
+        <path d="M12 6H0l6-6z" />
+    </svg>
+</a>
+
+<script>
+    let menu = document.getElementById('menu')
+    if (menu) {
+        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+            }
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var mybutton = document.getElementById("top-link");
+    window.onscroll = function () {
+        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
+            mybutton.style.visibility = "visible";
+            mybutton.style.opacity = "1";
+        } else {
+            mybutton.style.visibility = "hidden";
+            mybutton.style.opacity = "0";
+        }
+    };
+
+</script>
+<script>
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+        if (document.body.className.includes("dark")) {
+            document.body.classList.remove('dark');
+            localStorage.setItem("pref-theme", 'light');
+        } else {
+            document.body.classList.add('dark');
+            localStorage.setItem("pref-theme", 'dark');
+        }
+    })
+
+</script>
+<script>
+    document.querySelectorAll('pre > code').forEach((codeblock) => {
+        const container = codeblock.parentNode.parentNode;
+
+        const copybutton = document.createElement('button');
+        copybutton.classList.add('copy-code');
+        copybutton.innerHTML = 'copy';
+
+        function copyingDone() {
+            copybutton.innerHTML = 'copied!';
+            setTimeout(() => {
+                copybutton.innerHTML = 'copy';
+            }, 2000);
+        }
+
+        copybutton.addEventListener('click', (cb) => {
+            if ('clipboard' in navigator) {
+                navigator.clipboard.writeText(codeblock.textContent);
+                copyingDone();
+                return;
+            }
+
+            const range = document.createRange();
+            range.selectNodeContents(codeblock);
+            const selection = window.getSelection();
+            selection.removeAllRanges();
+            selection.addRange(range);
+            try {
+                document.execCommand('copy');
+                copyingDone();
+            } catch (e) { };
+            selection.removeRange(range);
+        });
+
+        if (container.classList.contains("highlight")) {
+            container.appendChild(copybutton);
+        } else if (container.parentNode.firstChild == container) {
+            
+        } else if (codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.nodeName == "TABLE") {
+            
+            codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.appendChild(copybutton);
+        } else {
+            
+            codeblock.parentNode.appendChild(copybutton);
+        }
+    });
+</script>
+</body>
+
+</html>
