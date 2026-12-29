@@ -2,11 +2,37 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://niraya666.github.io/monthly/2026-11-monthly/</loc>
-    <lastmod>2026-11-28T00:00:00+08:00</lastmod>
+    <loc>https://niraya666.github.io/essay/2026-year-in-review/</loc>
+    <lastmod>2026-12-29T21:37:00+08:00</lastmod>
+  </url><url>
+    <loc>https://niraya666.github.io/tags/ai/</loc>
+    <lastmod>2026-12-29T21:37:00+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://niraya666.github.io/en/tags/ai/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://niraya666.github.io/tags/ai/"
+                />
+  </url><url>
+    <loc>https://niraya666.github.io/essay/</loc>
+    <lastmod>2026-12-29T21:37:00+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://niraya666.github.io/en/essay/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://niraya666.github.io/essay/"
+                />
   </url><url>
     <loc>https://niraya666.github.io/</loc>
-    <lastmod>2026-11-28T00:00:00+08:00</lastmod>
+    <lastmod>2026-12-29T21:37:00+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
@@ -17,6 +43,28 @@
                 hreflang="zh-CN"
                 href="https://niraya666.github.io/"
                 />
+  </url><url>
+    <loc>https://niraya666.github.io/tags/</loc>
+    <lastmod>2026-12-29T21:37:00+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://niraya666.github.io/en/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-CN"
+                href="https://niraya666.github.io/tags/"
+                />
+  </url><url>
+    <loc>https://niraya666.github.io/tags/%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93/</loc>
+    <lastmod>2026-12-29T21:37:00+08:00</lastmod>
+  </url><url>
+    <loc>https://niraya666.github.io/tags/%E6%9D%82/</loc>
+    <lastmod>2026-12-29T21:37:00+08:00</lastmod>
+  </url><url>
+    <loc>https://niraya666.github.io/monthly/2026-11-monthly/</loc>
+    <lastmod>2026-11-28T00:00:00+08:00</lastmod>
   </url><url>
     <loc>https://niraya666.github.io/monthly/</loc>
     <lastmod>2026-11-28T00:00:00+08:00</lastmod>
@@ -29,19 +77,6 @@
                 rel="alternate"
                 hreflang="zh-CN"
                 href="https://niraya666.github.io/monthly/"
-                />
-  </url><url>
-    <loc>https://niraya666.github.io/tags/</loc>
-    <lastmod>2026-11-28T00:00:00+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-us"
-                href="https://niraya666.github.io/en/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-CN"
-                href="https://niraya666.github.io/tags/"
                 />
   </url><url>
     <loc>https://niraya666.github.io/tags/%E6%9C%88%E5%88%8A/</loc>
@@ -136,19 +171,6 @@
   </url><url>
     <loc>https://niraya666.github.io/monthly/2026-09-monthly/</loc>
     <lastmod>2026-09-28T00:00:00+08:00</lastmod>
-  </url><url>
-    <loc>https://niraya666.github.io/tags/ai/</loc>
-    <lastmod>2026-09-13T16:00:00+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-us"
-                href="https://niraya666.github.io/en/tags/ai/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-CN"
-                href="https://niraya666.github.io/tags/ai/"
-                />
   </url><url>
     <loc>https://niraya666.github.io/posts/ai-decouples-production-and-cultivation/</loc>
     <lastmod>2026-09-13T16:00:00+08:00</lastmod>
@@ -434,24 +456,8 @@
     <loc>https://niraya666.github.io/monthly/2602_monthly/</loc>
     <lastmod>2026-02-28T12:00:00+08:00</lastmod>
   </url><url>
-    <loc>https://niraya666.github.io/essay/</loc>
-    <lastmod>2026-06-19T18:00:00+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-us"
-                href="https://niraya666.github.io/en/essay/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-CN"
-                href="https://niraya666.github.io/essay/"
-                />
-  </url><url>
     <loc>https://niraya666.github.io/essay/%E5%88%9B%E6%96%B0%E8%80%85%E7%9A%84%E7%AA%98%E5%A2%83_%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/</loc>
     <lastmod>2026-02-19T14:32:00+08:00</lastmod>
-  </url><url>
-    <loc>https://niraya666.github.io/tags/%E6%9D%82/</loc>
-    <lastmod>2026-06-19T18:00:00+08:00</lastmod>
   </url><url>
     <loc>https://niraya666.github.io/monthly/2026-01-%E6%9C%88%E5%88%8A/</loc>
     <lastmod>2026-01-31T15:00:00+08:00</lastmod>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>年终总结 on LZY Blog</title>
+    <link>https://niraya666.github.io/tags/%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93/</link>
+    <description>Recent content in 年终总结 on LZY Blog</description>
+    <image>
+      <title>LZY Blog</title>
+      <url>https://niraya666.github.io/img/基于大语言模型的%20Agent：科普向-assets/cover.webp</url>
+      <link>https://niraya666.github.io/img/基于大语言模型的%20Agent：科普向-assets/cover.webp</link>
+    </image>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Tue, 29 Dec 2026 21:37:00 +0800</lastBuildDate>
+    <atom:link href="https://niraya666.github.io/tags/%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2026 年终总结：当未来真的到来的时候</title>
+      <link>https://niraya666.github.io/essay/2026-year-in-review/</link>
+      <pubDate>Tue, 29 Dec 2026 21:37:00 +0800</pubDate>
+      <guid>https://niraya666.github.io/essay/2026-year-in-review/</guid>
+      <description>春节返工第一天，我提了离职。Gap 了四个月，又走进一家精密制造企业，去找年初那个问题的答案：什么样的组织结构，才能真正释放出 Agent 的能力？</description>
+    </item>
+  </channel>
+</rss>
