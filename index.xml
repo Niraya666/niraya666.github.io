@@ -21,6 +21,16 @@
       <description>春节返工第一天，我提了离职。Gap 了四个月，又走进一家精密制造企业，去找年初那个问题的答案：什么样的组织结构，才能真正释放出 Agent 的能力？</description>
     </item>
     <item>
+      <title>2026-12 月刊</title>
+      <link>https://niraya666.github.io/monthly/2026-12-monthly/</link>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0800</pubDate>
+      <guid>https://niraya666.github.io/monthly/2026-12-monthly/</guid>
+      <description>&lt;h1 id=&#34;值得关注的模型和新技术&#34;&gt;值得关注的模型和新技术&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&#34;https://openai.com/index/introducing-gpt-6-3-astra/&#34;&gt;GPT-6.3 Astra&lt;/a&gt;: OpenAI 12 月 11 日发布的模型，增强了视觉推理和编程能力，可根据草图搭建网站，也能将 3D 模型转换为二维工程图。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://api-docs.deepseek.com/news/news261214/&#34;&gt;DeepSeek-V4.1-Flash-1214&lt;/a&gt;: DeepSeek 12 月 14 日更新的 Flash 模型，提升了 Agent 自主执行任务的能力并缩短了任务耗时，&lt;a href=&#34;https://api-docs.deepseek.com/updates/&#34;&gt;官方评测&lt;/a&gt;中使用 Claude Code 在 Terminal-Bench 4.1 上取得 61.1 分。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://huggingface.co/Qwen/Qwen4-35B-A3B&#34;&gt;Qwen4-35B-A3B&lt;/a&gt;: 通义千问开源的原生多模态 MoE 模型，在 35B 主干之外增加了约 20B 参数的 N-gram 嵌入表，用最近两到三个 token 的组合查表，提取局部上下文信息。&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>2026-11 月刊</title>
       <link>https://niraya666.github.io/monthly/2026-11-monthly/</link>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0800</pubDate>
