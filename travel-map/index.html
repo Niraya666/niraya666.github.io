@@ -5,9 +5,9 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="robots" content="index, follow">
-<title>Travel Map | LZY Blog</title>
+<title>足迹 | LZY Blog</title>
 <meta name="keywords" content="">
-<meta name="description" content="我去过的地方">
+<meta name="description" content="在地图上浏览我的旅行照片和游记，按年份与地区回看走过的地方。">
 <meta name="author" content="LZY">
 <link rel="canonical" href="https://niraya666.github.io/travel-map/">
 <meta name="google-site-verification" content="M1YUxY_qHBmACigKjjJbDVeIPpRzBmrbklcOs1NvowQ">
@@ -72,8 +72,8 @@
           gtag('js', new Date());
           gtag('config', 'G-9KEC0300HT');
         }
-      </script><meta property="og:title" content="Travel Map" />
-<meta property="og:description" content="我去过的地方" />
+      </script><meta property="og:title" content="足迹" />
+<meta property="og:description" content="在地图上浏览我的旅行照片和游记，按年份与地区回看走过的地方。" />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://niraya666.github.io/travel-map/" />
 <meta property="og:image" content="https://niraya666.github.io/img/基于大语言模型的%20Agent：科普向-assets/cover.webp" />
@@ -83,8 +83,8 @@
 
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:image" content="https://niraya666.github.io/img/基于大语言模型的%20Agent：科普向-assets/cover.webp" />
-<meta name="twitter:title" content="Travel Map"/>
-<meta name="twitter:description" content="我去过的地方"/>
+<meta name="twitter:title" content="足迹"/>
+<meta name="twitter:description" content="在地图上浏览我的旅行照片和游记，按年份与地区回看走过的地方。"/>
 
 
 <script type="application/ld+json">
@@ -95,7 +95,7 @@
     {
       "@type": "ListItem",
       "position":  1 ,
-      "name": "Travel Map",
+      "name": "足迹",
       "item": "https://niraya666.github.io/travel-map/"
     }
   ]
@@ -105,9 +105,9 @@
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "Travel Map",
-  "name": "Travel Map",
-  "description": "我去过的地方",
+  "headline": "足迹",
+  "name": "足迹",
+  "description": "在地图上浏览我的旅行照片和游记，按年份与地区回看走过的地方。",
   "keywords": [
     
   ],
@@ -237,69 +237,315 @@
 </header>
 <main class="main">
 
-<article class="travel-map-page">
-    <header class="entry-header">
-        <h1 class="entry-title">Travel Map</h1>
-        <p class="entry-hint">我去过的地方</p>
-    </header>
 
-    
-    <div id="travel-map"></div>
 
-    
-    <div id="location-modal" class="modal">
-        <div class="modal-content">
-            <span class="modal-close">&times;</span>
-            <div class="modal-gallery">
-                <div class="gallery-container">
-                    <img id="modal-image" src="" alt="">
-                    <div class="gallery-caption" id="modal-caption"></div>
-                </div>
-                <button class="gallery-nav prev" id="prev-btn">&lt;</button>
-                <button class="gallery-nav next" id="next-btn">&gt;</button>
-                <div class="gallery-counter" id="gallery-counter"></div>
-            </div>
-            <div class="modal-info">
-                <h2 id="modal-title"></h2>
-                <p class="modal-meta">
-                    <span id="modal-country"></span>
-                    <span class="separator">|</span>
-                    <span id="modal-date"></span>
-                </p>
-                <p id="modal-description"></p>
-                <a id="modal-link" href="#" class="modal-btn">查看游记 &rarr;</a>
-            </div>
-        </div>
-    </div>
+  
+  
 
-    
-    <div class="travel-stats">
-        <span id="location-count"></span> 个地点
-        <span class="separator">|</span>
-        <span id="country-count"></span> 个国家/地区
-    </div>
-</article>
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+
+
 
 
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
-    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
-    crossorigin=""/>
-
-
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
-    crossorigin=""></script>
-
-
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 <link rel="stylesheet" href="/css/travel-map.css">
 
+<article id="travel" class="travel-map-page">
+  <div class="row">
+    <h1>足迹<small>TRAVEL JOURNAL</small></h1>
+    <div class="meta" aria-live="polite">
+      <span><strong>21</strong>地点</span>
+      <span><strong>5</strong>国家及地区</span>
+      <span><strong>14</strong>篇游记</span>
+    </div>
+  </div>
+  <div class="filters" hidden>
+    <button class="on" data-year="" aria-pressed="true">全部</button>
+    <button data-year="2026" aria-pressed="false">2026</button><button data-year="2025" aria-pressed="false">2025</button><button data-year="2024" aria-pressed="false">2024</button>
+    <select id="region" aria-label="地区">
+      <option value="">全部地区</option>
+    </select>
+    <a href="#journal">浏览旅程 ↓</a>
+  </div>
+  <section class="atlas" hidden>
+    <div id="map" data-home="全览"></div>
+    <div id="feature">
+      <div class="picture">
+        <img alt="">
+        <h2 hidden></h2>
+        <div class="controls">
+          <button aria-label="上一张">‹</button>
+          <span></span>
+          <button aria-label="下一张">›</button>
+        </div>
+      </div>
+      <div class="details" aria-live="polite">
+        <small></small><h2></h2><p></p>
+        <a target="_blank" rel="noopener">阅读游记 ↗</a>
+      </div>
+    </div>
+  </section>
+  <div class="row heading" id="journal">
+    <h2>旅程记录</h2>
+    <button id="view" hidden data-grid="▦　照片视图">☰　列表视图</button>
+  </div>
+  <div class="grid" id="cards">
+    
+    <a class="card"  data-place="{&#34;country&#34;:&#34;日本&#34;,&#34;description&#34;:&#34;十二月初，京都的银杏和红枫&#34;,&#34;images&#34;:[{&#34;caption&#34;:&#34;透过红枫看碧绿的河面&#34;,&#34;url&#34;:&#34;/img/travel/footprints/kyoto-maples.webp&#34;},{&#34;caption&#34;:&#34;晨光里的银杏与灰瓦&#34;,&#34;url&#34;:&#34;/img/travel/footprints/kyoto-ginkgo.webp&#34;},{&#34;caption&#34;:&#34;暮色里亮起的枫叶&#34;,&#34;url&#34;:&#34;/img/travel/footprints/kyoto-evening.webp&#34;}],&#34;lat&#34;:35.0116,&#34;lon&#34;:135.7681,&#34;name&#34;:&#34;京都&#34;,&#34;postUrl&#34;:&#34;&#34;,&#34;sortDate&#34;:&#34;2026-12&#34;,&#34;visitDate&#34;:&#34;2026-12&#34;}">
+      <div class="thumb">
+        <img loading="lazy" src="/img/travel/footprints/kyoto-maples.webp" alt="透过红枫看碧绿的河面">
+        
+      </div>
+      <div class="row"><h3>京都</h3><small>2026.12</small></div>
+      <p>十二月初，京都的银杏和红枫</p>
+    </a>
+    
+    <a class="card" href="/travel/%e6%b8%b8%e8%ae%b0-%e4%b9%8c%e5%85%b9%e5%88%ab%e5%85%8b/" data-place="{&#34;country&#34;:&#34;乌兹别克斯坦&#34;,&#34;description&#34;:&#34;撒马尔罕：雷吉斯坦的暮色与蓝色陵墓之间&#34;,&#34;images&#34;:[{&#34;caption&#34;:&#34;暮色中的雷吉斯坦广场&#34;,&#34;url&#34;:&#34;/img/travel/游记-乌兹别克-assets/a400a18fb7-20261012-221139-203907.webp&#34;},{&#34;caption&#34;:&#34;古尔-艾米尔陵 · 帖木儿的长眠之地&#34;,&#34;url&#34;:&#34;/img/travel/游记-乌兹别克-assets/0c2f50b610-20261012-220832-6e05ea.webp&#34;},{&#34;caption&#34;:&#34;夏伊·辛达 · 蓝色陵墓长街&#34;,&#34;url&#34;:&#34;/img/travel/游记-乌兹别克-assets/d8371d5f61-20261012-221354-39b6ec.webp&#34;}],&#34;lat&#34;:39.6542,&#34;lon&#34;:66.9597,&#34;name&#34;:&#34;撒马尔罕&#34;,&#34;postUrl&#34;:&#34;/travel/游记-乌兹别克/&#34;,&#34;sortDate&#34;:&#34;2026-10&#34;,&#34;visitDate&#34;:&#34;2026-10&#34;}">
+      <div class="thumb">
+        <img loading="lazy" src="/img/travel/%e6%b8%b8%e8%ae%b0-%e4%b9%8c%e5%85%b9%e5%88%ab%e5%85%8b-assets/a400a18fb7-20261012-221139-203907.webp" alt="暮色中的雷吉斯坦广场">
+        
+      </div>
+      <div class="row"><h3>撒马尔罕</h3><small>2026.10</small></div>
+      <p>撒马尔罕：雷吉斯坦的暮色与蓝色陵墓之间</p>
+    </a>
+    
+    <a class="card" href="/travel/%e6%b8%b8%e8%ae%b0-%e4%b9%8c%e5%85%b9%e5%88%ab%e5%85%8b/" data-place="{&#34;country&#34;:&#34;乌兹别克斯坦&#34;,&#34;description&#34;:&#34;塔什干：现代主义建筑、地下宫殿与巴扎日常&#34;,&#34;images&#34;:[{&#34;caption&#34;:&#34;乌兹别克斯坦酒店 · 现代主义地标&#34;,&#34;url&#34;:&#34;/img/travel/游记-乌兹别克-assets/f239ea4748-20261012-220639-a885c4.webp&#34;},{&#34;caption&#34;:&#34;宇航员地铁站 · 地下宫殿&#34;,&#34;url&#34;:&#34;/img/travel/游记-乌兹别克-assets/c67ae22045-20261012-213505-6f6b55.webp&#34;},{&#34;caption&#34;:&#34;Chorsu 巴扎 · 蓝绿色穹顶下的市场&#34;,&#34;url&#34;:&#34;/img/travel/游记-乌兹别克-assets/0d842de0ae-20261012-215924-471fcb.webp&#34;}],&#34;lat&#34;:41.2995,&#34;lon&#34;:69.2401,&#34;name&#34;:&#34;塔什干&#34;,&#34;postUrl&#34;:&#34;/travel/游记-乌兹别克/&#34;,&#34;sortDate&#34;:&#34;2026-10&#34;,&#34;visitDate&#34;:&#34;2026-10&#34;}">
+      <div class="thumb">
+        <img loading="lazy" src="/img/travel/%e6%b8%b8%e8%ae%b0-%e4%b9%8c%e5%85%b9%e5%88%ab%e5%85%8b-assets/f239ea4748-20261012-220639-a885c4.webp" alt="乌兹别克斯坦酒店 · 现代主义地标">
+        
+      </div>
+      <div class="row"><h3>塔什干</h3><small>2026.10</small></div>
+      <p>塔什干：现代主义建筑、地下宫殿与巴扎日常</p>
+    </a>
+    
+    <a class="card" href="/travel/fuji-rock-2026-naeba/" data-place="{&#34;country&#34;:&#34;日本&#34;,&#34;description&#34;:&#34;Fuji Rock Festival 2026 · 苗场&#34;,&#34;images&#34;:[{&#34;caption&#34;:&#34;苗场滑雪场&#34;,&#34;url&#34;:&#34;/img/travel/fuji-rock-2026-naeba-assets/C75AB79D-0BD3-4808-AA5F-80B756862BFD_1_105_c.webp&#34;},{&#34;caption&#34;:&#34;BADBADNOTGOOD · Field of Heaven&#34;,&#34;url&#34;:&#34;/img/travel/fuji-rock-2026-naeba-assets/E43ED472-6EA4-4A90-B70E-651C4D7E5558_1_201_a.webp&#34;},{&#34;caption&#34;:&#34;溪流与经幡&#34;,&#34;url&#34;:&#34;/img/travel/fuji-rock-2026-naeba-assets/59F70F69-8444-48AA-B92D-B33071013146_1_105_c.webp&#34;}],&#34;lat&#34;:36.7895,&#34;lon&#34;:138.7792,&#34;name&#34;:&#34;Fuji Rock&#34;,&#34;postUrl&#34;:&#34;/travel/fuji-rock-2026-naeba/&#34;,&#34;sortDate&#34;:&#34;2026-07&#34;,&#34;visitDate&#34;:&#34;2026-07&#34;}">
+      <div class="thumb">
+        <img loading="lazy" src="/img/travel/fuji-rock-2026-naeba-assets/C75AB79D-0BD3-4808-AA5F-80B756862BFD_1_105_c.webp" alt="苗场滑雪场">
+        
+      </div>
+      <div class="row"><h3>Fuji Rock</h3><small>2026.07</small></div>
+      <p>Fuji Rock Festival 2026 · 苗场</p>
+    </a>
+    
+    <a class="card"  data-place="{&#34;country&#34;:&#34;日本&#34;,&#34;description&#34;:&#34;七月的新潟，水面盛开蓝色的花&#34;,&#34;images&#34;:[{&#34;caption&#34;:&#34;中庭水面上的蓝色花朵&#34;,&#34;url&#34;:&#34;/img/travel/footprints/niigata-courtyard.webp&#34;}],&#34;lat&#34;:37.9162,&#34;lon&#34;:139.0364,&#34;name&#34;:&#34;新潟&#34;,&#34;postUrl&#34;:&#34;&#34;,&#34;sortDate&#34;:&#34;2026-07&#34;,&#34;visitDate&#34;:&#34;2026-07&#34;}">
+      <div class="thumb">
+        <img loading="lazy" src="/img/travel/footprints/niigata-courtyard.webp" alt="中庭水面上的蓝色花朵">
+        
+      </div>
+      <div class="row"><h3>新潟</h3><small>2026.07</small></div>
+      <p>七月的新潟，水面盛开蓝色的花</p>
+    </a>
+    
+    <a class="card" href="/travel/macau-2026/" data-place="{&#34;country&#34;:&#34;中国&#34;,&#34;description&#34;:&#34;澳门的味道，藏在赌城背后&#34;,&#34;images&#34;:[{&#34;caption&#34;:&#34;Kraftwerk 香港演出现场&#34;,&#34;url&#34;:&#34;/img/travel/澳门知食记-assets/ED773EEB-2421-49A0-8C68-8D1E640DD01B_1_105_c.webp&#34;}],&#34;lat&#34;:22.3193,&#34;lon&#34;:114.1694,&#34;name&#34;:&#34;香港&#34;,&#34;postUrl&#34;:&#34;/travel/macau-2026/&#34;,&#34;sortDate&#34;:&#34;2026-05&#34;,&#34;visitDate&#34;:&#34;2026-05&#34;}">
+      <div class="thumb">
+        <img loading="lazy" src="/img/travel/%e6%be%b3%e9%97%a8%e7%9f%a5%e9%a3%9f%e8%ae%b0-assets/ED773EEB-2421-49A0-8C68-8D1E640DD01B_1_105_c.webp" alt="Kraftwerk 香港演出现场">
+        
+      </div>
+      <div class="row"><h3>香港</h3><small>2026.05</small></div>
+      <p>澳门的味道，藏在赌城背后</p>
+    </a>
+    
+    <a class="card" href="/travel/macau-2026/" data-place="{&#34;country&#34;:&#34;中国&#34;,&#34;description&#34;:&#34;澳门的味道，藏在赌城背后&#34;,&#34;images&#34;:[{&#34;caption&#34;:&#34;澳门&#34;,&#34;url&#34;:&#34;/img/travel/澳门知食记-assets/74C4EFC6-F070-4BD5-B42D-E01BEF9ADA9C_1_105_c.webp&#34;}],&#34;lat&#34;:22.1987,&#34;lon&#34;:113.5439,&#34;name&#34;:&#34;澳门&#34;,&#34;postUrl&#34;:&#34;/travel/macau-2026/&#34;,&#34;sortDate&#34;:&#34;2026-05&#34;,&#34;visitDate&#34;:&#34;2026-05&#34;}">
+      <div class="thumb">
+        <img loading="lazy" src="/img/travel/%e6%be%b3%e9%97%a8%e7%9f%a5%e9%a3%9f%e8%ae%b0-assets/74C4EFC6-F070-4BD5-B42D-E01BEF9ADA9C_1_105_c.webp" alt="澳门">
+        
+      </div>
+      <div class="row"><h3>澳门</h3><small>2026.05</small></div>
+      <p>澳门的味道，藏在赌城背后</p>
+    </a>
+    
+    <a class="card" href="/travel/%e8%8b%b1%e4%bc%a6%e6%b8%b8%e8%ae%b0/" data-place="{&#34;country&#34;:&#34;英国&#34;,&#34;description&#34;:&#34;穿过看台与蓝色冷烟——送别瓜迪奥拉&#34;,&#34;images&#34;:[{&#34;caption&#34;:&#34;曼彻斯特&#34;,&#34;url&#34;:&#34;/img/travel/UK2026-assets/15835946-BC79-4A20-AAE7-01352AC98221_1_105_c.webp&#34;},{&#34;caption&#34;:&#34;伊蒂哈德球场&#34;,&#34;url&#34;:&#34;/img/travel/UK2026-assets/634A6FFD-781F-4BF2-A002-65885057844C_1_105_c.webp&#34;},{&#34;caption&#34;:&#34;国家足球博物馆&#34;,&#34;url&#34;:&#34;/img/travel/UK2026-assets/B3672E42-9528-4993-82C3-50257107229D_1_105_c.webp&#34;}],&#34;lat&#34;:53.4808,&#34;lon&#34;:-2.2426,&#34;name&#34;:&#34;曼彻斯特&#34;,&#34;postUrl&#34;:&#34;/travel/英伦游记/&#34;,&#34;sortDate&#34;:&#34;2026-05&#34;,&#34;visitDate&#34;:&#34;2026-05&#34;}">
+      <div class="thumb">
+        <img loading="lazy" src="/img/travel/UK2026-assets/15835946-BC79-4A20-AAE7-01352AC98221_1_105_c.webp" alt="曼彻斯特">
+        
+      </div>
+      <div class="row"><h3>曼彻斯特</h3><small>2026.05</small></div>
+      <p>穿过看台与蓝色冷烟——送别瓜迪奥拉</p>
+    </a>
+    
+    <a class="card" href="/travel/%e5%bd%93%e6%88%91%e4%bb%ac%e8%ae%a8%e8%ae%ba%e8%8b%b1%e5%9b%bd%e7%88%b5%e5%a3%ab%e6%96%b0%e6%b5%aa%e6%bd%ae%e6%97%b6%e6%88%91%e4%bb%ac%e7%a9%b6%e7%ab%9f%e5%9c%a8%e8%ae%a8%e8%ae%ba%e4%bb%80%e4%b9%88/" data-place="{&#34;country&#34;:&#34;英国&#34;,&#34;description&#34;:&#34;当我们讨论英国爵士新浪潮时，我们究竟在讨论什么&#34;,&#34;images&#34;:[{&#34;caption&#34;:&#34;伦敦&#34;,&#34;url&#34;:&#34;/img/travel/当我们讨论英国爵士新浪潮时，我们究竟在讨论什么-assets/E44E4073-B3FC-4C66-83E8-B9ACF1ED9225_1_105_c.webp&#34;},{&#34;caption&#34;:&#34;Ronnie Scott&#39;s&#34;,&#34;url&#34;:&#34;/img/travel/当我们讨论英国爵士新浪潮时，我们究竟在讨论什么-assets/749AB4BD-7B27-4F7F-86DB-EA731B9A3382_1_105_c.webp&#34;},{&#34;caption&#34;:&#34;London&#34;,&#34;url&#34;:&#34;/img/travel/当我们讨论英国爵士新浪潮时，我们究竟在讨论什么-assets/09A3FBEE-762F-4D84-881A-49907D4DD134_1_105_c.webp&#34;}],&#34;lat&#34;:51.5072,&#34;lon&#34;:-0.1276,&#34;name&#34;:&#34;伦敦&#34;,&#34;postUrl&#34;:&#34;/travel/当我们讨论英国爵士新浪潮时我们究竟在讨论什么/&#34;,&#34;sortDate&#34;:&#34;2026-05&#34;,&#34;visitDate&#34;:&#34;2026-05&#34;}">
+      <div class="thumb">
+        <img loading="lazy" src="/img/travel/%e5%bd%93%e6%88%91%e4%bb%ac%e8%ae%a8%e8%ae%ba%e8%8b%b1%e5%9b%bd%e7%88%b5%e5%a3%ab%e6%96%b0%e6%b5%aa%e6%bd%ae%e6%97%b6%ef%bc%8c%e6%88%91%e4%bb%ac%e7%a9%b6%e7%ab%9f%e5%9c%a8%e8%ae%a8%e8%ae%ba%e4%bb%80%e4%b9%88-assets/E44E4073-B3FC-4C66-83E8-B9ACF1ED9225_1_105_c.webp" alt="伦敦">
+        
+      </div>
+      <div class="row"><h3>伦敦</h3><small>2026.05</small></div>
+      <p>当我们讨论英国爵士新浪潮时，我们究竟在讨论什么</p>
+    </a>
+    
+    <a class="card" href="/travel/2025%e4%b8%9c%e4%ba%ac%e9%9f%b3%e4%b9%90%e4%b9%8b%e6%97%85%e7%9a%84%e5%86%8d%e5%87%ba%e5%8f%91/" data-place="{&#34;country&#34;:&#34;日本&#34;,&#34;description&#34;:&#34;音乐之旅的再出发&#34;,&#34;images&#34;:[{&#34;caption&#34;:&#34;东京都现代美术馆&#34;,&#34;url&#34;:&#34;/img/travel/2025·东京：音乐之旅的再出发-assets/3FE3314D-7827-4850-966B-8B7032448ED7_1_105_c.webp&#34;},{&#34;caption&#34;:&#34;东京塔&#34;,&#34;url&#34;:&#34;/img/travel/2025·东京：音乐之旅的再出发-assets/8BBE1811-7029-43BD-800E-E5D6AD0BC002_1_201_a.webp&#34;}],&#34;lat&#34;:35.6762,&#34;lon&#34;:139.6503,&#34;name&#34;:&#34;东京&#34;,&#34;postUrl&#34;:&#34;/travel/2025东京音乐之旅的再出发/&#34;,&#34;sortDate&#34;:&#34;2025-01&#34;,&#34;visitDate&#34;:&#34;2025-01&#34;}">
+      <div class="thumb">
+        <img loading="lazy" src="/img/travel/2025%c2%b7%e4%b8%9c%e4%ba%ac%ef%bc%9a%e9%9f%b3%e4%b9%90%e4%b9%8b%e6%97%85%e7%9a%84%e5%86%8d%e5%87%ba%e5%8f%91-assets/3FE3314D-7827-4850-966B-8B7032448ED7_1_105_c.webp" alt="东京都现代美术馆">
+        
+      </div>
+      <div class="row"><h3>东京</h3><small>2025.01</small></div>
+      <p>音乐之旅的再出发</p>
+    </a>
+    
+    <a class="card" href="/travel/2025%e6%bf%91%e6%88%b7%e5%86%85%e5%9b%bd%e9%99%85%e8%89%ba%e6%9c%af%e7%a5%ad%e5%b7%a1%e7%a4%bc/" data-place="{&#34;country&#34;:&#34;日本&#34;,&#34;description&#34;:&#34;濑户内国际艺术祭巡礼&#34;,&#34;images&#34;:[{&#34;caption&#34;:&#34;直岛&#34;,&#34;url&#34;:&#34;/img/travel/2025濑户内国际艺术祭巡礼-assets/651E1813-910D-4881-B635-8A6B2A53F8A3_1_105_c.webp&#34;}],&#34;lat&#34;:34.45,&#34;lon&#34;:133.9333,&#34;name&#34;:&#34;濑户内&#34;,&#34;postUrl&#34;:&#34;/travel/2025濑户内国际艺术祭巡礼/&#34;,&#34;sortDate&#34;:&#34;2025-00&#34;,&#34;visitDate&#34;:&#34;2025&#34;}">
+      <div class="thumb">
+        <img loading="lazy" src="/img/travel/2025%e6%bf%91%e6%88%b7%e5%86%85%e5%9b%bd%e9%99%85%e8%89%ba%e6%9c%af%e7%a5%ad%e5%b7%a1%e7%a4%bc-assets/651E1813-910D-4881-B635-8A6B2A53F8A3_1_105_c.webp" alt="直岛">
+        
+      </div>
+      <div class="row"><h3>濑户内</h3><small>2025</small></div>
+      <p>濑户内国际艺术祭巡礼</p>
+    </a>
+    
+    <a class="card" href="/travel/2025%e5%b9%b4%e5%a4%a7%e9%98%aa%e4%b8%96%e5%8d%9a%e4%bc%9a%e6%9c%ad%e8%ae%b0/" data-place="{&#34;country&#34;:&#34;日本&#34;,&#34;description&#34;:&#34;2025年大阪世博会札记&#34;,&#34;images&#34;:[{&#34;caption&#34;:&#34;大阪世博会&#34;,&#34;url&#34;:&#34;/img/travel/2025年大阪世博会札记-assets/BB42C35B-0A65-4784-B7BB-85713CB73EFC_1_105_c.webp&#34;}],&#34;lat&#34;:34.65,&#34;lon&#34;:135.4,&#34;name&#34;:&#34;大阪世博会&#34;,&#34;postUrl&#34;:&#34;/travel/2025年大阪世博会札记/&#34;,&#34;sortDate&#34;:&#34;2025-00&#34;,&#34;visitDate&#34;:&#34;2025&#34;}">
+      <div class="thumb">
+        <img loading="lazy" src="/img/travel/2025%e5%b9%b4%e5%a4%a7%e9%98%aa%e4%b8%96%e5%8d%9a%e4%bc%9a%e6%9c%ad%e8%ae%b0-assets/BB42C35B-0A65-4784-B7BB-85713CB73EFC_1_105_c.webp" alt="大阪世博会">
+        
+      </div>
+      <div class="row"><h3>大阪世博会</h3><small>2025</small></div>
+      <p>2025年大阪世博会札记</p>
+    </a>
+    
+    <a class="card" href="/travel/%e5%a4%a7%e9%a9%ac%e6%b8%b8%e8%ae%b02024/" data-place="{&#34;country&#34;:&#34;马来西亚&#34;,&#34;description&#34;:&#34;食在大马&#34;,&#34;images&#34;:[{&#34;caption&#34;:&#34;旧关仔角&#34;,&#34;url&#34;:&#34;/img/食在大马-assets/cover.webp&#34;},{&#34;caption&#34;:&#34;旧关仔角钟楼&#34;,&#34;url&#34;:&#34;/img/食在大马-assets/F8C5900A-FE98-4DCF-8B04-E73A9CB9A30C_1_201_a.webp&#34;},{&#34;caption&#34;:&#34;海南面包&#34;,&#34;url&#34;:&#34;/img/食在大马-assets/6F734170-B982-4F62-934A-22FF8C6CCE86_1_105_c.webp&#34;}],&#34;lat&#34;:5.4141,&#34;lon&#34;:100.3288,&#34;name&#34;:&#34;槟城&#34;,&#34;postUrl&#34;:&#34;/travel/大马游记2024/&#34;,&#34;sortDate&#34;:&#34;2024-10&#34;,&#34;visitDate&#34;:&#34;2024-10&#34;}">
+      <div class="thumb">
+        <img loading="lazy" src="/img/%e9%a3%9f%e5%9c%a8%e5%a4%a7%e9%a9%ac-assets/cover.webp" alt="旧关仔角">
+        
+      </div>
+      <div class="row"><h3>槟城</h3><small>2024.10</small></div>
+      <p>食在大马</p>
+    </a>
+    
+    <a class="card" href="/travel/%e5%a4%a7%e9%a9%ac%e6%b8%b8%e8%ae%b02024/" data-place="{&#34;country&#34;:&#34;马来西亚&#34;,&#34;description&#34;:&#34;食在大马&#34;,&#34;images&#34;:[{&#34;caption&#34;:&#34;怡保&#34;,&#34;url&#34;:&#34;/img/食在大马-assets/19932375-7D7E-49B6-90C6-0E85E6A32193_1_201_a.webp&#34;}],&#34;lat&#34;:4.5975,&#34;lon&#34;:101.0901,&#34;name&#34;:&#34;怡保&#34;,&#34;postUrl&#34;:&#34;/travel/大马游记2024/&#34;,&#34;sortDate&#34;:&#34;2024-10&#34;,&#34;visitDate&#34;:&#34;2024-10&#34;}">
+      <div class="thumb">
+        <img loading="lazy" src="/img/%e9%a3%9f%e5%9c%a8%e5%a4%a7%e9%a9%ac-assets/19932375-7D7E-49B6-90C6-0E85E6A32193_1_201_a.webp" alt="怡保">
+        
+      </div>
+      <div class="row"><h3>怡保</h3><small>2024.10</small></div>
+      <p>食在大马</p>
+    </a>
+    
+    <a class="card" href="/travel/%e5%a4%a7%e9%a9%ac%e6%b8%b8%e8%ae%b02024/" data-place="{&#34;country&#34;:&#34;马来西亚&#34;,&#34;description&#34;:&#34;食在大马&#34;,&#34;images&#34;:[{&#34;caption&#34;:&#34;吉隆坡&#34;,&#34;url&#34;:&#34;/img/食在大马-assets/CC5BCA8F-130F-4C5C-B0C6-108B21E3FED7_1_105_c.webp&#34;}],&#34;lat&#34;:3.139,&#34;lon&#34;:101.6869,&#34;name&#34;:&#34;吉隆坡&#34;,&#34;postUrl&#34;:&#34;/travel/大马游记2024/&#34;,&#34;sortDate&#34;:&#34;2024-10&#34;,&#34;visitDate&#34;:&#34;2024-10&#34;}">
+      <div class="thumb">
+        <img loading="lazy" src="/img/%e9%a3%9f%e5%9c%a8%e5%a4%a7%e9%a9%ac-assets/CC5BCA8F-130F-4C5C-B0C6-108B21E3FED7_1_105_c.webp" alt="吉隆坡">
+        
+      </div>
+      <div class="row"><h3>吉隆坡</h3><small>2024.10</small></div>
+      <p>食在大马</p>
+    </a>
+    
+    <a class="card" href="/travel/%e5%a4%a7%e9%98%aa%e6%b8%b8%e8%ae%b0%e6%97%b6%e5%85%89%e4%ba%a4%e9%94%99%e4%b8%8b%e7%9a%84%e6%97%a5%e6%9c%ac%e6%8e%a2%e7%b4%a2/" data-place="{&#34;country&#34;:&#34;日本&#34;,&#34;description&#34;:&#34;时光交错下的日本探索&#34;,&#34;images&#34;:[{&#34;caption&#34;:&#34;难波八阪神社&#34;,&#34;url&#34;:&#34;/img/大阪游记/D22F4C9A-23D6-472A-B359-5A9DC656DE03_1_201_a.webp&#34;},{&#34;caption&#34;:&#34;通天阁&#34;,&#34;url&#34;:&#34;/img/大阪游记/6C8F7905-91AC-46AA-BEC9-79AF3A362781_1_105_c.webp&#34;},{&#34;caption&#34;:&#34;新世界&#34;,&#34;url&#34;:&#34;/img/大阪游记/6DA5908E-2DB7-48B0-9254-7B189FB7848A_1_201_a.webp&#34;}],&#34;lat&#34;:34.6937,&#34;lon&#34;:135.5023,&#34;name&#34;:&#34;大阪&#34;,&#34;postUrl&#34;:&#34;/travel/大阪游记时光交错下的日本探索/&#34;,&#34;sortDate&#34;:&#34;2024-05&#34;,&#34;visitDate&#34;:&#34;2024-05&#34;}">
+      <div class="thumb">
+        <img loading="lazy" src="/img/%e5%a4%a7%e9%98%aa%e6%b8%b8%e8%ae%b0/D22F4C9A-23D6-472A-B359-5A9DC656DE03_1_201_a.webp" alt="难波八阪神社">
+        
+      </div>
+      <div class="row"><h3>大阪</h3><small>2024.05</small></div>
+      <p>时光交错下的日本探索</p>
+    </a>
+    
+    <a class="card" href="/travel/%e6%b8%b8%e8%ae%b02024-%e6%98%a5-%e6%98%86%e6%98%8e%e5%a4%a7%e7%90%86/" data-place="{&#34;country&#34;:&#34;中国&#34;,&#34;description&#34;:&#34;春日里的官渡古镇&#34;,&#34;images&#34;:[{&#34;caption&#34;:&#34;昆明 · 官渡古镇&#34;,&#34;url&#34;:&#34;/img/travel/footprints/kunming-guandu.jpg&#34;}],&#34;lat&#34;:24.8801,&#34;lon&#34;:102.8329,&#34;name&#34;:&#34;昆明&#34;,&#34;postUrl&#34;:&#34;/travel/游记2024-春-昆明大理/&#34;,&#34;sortDate&#34;:&#34;2024-04&#34;,&#34;visitDate&#34;:&#34;2024-04&#34;}">
+      <div class="thumb">
+        <img loading="lazy" src="/img/travel/footprints/kunming-guandu.jpg" alt="昆明 · 官渡古镇">
+        
+      </div>
+      <div class="row"><h3>昆明</h3><small>2024.04</small></div>
+      <p>春日里的官渡古镇</p>
+    </a>
+    
+    <a class="card" href="/travel/%e6%b8%b8%e8%ae%b02024-%e6%98%a5-%e6%98%86%e6%98%8e%e5%a4%a7%e7%90%86/" data-place="{&#34;country&#34;:&#34;中国&#34;,&#34;description&#34;:&#34;洱海边的清晨与日落&#34;,&#34;images&#34;:[{&#34;caption&#34;:&#34;洱海落日&#34;,&#34;url&#34;:&#34;/img/travel/footprints/dali-sunset.jpg&#34;},{&#34;caption&#34;:&#34;Dalihub 的秘密空间&#34;,&#34;url&#34;:&#34;/img/travel/footprints/dali-hub.jpg&#34;},{&#34;caption&#34;:&#34;洱海晨光里的丁达尔效应&#34;,&#34;url&#34;:&#34;/img/travel/footprints/dali-light.jpg&#34;}],&#34;lat&#34;:25.6065,&#34;lon&#34;:100.2679,&#34;name&#34;:&#34;大理&#34;,&#34;postUrl&#34;:&#34;/travel/游记2024-春-昆明大理/&#34;,&#34;sortDate&#34;:&#34;2024-04&#34;,&#34;visitDate&#34;:&#34;2024-04&#34;}">
+      <div class="thumb">
+        <img loading="lazy" src="/img/travel/footprints/dali-sunset.jpg" alt="洱海落日">
+        
+      </div>
+      <div class="row"><h3>大理</h3><small>2024.04</small></div>
+      <p>洱海边的清晨与日落</p>
+    </a>
+    
+    <a class="card" href="/travel/%e6%b3%89%e5%b7%9e%e8%a1%8c%e8%ae%b0%e5%8f%a4%e5%9f%8e%e6%bc%ab%e6%ad%a5%e4%b8%8e%e5%91%b3%e8%95%be%e4%b9%8b%e6%97%85/" data-place="{&#34;country&#34;:&#34;中国&#34;,&#34;description&#34;:&#34;古城漫步与味蕾之旅&#34;,&#34;images&#34;:[{&#34;caption&#34;:&#34;泉州&#34;,&#34;url&#34;:&#34;/img/泉州行记：古城漫步与味蕾之旅-assets/0DA901A1-F620-4B8A-A722-63E95EDAA536_1_105_c.webp&#34;},{&#34;caption&#34;:&#34;泉州&#34;,&#34;url&#34;:&#34;/img/泉州行记：古城漫步与味蕾之旅-assets/218DC3D6-D630-49FE-9796-64202907D7E3_1_105_c.webp&#34;}],&#34;lat&#34;:24.8741,&#34;lon&#34;:118.6757,&#34;name&#34;:&#34;泉州&#34;,&#34;postUrl&#34;:&#34;/travel/泉州行记古城漫步与味蕾之旅/&#34;,&#34;sortDate&#34;:&#34;2024-00&#34;,&#34;visitDate&#34;:&#34;2024&#34;}">
+      <div class="thumb">
+        <img loading="lazy" src="/img/%e6%b3%89%e5%b7%9e%e8%a1%8c%e8%ae%b0%ef%bc%9a%e5%8f%a4%e5%9f%8e%e6%bc%ab%e6%ad%a5%e4%b8%8e%e5%91%b3%e8%95%be%e4%b9%8b%e6%97%85-assets/0DA901A1-F620-4B8A-A722-63E95EDAA536_1_105_c.webp" alt="泉州">
+        
+      </div>
+      <div class="row"><h3>泉州</h3><small>2024</small></div>
+      <p>古城漫步与味蕾之旅</p>
+    </a>
+    
+    <a class="card" href="/travel/%e4%b8%8b%e6%b4%8b%e5%90%83%e7%89%9b%e8%82%89%e4%b8%8d%e6%ad%a2%e5%8f%aa%e6%9c%89%e6%bd%ae%e6%b1%95/" data-place="{&#34;country&#34;:&#34;中国&#34;,&#34;description&#34;:&#34;吃牛肉不止只有潮汕&#34;,&#34;images&#34;:[{&#34;caption&#34;:&#34;下洋牛肉&#34;,&#34;url&#34;:&#34;/img/travel/下洋：吃牛肉不止只有潮汕-assets/01E6053F-800F-4EB5-BCCB-77BDC63C202C_1_105_c.webp&#34;}],&#34;lat&#34;:24.6,&#34;lon&#34;:116.95,&#34;name&#34;:&#34;下洋&#34;,&#34;postUrl&#34;:&#34;/travel/下洋吃牛肉不止只有潮汕/&#34;,&#34;sortDate&#34;:&#34;2024-00&#34;,&#34;visitDate&#34;:&#34;2024&#34;}">
+      <div class="thumb">
+        <img loading="lazy" src="/img/travel/%e4%b8%8b%e6%b4%8b%ef%bc%9a%e5%90%83%e7%89%9b%e8%82%89%e4%b8%8d%e6%ad%a2%e5%8f%aa%e6%9c%89%e6%bd%ae%e6%b1%95-assets/01E6053F-800F-4EB5-BCCB-77BDC63C202C_1_105_c.webp" alt="下洋牛肉">
+        
+      </div>
+      <div class="row"><h3>下洋</h3><small>2024</small></div>
+      <p>吃牛肉不止只有潮汕</p>
+    </a>
+    
+    <a class="card" href="/travel/2024-can-festival-%e5%9c%a8%e6%b5%b7%e8%be%b9-%e6%b7%b7%e6%9d%82%e7%9d%80%e9%9b%a8%e6%b0%b4%e5%92%8c%e6%b3%aa%e6%b0%b4-%e5%90%91%e5%90%8e%e6%91%87/" data-place="{&#34;country&#34;:&#34;中国&#34;,&#34;description&#34;:&#34;Can-festival：在海边混杂着雨水和泪水向后摇&#34;,&#34;images&#34;:[{&#34;caption&#34;:&#34;Can-festival&#34;,&#34;url&#34;:&#34;/img/2024-Can-festival/4FEF5AB3-5573-4AB6-A0EB-6483D45FC900_1_105_c.webp&#34;}],&#34;lat&#34;:29.98,&#34;lon&#34;:122.207,&#34;name&#34;:&#34;舟山&#34;,&#34;postUrl&#34;:&#34;/travel/2024-can-festival-在海边-混杂着雨水和泪水-向后摇/&#34;,&#34;sortDate&#34;:&#34;2024-00&#34;,&#34;visitDate&#34;:&#34;2024&#34;}">
+      <div class="thumb">
+        <img loading="lazy" src="/img/2024-Can-festival/4FEF5AB3-5573-4AB6-A0EB-6483D45FC900_1_105_c.webp" alt="Can-festival">
+        
+      </div>
+      <div class="row"><h3>舟山</h3><small>2024</small></div>
+      <p>Can-festival：在海边混杂着雨水和泪水向后摇</p>
+    </a>
+    
+  </div>
+</article>
+<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script defer src="/js/travel-map.js"></script>
 
-<script>
-const travelLocations = [{"country":"日本","description":"时光交错下的日本探索","images":[{"caption":"难波八阪神社","url":"/img/大阪游记/D22F4C9A-23D6-472A-B359-5A9DC656DE03_1_201_a.webp"},{"caption":"通天阁","url":"/img/大阪游记/6C8F7905-91AC-46AA-BEC9-79AF3A362781_1_105_c.webp"},{"caption":"新世界","url":"/img/大阪游记/6DA5908E-2DB7-48B0-9254-7B189FB7848A_1_201_a.webp"}],"lat":34.6937,"lon":135.5023,"name":"大阪","postUrl":"/travel/大阪游记时光交错下的日本探索/","visitDate":"2024-05"},{"country":"日本","description":"音乐之旅的再出发","images":[{"caption":"东京都现代美术馆","url":"/img/travel/2025·东京：音乐之旅的再出发-assets/3FE3314D-7827-4850-966B-8B7032448ED7_1_105_c.webp"},{"caption":"东京塔","url":"/img/travel/2025·东京：音乐之旅的再出发-assets/8BBE1811-7029-43BD-800E-E5D6AD0BC002_1_201_a.webp"}],"lat":35.6762,"lon":139.6503,"name":"东京","postUrl":"/travel/2025东京音乐之旅的再出发/","visitDate":"2025-01"},{"country":"日本","description":"Fuji Rock Festival 2026 · 苗场","images":[{"caption":"苗场滑雪场","url":"/img/travel/fuji-rock-2026-naeba-assets/C75AB79D-0BD3-4808-AA5F-80B756862BFD_1_105_c.webp"},{"caption":"BADBADNOTGOOD · Field of Heaven","url":"/img/travel/fuji-rock-2026-naeba-assets/E43ED472-6EA4-4A90-B70E-651C4D7E5558_1_201_a.webp"},{"caption":"溪流与经幡","url":"/img/travel/fuji-rock-2026-naeba-assets/59F70F69-8444-48AA-B92D-B33071013146_1_105_c.webp"}],"lat":36.7895,"lon":138.7792,"name":"Fuji Rock","postUrl":"/travel/fuji-rock-2026-naeba/","visitDate":"2026-07"},{"country":"日本","description":"新澙","images":[],"lat":37.9162,"lon":139.0364,"name":"新澙","postUrl":"","visitDate":"2026-07"},{"country":"日本","description":"濑户内国际艺术祭巡礼","images":[{"caption":"直岛","url":"/img/travel/2025濑户内国际艺术祭巡礼-assets/651E1813-910D-4881-B635-8A6B2A53F8A3_1_105_c.webp"}],"lat":34.45,"lon":133.9333,"name":"濑户内","postUrl":"/travel/2025濑户内国际艺术祭巡礼/","visitDate":"2025"},{"country":"日本","description":"2025年大阪世博会札记","images":[{"caption":"大阪世博会","url":"/img/travel/2025年大阪世博会札记-assets/BB42C35B-0A65-4784-B7BB-85713CB73EFC_1_105_c.webp"}],"lat":34.65,"lon":135.4,"name":"大阪世博会","postUrl":"/travel/2025年大阪世博会札记/","visitDate":"2025"},{"country":"乌兹别克斯坦","description":"塔什干：现代主义建筑、地下宫殿与巴扎日常","images":[{"caption":"乌兹别克斯坦酒店 · 现代主义地标","url":"/img/travel/游记-乌兹别克-assets/f239ea4748-20261012-220639-a885c4.webp"},{"caption":"宇航员地铁站 · 地下宫殿","url":"/img/travel/游记-乌兹别克-assets/c67ae22045-20261012-213505-6f6b55.webp"},{"caption":"Chorsu 巴扎 · 蓝绿色穹顶下的市场","url":"/img/travel/游记-乌兹别克-assets/0d842de0ae-20261012-215924-471fcb.webp"}],"lat":41.2995,"lon":69.2401,"name":"塔什干","postUrl":"/travel/游记-乌兹别克/","visitDate":"2026-10"},{"country":"乌兹别克斯坦","description":"撒马尔罕：雷吉斯坦的暮色与蓝色陵墓之间","images":[{"caption":"暮色中的雷吉斯坦广场","url":"/img/travel/游记-乌兹别克-assets/a400a18fb7-20261012-221139-203907.webp"},{"caption":"古尔-艾米尔陵 · 帖木儿的长眠之地","url":"/img/travel/游记-乌兹别克-assets/0c2f50b610-20261012-220832-6e05ea.webp"},{"caption":"夏伊·辛达 · 蓝色陵墓长街","url":"/img/travel/游记-乌兹别克-assets/d8371d5f61-20261012-221354-39b6ec.webp"}],"lat":39.6542,"lon":66.9597,"name":"撒马尔罕","postUrl":"/travel/游记-乌兹别克/","visitDate":"2026-10"},{"country":"马来西亚","description":"食在大马","images":[{"caption":"旧关仔角","url":"/img/食在大马-assets/cover.webp"},{"caption":"旧关仔角钟楼","url":"/img/食在大马-assets/F8C5900A-FE98-4DCF-8B04-E73A9CB9A30C_1_201_a.webp"},{"caption":"海南面包","url":"/img/食在大马-assets/6F734170-B982-4F62-934A-22FF8C6CCE86_1_105_c.webp"}],"lat":5.4141,"lon":100.3288,"name":"槟城","postUrl":"/travel/大马游记2024/","visitDate":"2024-10"},{"country":"马来西亚","description":"食在大马","images":[{"caption":"怡保","url":"/img/食在大马-assets/19932375-7D7E-49B6-90C6-0E85E6A32193_1_201_a.webp"}],"lat":4.5975,"lon":101.0901,"name":"怡保","postUrl":"/travel/大马游记2024/","visitDate":"2024-10"},{"country":"马来西亚","description":"食在大马","images":[{"caption":"吉隆坡","url":"/img/食在大马-assets/CC5BCA8F-130F-4C5C-B0C6-108B21E3FED7_1_105_c.webp"}],"lat":3.139,"lon":101.6869,"name":"吉隆坡","postUrl":"/travel/大马游记2024/","visitDate":"2024-10"},{"country":"中国","description":"2024春 昆明大理","images":[],"lat":24.8801,"lon":102.8329,"name":"昆明","postUrl":"/travel/游记2024-春-昆明大理/","visitDate":"2024-04"},{"country":"中国","description":"2024春 昆明大理","images":[],"lat":25.6065,"lon":100.2679,"name":"大理","postUrl":"/travel/游记2024-春-昆明大理/","visitDate":"2024-04"},{"country":"中国","description":"古城漫步与味蕾之旅","images":[{"caption":"泉州","url":"/img/泉州行记：古城漫步与味蕾之旅-assets/0DA901A1-F620-4B8A-A722-63E95EDAA536_1_105_c.webp"},{"caption":"泉州","url":"/img/泉州行记：古城漫步与味蕾之旅-assets/218DC3D6-D630-49FE-9796-64202907D7E3_1_105_c.webp"}],"lat":24.8741,"lon":118.6757,"name":"泉州","postUrl":"/travel/泉州行记古城漫步与味蕾之旅/","visitDate":"2024"},{"country":"中国","description":"吃牛肉不止只有潮汕","images":[{"caption":"下洋牛肉","url":"/img/travel/下洋：吃牛肉不止只有潮汕-assets/01E6053F-800F-4EB5-BCCB-77BDC63C202C_1_105_c.webp"}],"lat":24.6,"lon":116.95,"name":"下洋","postUrl":"/travel/下洋吃牛肉不止只有潮汕/","visitDate":"2024"},{"country":"中国","description":"澳门的味道，藏在赌城背后","images":[{"caption":"Kraftwerk 香港演出现场","url":"/img/travel/澳门知食记-assets/ED773EEB-2421-49A0-8C68-8D1E640DD01B_1_105_c.webp"}],"lat":22.3193,"lon":114.1694,"name":"香港","postUrl":"/travel/macau-2026/","visitDate":"2026-05"},{"country":"中国","description":"澳门的味道，藏在赌城背后","images":[{"caption":"澳门","url":"/img/travel/澳门知食记-assets/74C4EFC6-F070-4BD5-B42D-E01BEF9ADA9C_1_105_c.webp"}],"lat":22.1987,"lon":113.5439,"name":"澳门","postUrl":"/travel/macau-2026/","visitDate":"2026-05"},{"country":"中国","description":"Can-festival：在海边混杂着雨水和泪水向后摇","images":[],"lat":29.98,"lon":122.207,"name":"舟山","postUrl":"/travel/2024-can-festival-在海边-混杂着雨水和泪水-向后摇/","visitDate":"2024"},{"country":"英国","description":"穿过看台与蓝色冷烟——送别瓜迪奥拉","images":[{"caption":"曼彻斯特","url":"/img/travel/UK2026-assets/15835946-BC79-4A20-AAE7-01352AC98221_1_105_c.webp"},{"caption":"伊蒂哈德球场","url":"/img/travel/UK2026-assets/634A6FFD-781F-4BF2-A002-65885057844C_1_105_c.webp"},{"caption":"国家足球博物馆","url":"/img/travel/UK2026-assets/B3672E42-9528-4993-82C3-50257107229D_1_105_c.webp"}],"lat":53.4808,"lon":-2.2426,"name":"曼彻斯特","postUrl":"/travel/英伦游记/","visitDate":"2026-05"},{"country":"英国","description":"当我们讨论英国爵士新浪潮时，我们究竟在讨论什么","images":[{"caption":"伦敦","url":"/img/travel/当我们讨论英国爵士新浪潮时，我们究竟在讨论什么-assets/E44E4073-B3FC-4C66-83E8-B9ACF1ED9225_1_105_c.webp"},{"caption":"Ronnie Scott's","url":"/img/travel/当我们讨论英国爵士新浪潮时，我们究竟在讨论什么-assets/749AB4BD-7B27-4F7F-86DB-EA731B9A3382_1_105_c.webp"},{"caption":"London","url":"/img/travel/当我们讨论英国爵士新浪潮时，我们究竟在讨论什么-assets/09A3FBEE-762F-4D84-881A-49907D4DD134_1_105_c.webp"}],"lat":51.5072,"lon":-0.1276,"name":"伦敦","postUrl":"/travel/当我们讨论英国爵士新浪潮时，我们究竟在讨论什么/","visitDate":"2026-05"}];
-</script>
-
-
-<script src="/js/travel-map.js"></script>
     </main>
     
 <footer class="footer">
