@@ -62,6 +62,11 @@
       text.textContent = title;
       marker.bindTooltip(text, { direction: 'top', offset: [0, -12] });
       marker.on('click', () => {
+        root.dispatchEvent(new CustomEvent('travel:marker', {
+          bubbles: true,
+          detail: { marker_type: multi ? 'cluster' : 'place', place_count: members.length,
+            place_name: multi ? undefined : members[0].name },
+        }));
         if (multi)
           map.fitBounds(members.map(position), {
             padding: [56, 56],

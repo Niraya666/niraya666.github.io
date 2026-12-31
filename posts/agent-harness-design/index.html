@@ -11,7 +11,7 @@
 <meta name="author" content="LZY">
 <link rel="canonical" href="https://niraya666.github.io/posts/agent-harness-design/">
 <meta name="google-site-verification" content="M1YUxY_qHBmACigKjjJbDVeIPpRzBmrbklcOs1NvowQ">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.b609c58d5c11bb90b1a54e04005d74ad1ddf22165eb79f5533967e57df9c3b50.css" integrity="sha256-tgnFjVwRu5CxpU4EAF10rR3fIhZet59VM5Z&#43;V9&#43;cO1A=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.089dee205b88ed7876f096b799ce761ab719216418f8efb8fea9c189d402c377.css" integrity="sha256-CJ3uIFuI7Xh28Ja3mc52GrcZIWQY&#43;O&#43;4/qnBidQCw3c=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://niraya666.github.io/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="https://niraya666.github.io/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://niraya666.github.io/favicon-32x32.png">
@@ -58,6 +58,8 @@
 
     </style>
 </noscript>
+<script defer src="/js/reading-events.min.dec0708c5d9eea2834230048c68c1bcf666ea106070ea15d54100c3aff28451d.js" integrity="sha256-3sBwjF2e6ig0IwBIxowbz2ZuoQYHDqFdVBAMOv8oRR0="
+        data-section="posts" data-local="false"></script>
 
       <script async src="https://www.googletagmanager.com/gtag/js?id=G-9KEC0300HT"></script>
       <script>
@@ -502,7 +504,7 @@
 <p><strong>执行环境（Execution Environment）</strong>：承载代码、脚本、配置、输入输出和运行结果</p>
 </li>
 <li>
-<p><strong>隔离边界（Sandbox）</strong>：通过受控目录、虚拟文件系统或沙箱环境限制 Agent 的操作范围与权限</p>
+<p><strong>隔离边界（Sandbox）</strong>：通过受控目录、虚拟文件系统或<a href="/posts/agent-infra-sandbox/">沙箱环境</a>限制 Agent 的操作范围与权限</p>
 </li>
 </ul>
 <p>在这篇文章中 <a href="https://arxiv.org/abs/2512.05470">Everything is Context: Agentic File System Abstraction for Context Engineering</a>，借用了Unix 哲学中的“Everything is a file” 理念，之于 agent的file-system中。</p>
@@ -567,7 +569,7 @@
 <p><strong>MCP / Plugins</strong></p>
 <p>MCP是一个协议层，不是 Harness 本体。支持 MCP 当然是个加分项，但它解决的是&quot;如何暴露外部资源&quot;的问题，而非&quot;Harness 应该具备哪些核心能力&quot;的问题。</p>
 <p><strong>Memory</strong></p>
-<p>Memory 无疑是重要的，但截至目前，业内尚未形成共识的形态。无论是 OpenClaw 还是 Claude Code，普遍采用基于 Markdown 文件的轻量级记忆方案。这种&quot;文件即记忆&quot;的方式虽然朴素，却恰好符合 Harness 的极简哲学——与其造一个复杂的记忆数据库，不如让 Agent 用最熟悉的文件接口来管理自己的长期状态。</p>
+<p>Memory 无疑是重要的，但截至目前，业内尚未形成共识的形态。无论是 OpenClaw 还是 <a href="/posts/cc-memory/">Claude Code</a>，普遍采用基于 Markdown 文件的轻量级记忆方案。这种&quot;文件即记忆&quot;的方式虽然朴素，却恰好符合 Harness 的极简哲学——与其造一个复杂的记忆数据库，不如让 Agent 用最熟悉的文件接口来管理自己的长期状态。</p>
 <p><strong>Agent Team and Multi-agent</strong></p>
 <p>扩展到多 Agent 时，每个 Agent 内部的 Harness 组件<strong>完全不变</strong>——同样的 agent loop、同样的 context 管理、同样的原子工具。唯一新增的是 Agent 之间的<strong>连接方式</strong>。</p>
 <p>如果你的 Harness 为单 Agent 设计得足够好，扩展到 team 时，90% 的基础设施可以直接复用。Subagent 和 Agent Team Member 的区别可以用下表概括：</p>
@@ -669,6 +671,42 @@
 
 
   </div>
+
+  
+  <aside class="further-reading" aria-labelledby="further-title">
+    <h2 id="further-title">延伸阅读</h2>
+    <ol>
+    
+      <li><a href="/posts/agent-infra-sandbox/" data-position="1" data-source="editorial">
+        <span class="reading-num" aria-hidden="true">01</span>
+        <span>Agent Infra: sandbox技术和选型</span>
+        <span class="reading-time">9 分钟</span>
+        <span class="reading-arrow" aria-hidden="true">→</span>
+      </a></li>
+    
+      <li><a href="/posts/cc-memory/" data-position="2" data-source="editorial">
+        <span class="reading-num" aria-hidden="true">02</span>
+        <span>【Agent-memory】拆解 Claude Code 的记忆架构</span>
+        <span class="reading-time">26 分钟</span>
+        <span class="reading-arrow" aria-hidden="true">→</span>
+      </a></li>
+    
+      <li><a href="/posts/agent-traj2skills/" data-position="3" data-source="editorial">
+        <span class="reading-num" aria-hidden="true">03</span>
+        <span>从 Agent Trajectory 到 Agent Skill：如何把历史经验变成复利</span>
+        <span class="reading-time">15 分钟</span>
+        <span class="reading-arrow" aria-hidden="true">→</span>
+      </a></li>
+    
+      <li><a href="/posts/agent-eval-guide-01/" data-position="4" data-source="editorial">
+        <span class="reading-num" aria-hidden="true">04</span>
+        <span>Agent Eval 实践指南 开篇01: 系统越复杂，评估越要先行</span>
+        <span class="reading-time">5 分钟</span>
+        <span class="reading-arrow" aria-hidden="true">→</span>
+      </a></li>
+    
+    </ol>
+  </aside>
 
   <footer class="post-footer">
     <ul class="post-tags">
