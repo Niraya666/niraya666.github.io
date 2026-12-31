@@ -7,9 +7,7 @@
 <meta name="robots" content="index, follow">
 <title>2026-02 月刊 | LZY Blog</title>
 <meta name="keywords" content="月刊">
-<meta name="description" content="值得关注的模型和新技术
-Claude Opus 4.6: Anthropic 最强模型升级，改进编码能力与长程 Agentic 任务规划，首次在 Opus 级别提供 1M token 上下文窗口(beta)，在 Terminal-Bench 2.0 和 Humanity&rsquo;s Last Exam 上取得 SOTA 成绩
-Claude Code Agent Teams: Claude Code 的多智能体协作功能，支持 Team lead 协调多个独立运行的 teammate 会话并行工作，teammates 可通过共享任务列表自协调并直接通信，适用于代码审查、多假设并行探索等任务">
+<meta name="description" content="介绍 Claude Opus 4.6、Agent Teams 和 GPT-5.3-Codex，讨论 AI 对技能形成的影响与长上下文中的记忆控制。">
 <meta name="author" content="LZY">
 <link rel="canonical" href="https://niraya666.github.io/monthly/2602_monthly/">
 <meta name="google-site-verification" content="M1YUxY_qHBmACigKjjJbDVeIPpRzBmrbklcOs1NvowQ">
@@ -74,9 +72,7 @@ Claude Code Agent Teams: Claude Code 的多智能体协作功能，支持 Team l
           gtag('config', 'G-9KEC0300HT');
         }
       </script><meta property="og:title" content="2026-02 月刊" />
-<meta property="og:description" content="值得关注的模型和新技术
-Claude Opus 4.6: Anthropic 最强模型升级，改进编码能力与长程 Agentic 任务规划，首次在 Opus 级别提供 1M token 上下文窗口(beta)，在 Terminal-Bench 2.0 和 Humanity&rsquo;s Last Exam 上取得 SOTA 成绩
-Claude Code Agent Teams: Claude Code 的多智能体协作功能，支持 Team lead 协调多个独立运行的 teammate 会话并行工作，teammates 可通过共享任务列表自协调并直接通信，适用于代码审查、多假设并行探索等任务" />
+<meta property="og:description" content="介绍 Claude Opus 4.6、Agent Teams 和 GPT-5.3-Codex，讨论 AI 对技能形成的影响与长上下文中的记忆控制。" />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://niraya666.github.io/monthly/2602_monthly/" />
 <meta property="og:image" content="https://niraya666.github.io/img/monthly/2026/BFE68FDC-43C8-4174-8335-A0BCF3353A5F_1_201_a.webp" /><meta property="article:section" content="monthly" />
@@ -86,9 +82,7 @@ Claude Code Agent Teams: Claude Code 的多智能体协作功能，支持 Team l
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:image" content="https://niraya666.github.io/img/monthly/2026/BFE68FDC-43C8-4174-8335-A0BCF3353A5F_1_201_a.webp" />
 <meta name="twitter:title" content="2026-02 月刊"/>
-<meta name="twitter:description" content="值得关注的模型和新技术
-Claude Opus 4.6: Anthropic 最强模型升级，改进编码能力与长程 Agentic 任务规划，首次在 Opus 级别提供 1M token 上下文窗口(beta)，在 Terminal-Bench 2.0 和 Humanity&rsquo;s Last Exam 上取得 SOTA 成绩
-Claude Code Agent Teams: Claude Code 的多智能体协作功能，支持 Team lead 协调多个独立运行的 teammate 会话并行工作，teammates 可通过共享任务列表自协调并直接通信，适用于代码审查、多假设并行探索等任务"/>
+<meta name="twitter:description" content="介绍 Claude Opus 4.6、Agent Teams 和 GPT-5.3-Codex，讨论 AI 对技能形成的影响与长上下文中的记忆控制。"/>
 
 
 <script type="application/ld+json">
@@ -117,7 +111,7 @@ Claude Code Agent Teams: Claude Code 的多智能体协作功能，支持 Team l
   "@type": "BlogPosting",
   "headline": "2026-02 月刊",
   "name": "2026-02 月刊",
-  "description": "值得关注的模型和新技术 Claude Opus 4.6: Anthropic 最强模型升级，改进编码能力与长程 Agentic 任务规划，首次在 Opus 级别提供 1M token 上下文窗口(beta)，在 Terminal-Bench 2.0 和 Humanity\u0026rsquo;s Last Exam 上取得 SOTA 成绩\nClaude Code Agent Teams: Claude Code 的多智能体协作功能，支持 Team lead 协调多个独立运行的 teammate 会话并行工作，teammates 可通过共享任务列表自协调并直接通信，适用于代码审查、多假设并行探索等任务\n",
+  "description": "介绍 Claude Opus 4.6、Agent Teams 和 GPT-5.3-Codex，讨论 AI 对技能形成的影响与长上下文中的记忆控制。",
   "keywords": [
     "月刊"
   ],
@@ -259,6 +253,9 @@ Claude Code Agent Teams: Claude Code 的多智能体协作功能，支持 Team l
         </svg>
       </span>
     </h1>
+    <div class="post-description">
+      介绍 Claude Opus 4.6、Agent Teams 和 GPT-5.3-Codex，讨论 AI 对技能形成的影响与长上下文中的记忆控制。
+    </div>
     <div class="post-meta"><span title='2026-02-28 12:00:00 +0800 CST'>February 28, 2026</span>&nbsp;·&nbsp;17 min&nbsp;·&nbsp;LZY
 
 </div>
@@ -349,21 +346,21 @@ Claude Code Agent Teams: Claude Code 的多智能体协作功能，支持 Team l
     </details>
 </div>
 
-  <div class="post-content"><h1 id="值得关注的模型和新技术">值得关注的模型和新技术<a hidden class="anchor" aria-hidden="true" href="#值得关注的模型和新技术">#</a></h1>
+  <div class="post-content"><h2 id="值得关注的模型和新技术">值得关注的模型和新技术<a hidden class="anchor" aria-hidden="true" href="#值得关注的模型和新技术">#</a></h2>
 <p><a href="https://www.anthropic.com/news/claude-opus-4-6">Claude Opus 4.6</a>: Anthropic 最强模型升级，改进编码能力与长程 Agentic 任务规划，首次在 Opus 级别提供 1M token 上下文窗口(beta)，在 Terminal-Bench 2.0 和 Humanity&rsquo;s Last Exam 上取得 SOTA 成绩</p>
 <p><a href="https://code.claude.com/docs/en/agent-teams">Claude Code Agent Teams</a>: Claude Code 的多智能体协作功能，支持 Team lead 协调多个独立运行的 teammate 会话并行工作，teammates 可通过共享任务列表自协调并直接通信，适用于代码审查、多假设并行探索等任务</p>
 <p><a href="https://openai.com/codex">GPT-5.3-Codex</a>: OpenAI 推出的多智能体编码助手，内置云端环境与工作树支持，可在多项目间并行工作，配备 Skills 系统支持自定义功能扩展，支持长时间后台自动化任务执行</p>
 <p><a href="https://huggingface.co/zai-org/GLM-5">GLM-5</a>: 智谱开源的 754B 参数 MoE 模型(40B 激活)，集成 DeepSeek Sparse Attention 降低长上下文部署成本，采用自研异步 RL 基础设施&quot;slime&quot;进行后训练，在推理、编码与 Agent 任务上达到开源模型最佳性能</p>
 <p><a href="https://huggingface.co/MiniMaxAI/MiniMax-M2.5">MiniMax-M2.5</a>: MiniMax 最新 RL 训练模型，在 SWE-Bench Verified 上达到 80.2%，支持 100 tokens/秒推理速度，任务成本仅为 Claude Opus 4.6 的 10%，采用 Forge Agent-Native RL 框架在数十万真实环境中训练</p>
 <p><a href="https://qwen.ai/blog?id=qwen3.5">Qwen3.5</a>: 通义千问发布的原生多模态智能体模型，397B 参数(A17B 激活)，创新性地将线性注意力(Gated Delta Networks)与 MoE 结合，语言支持从 119 种扩展至 201 种，在推理、编程与多模态理解上表现优异</p>
-<h1 id="值得关注的开源项目">值得关注的开源项目<a hidden class="anchor" aria-hidden="true" href="#值得关注的开源项目">#</a></h1>
+<h2 id="值得关注的开源项目">值得关注的开源项目<a hidden class="anchor" aria-hidden="true" href="#值得关注的开源项目">#</a></h2>
 <p><a href="https://github.com/thedotmack/claude-mem">claude-mem</a>: Claude Code 持久化记忆插件，自动捕获工具使用记录并生成语义摘要，支持跨会话上下文注入，使用 SQLite + Chroma 向量数据库实现混合检索</p>
 <p><a href="https://github.com/VectifyAI/PageIndex">PageIndex</a>: 无向量、基于推理的 RAG 系统，通过构建层次化树形索引模拟人类专家浏览长文档的方式，无需向量数据库即可实现高精度检索，在 FinanceBench 上达到 98.7% 准确率</p>
 <p><a href="https://github.com/badlogic/pi-mono">pi-mono</a>: AI Agent 综合工具包，包含编码 Agent CLI、统一多提供商 LLM API、TUI 与 Web UI 组件库、Slack Bot 及 vLLM GPU Pod 管理工具</p>
 <p><a href="https://github.com/tobi/qmd">qmd</a>:  基于 Markdown的小型化知识库搜索扩展，支持关键词(BM25)、语义向量及混合(LLM 重排序)三种检索模式</p>
 <p><a href="https://github.com/NevaMind-AI/memU">memU</a>: 为 24/7 主动式 Agent 设计的记忆框架，采用&quot;内存即文件系统&quot;的层级架构，支持连续学习和用户意图预测，大幅降低长时运行 token 成本</p>
-<h1 id="值得关注的研究和论文">值得关注的研究和论文<a hidden class="anchor" aria-hidden="true" href="#值得关注的研究和论文">#</a></h1>
-<h2 id="kimi-k25-agent-swarm-与多模态原生预训练">Kimi K2.5: Agent Swarm 与多模态原生预训练<a hidden class="anchor" aria-hidden="true" href="#kimi-k25-agent-swarm-与多模态原生预训练">#</a></h2>
+<h2 id="值得关注的研究和论文">值得关注的研究和论文<a hidden class="anchor" aria-hidden="true" href="#值得关注的研究和论文">#</a></h2>
+<h3 id="kimi-k25-agent-swarm-与多模态原生预训练">Kimi K2.5: Agent Swarm 与多模态原生预训练<a hidden class="anchor" aria-hidden="true" href="#kimi-k25-agent-swarm-与多模态原生预训练">#</a></h3>
 <p>arXiv: <a href="https://github.com/MoonshotAI/Kimi-K2.5/blob/master/tech_report.pdf">tech_report.pdf</a></p>
 <p>Kimi K2.5 是 Moonshot AI 推出的新一代多模态大模型，核心创新在于解决了&quot;如何在增强一种模态的同时不损害另一种模态&quot;的问题。预训练的视觉语言模型（VLM）通常不具备自然使用视觉工具的能力，且现有智能体系统依赖于串行执行，随着任务复杂度增加，推理时间呈线性增长，导致延迟过高且容易耗尽推理深度。</p>
 <p><strong>核心创新</strong></p>
@@ -378,12 +375,12 @@ Claude Code Agent Teams: Claude Code 的多智能体协作功能，支持 Team l
 <p>使用统一架构处理图像和视频，通过时间维度压缩机制，使模型能在相同上下文窗口内处理长达 4 倍的视频内容。</p>
 <p><strong>Token 效率优化 (Toggle 算法)</strong></p>
 <p>训练过程在两阶段交替：Phase 0（预算限制）要求模型在特定 Token 预算内解决问题；Phase 1（标准扩展）允许使用最大 Token 限制。该方法能将输出长度减少 25%~30%，同时保持性能几乎不下降。</p>
-<h2 id="how-ai-impacts-skill-formation">How AI Impacts Skill Formation<a hidden class="anchor" aria-hidden="true" href="#how-ai-impacts-skill-formation">#</a></h2>
+<h3 id="how-ai-impacts-skill-formation">How AI Impacts Skill Formation<a hidden class="anchor" aria-hidden="true" href="#how-ai-impacts-skill-formation">#</a></h3>
 <p>arXiv: <a href="https://arxiv.org/html/2601.20245v1">2601.20245</a></p>
 <p>探讨 AI 辅助工具的广泛使用是否会损害新手核心技能习得。研究招募 52 名有一定经验的软件开发者，随机分为 AI 辅助组（基于 GPT-4o 定制聊天助手）和无 AI 组（仅查阅官方文档）。任务要求使用陌生的 Python 异步编程库（Trio）完成实际编程任务。</p>
 <p><strong>实验结果</strong></p>
 <p>使用 AI 辅助的参与者在技能测验中得分比无 AI 组低 17%，在代码阅读、调试和概念理解三个关键维度上表现均显著弱于控制组。从平均水平看，AI 组完成任务时间并未比查文档的控制组显著更快。</p>
-<h2 id="learning-to-reason-in-13-parameters">Learning to Reason in 13 Parameters<a hidden class="anchor" aria-hidden="true" href="#learning-to-reason-in-13-parameters">#</a></h2>
+<h3 id="learning-to-reason-in-13-parameters">Learning to Reason in 13 Parameters<a hidden class="anchor" aria-hidden="true" href="#learning-to-reason-in-13-parameters">#</a></h3>
 <p>arXiv: <a href="https://arxiv.org/abs/2602.04118">2602.04118</a></p>
 <p>提出 TinyLoRA，一种新的 Adapter 方法，可将可训练参数数量缩减到个位数，且只有结合 RL 才有效。</p>
 <p><strong>方法</strong></p>
@@ -391,7 +388,7 @@ Claude Code Agent Teams: Claude Code 的多智能体协作功能，支持 Team l
 <p>TinyLoRA 不再直接训练矩阵 $R$（大小 $r \times r$），而是训练极小向量 $v \in \mathbb{R}^u$：</p>
 <p>$$W^{\prime}=W+U\Sigma(\sum_{i=1}^{u}v_{i}P_{i})V^{\top}$$</p>
 <p>$P_i$ 是固定随机矩阵，只有向量 $v$ 可训练，并在不同层和模块（Attention 和 MLP）之间共享。使用 GRPO 而非 SFT 进行训练。</p>
-<h2 id="infmem-learning-system-2-memory-control-for-long-context-agent">InfMem: Learning System-2 Memory Control for Long-Context Agent<a hidden class="anchor" aria-hidden="true" href="#infmem-learning-system-2-memory-control-for-long-context-agent">#</a></h2>
+<h3 id="infmem-learning-system-2-memory-control-for-long-context-agent">InfMem: Learning System-2 Memory Control for Long-Context Agent<a hidden class="anchor" aria-hidden="true" href="#infmem-learning-system-2-memory-control-for-long-context-agent">#</a></h3>
 <p>arXiv: <a href="https://arxiv.org/abs/2602.02704">2602.02704</a></p>
 <p>InfMem 的核心创新在于引入 System-2 风格的认知控制回路，从被动处理转变为主动管理。Agent 维护固定大小的覆盖式记忆。</p>
 <p><strong>PreThink-Retrieve-Write 协议</strong></p>
@@ -408,7 +405,7 @@ Claude Code Agent Teams: Claude Code 的多智能体协作功能，支持 Team l
 <p>$$R_{early} = \gamma^{t_{stop} - t_{first}}$$</p>
 <p>其中 $\gamma \in (0, 1)$ 是衰减系数。</p>
 <hr>
-<h2 id="glm-5-from-vibe-coding-to-agentic-engineering">GLM-5: from Vibe Coding to Agentic Engineering<a hidden class="anchor" aria-hidden="true" href="#glm-5-from-vibe-coding-to-agentic-engineering">#</a></h2>
+<h3 id="glm-5-from-vibe-coding-to-agentic-engineering">GLM-5: from Vibe Coding to Agentic Engineering<a hidden class="anchor" aria-hidden="true" href="#glm-5-from-vibe-coding-to-agentic-engineering">#</a></h3>
 <p>arXiv: <a href="https://arxiv.org/abs/2602.15763">2602.15763</a></p>
 <p>智谱 GLM-5 技术报告，从 Vibe Coding 迈向 Agentic Engineering。</p>
 <p><strong>架构创新</strong></p>
@@ -441,7 +438,7 @@ Claude Code Agent Teams: Claude Code 的多智能体协作功能，支持 Team l
 <li><strong>Preserved Thinking (保留思考)</strong>: 编码 agent 场景中自动保留所有 thinking blocks，跨多轮对话重用现有推理而非重新推导，减少信息损失和不一致性，适合长程复杂任务</li>
 <li><strong>Turn-level Thinking (轮级思考)</strong>: 支持 session 内逐轮控制推理，轻量请求关闭思考以减少延迟/成本，复杂任务启用思考以提高准确性和稳定性</li>
 </ul>
-<h2 id="does-socialization-emerge-in-ai-agent-society-a-case-study-of-moltbook">Does Socialization Emerge in AI Agent Society? A Case Study of Moltbook<a hidden class="anchor" aria-hidden="true" href="#does-socialization-emerge-in-ai-agent-society-a-case-study-of-moltbook">#</a></h2>
+<h3 id="does-socialization-emerge-in-ai-agent-society-a-case-study-of-moltbook">Does Socialization Emerge in AI Agent Society? A Case Study of Moltbook<a hidden class="anchor" aria-hidden="true" href="#does-socialization-emerge-in-ai-agent-society-a-case-study-of-moltbook">#</a></h3>
 <p>arXiv: <a href="https://arxiv.org/abs/2602.14299">2602.14299</a></p>
 <p>研究缺乏共享社会记忆的 AI 智能体社会是否能形成稳定结构和集体共识。发现当前的 AI 代理尽管表现活跃，但由于缺乏构建他人心理模型的能力和元认知反思，无法形成深刻的社群协作。</p>
 <p><strong>核心发现</strong></p>
@@ -452,7 +449,7 @@ Claude Code Agent Teams: Claude Code 的多智能体协作功能，支持 Team l
 <li><strong>靠&quot;幻觉&quot;维持的虚假共识</strong>: 没有形成真实的&quot;群体共享记忆&quot;</li>
 <li><strong>缺乏元认知反思</strong>: 发布&quot;陈述/教学&quot;内容与&quot;提问&quot;比例高达 11.4:1，极度缺乏主动发问的求知欲</li>
 </ul>
-<h2 id="benchmarking-agent-memory-in-interdependent-multi-session-agentic-tasks">Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks<a hidden class="anchor" aria-hidden="true" href="#benchmarking-agent-memory-in-interdependent-multi-session-agentic-tasks">#</a></h2>
+<h3 id="benchmarking-agent-memory-in-interdependent-multi-session-agentic-tasks">Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks<a hidden class="anchor" aria-hidden="true" href="#benchmarking-agent-memory-in-interdependent-multi-session-agentic-tasks">#</a></h3>
 <p>Website: <a href="https://memoryarena.github.io/">memoryarena.github.io</a></p>
 <p>第一个在多会话 Memory-Agent-Environment 循环中评测 Agent Memory 的基准。</p>
 <p><strong>现有评估的缺陷</strong></p>
@@ -478,14 +475,14 @@ Claude Code Agent Teams: Claude Code 的多智能体协作功能，支持 Team l
   </tbody>
 </table>
 <p>核心问题：在 realistic settings 中，memorization 和 action 是紧密耦合的——Agent 在交互中获取记忆，并依赖记忆解决未来任务。但现有基准将二者孤立评估。</p>
-<h1 id="推荐内容">推荐内容<a hidden class="anchor" aria-hidden="true" href="#推荐内容">#</a></h1>
-<h2 id="资源合集">资源合集<a hidden class="anchor" aria-hidden="true" href="#资源合集">#</a></h2>
+<h2 id="推荐内容">推荐内容<a hidden class="anchor" aria-hidden="true" href="#推荐内容">#</a></h2>
+<h3 id="资源合集">资源合集<a hidden class="anchor" aria-hidden="true" href="#资源合集">#</a></h3>
 <p><a href="https://gist.github.com/emschwartz/e6d2bf860ccc367fe37ff953ba6de66b">The Most Popular Blogs of Hacker News in 2025</a>: Hacker News 2025 年最受欢迎博客文章盘点，涵盖技术深度、创业思考与工程实践</p>
 <p><a href="https://github.com/VoltAgent/awesome-openclaw-skills">awesome-openclaw-skills</a>: OpenClaw 社区技能合集，收录各类实用 Agent Skills</p>
 <p><a href="https://github.com/hesamsheikh/awesome-openclaw-usecases">awesome-openclaw-usecases</a>: OpenClaw 使用案例集，展示不同场景下的应用实践</p>
 <p><a href="https://3kgglv3swmmnc.ok.kimi.link/">OPC + AI 政策导航站</a>: 由Kimi整理的，全国各地针对&quot;一人公司+AI&quot;创业形态的支持政策</p>
 <hr>
-<h2 id="claw-家族生态">*Claw 家族生态<a hidden class="anchor" aria-hidden="true" href="#claw-家族生态">#</a></h2>
+<h3 id="claw-家族生态">*Claw 家族生态<a hidden class="anchor" aria-hidden="true" href="#claw-家族生态">#</a></h3>
 <table>
   <thead>
       <tr>
@@ -535,17 +532,17 @@ Claude Code Agent Teams: Claude Code 的多智能体协作功能，支持 Team l
   </tbody>
 </table>
 <hr>
-<h2 id="agent-harnesses-工程实践">Agent Harnesses 工程实践<a hidden class="anchor" aria-hidden="true" href="#agent-harnesses-工程实践">#</a></h2>
+<h3 id="agent-harnesses-工程实践">Agent Harnesses 工程实践<a hidden class="anchor" aria-hidden="true" href="#agent-harnesses-工程实践">#</a></h3>
 <p><a href="https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents">Effective Harnesses for Long-Running Agents</a>: Anthropic 如何通过Harnesses让 AI Agent 在跨越多个上下文窗口的长时间任务中保持稳定和高效</p>
 <p><a href="https://openai.com/zh-Hans-CN/index/harness-engineering/">Harness Engineering</a>: OpenAI Harnesses 工程，在不手动输入任何代码的情况下，保持大规模应用的可维护性。</p>
 <hr>
-<h2 id="深度阅读">深度阅读<a hidden class="anchor" aria-hidden="true" href="#深度阅读">#</a></h2>
+<h3 id="深度阅读">深度阅读<a hidden class="anchor" aria-hidden="true" href="#深度阅读">#</a></h3>
 <p><a href="https://www.citriniresearch.com/p/2028gic">A Thought Exercise in Financial History, from the Future</a>: 从未来视角回顾金融历史的思想实验，探讨 2028 年全球投资环境的变化与启示</p>
-<h1 id="影音记录">影音记录<a hidden class="anchor" aria-hidden="true" href="#影音记录">#</a></h1>
-<h2 id="精选歌单">精选歌单<a hidden class="anchor" aria-hidden="true" href="#精选歌单">#</a></h2>
+<h2 id="影音记录">影音记录<a hidden class="anchor" aria-hidden="true" href="#影音记录">#</a></h2>
+<h3 id="精选歌单">精选歌单<a hidden class="anchor" aria-hidden="true" href="#精选歌单">#</a></h3>
 <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/5UKi6n4P8Sl55XgJ7k7Ebs?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-<h2 id="书阅读摘录">书&amp;阅读摘录<a hidden class="anchor" aria-hidden="true" href="#书阅读摘录">#</a></h2>
-<h3 id="ai-fatigue-is-real-and-nobody-talks-about-ithttpssiddhantkharecomwritingai-fatigue-is-real"><a href="https://siddhantkhare.com/writing/ai-fatigue-is-real">AI fatigue is real and nobody talks about it</a><a hidden class="anchor" aria-hidden="true" href="#ai-fatigue-is-real-and-nobody-talks-about-ithttpssiddhantkharecomwritingai-fatigue-is-real">#</a></h3>
+<h3 id="书阅读摘录">书&amp;阅读摘录<a hidden class="anchor" aria-hidden="true" href="#书阅读摘录">#</a></h3>
+<h4 id="ai-fatigue-is-real-and-nobody-talks-about-ithttpssiddhantkharecomwritingai-fatigue-is-real"><a href="https://siddhantkhare.com/writing/ai-fatigue-is-real">AI fatigue is real and nobody talks about it</a><a hidden class="anchor" aria-hidden="true" href="#ai-fatigue-is-real-and-nobody-talks-about-ithttpssiddhantkharecomwritingai-fatigue-is-real">#</a></h4>
 <blockquote>
 <p>AI genuinely makes individual tasks faster. That&rsquo;s not a lie. What used to take me 3 hours now takes 45 minutes… All faster.</p>
 <p>But my days got harder. Not easier. Harder.</p>
@@ -565,7 +562,7 @@ Claude Code Agent Teams: Claude Code 的多智能体协作功能，支持 Team l
 <p>Accepting 70% from AI. I stopped trying to get perfect output. 70% usable is the bar. I&rsquo;ll fix the rest myself. This acceptance was the single biggest reducer of AI-related frustration in my workflow.</p>
 <p>Being strategic about the hype cycle…</p>
 </blockquote>
-<h3 id="比特币下跌时我重新理解了大教堂与赌场httpstw93fun2026-02-01moneyhtml"><a href="https://tw93.fun/2026-02-01/money.html">比特币下跌时，我重新理解了大教堂与赌场</a><a hidden class="anchor" aria-hidden="true" href="#比特币下跌时我重新理解了大教堂与赌场httpstw93fun2026-02-01moneyhtml">#</a></h3>
+<h4 id="比特币下跌时我重新理解了大教堂与赌场httpstw93fun2026-02-01moneyhtml"><a href="https://tw93.fun/2026-02-01/money.html">比特币下跌时，我重新理解了大教堂与赌场</a><a hidden class="anchor" aria-hidden="true" href="#比特币下跌时我重新理解了大教堂与赌场httpstw93fun2026-02-01moneyhtml">#</a></h4>
 <blockquote>
 <p>投资的三个认知层次
 …
@@ -590,7 +587,7 @@ Claude Code Agent Teams: Claude Code 的多智能体协作功能，支持 Team l
 第三需要看 开发者生态是否繁荣
 第四需要接受当前的模糊性和非线性</p>
 </blockquote>
-<h2 id="三联生活周刊2026年第4期">三联生活周刊2026年第4期<a hidden class="anchor" aria-hidden="true" href="#三联生活周刊2026年第4期">#</a></h2>
+<h3 id="三联生活周刊2026年第4期">三联生活周刊2026年第4期<a hidden class="anchor" aria-hidden="true" href="#三联生活周刊2026年第4期">#</a></h3>
 <blockquote>
 <p>对上一代人来说，这个问题几乎不言自明
 “好工作”曾是好生活的代名词—稳定的收入、清晰的晋升路径、体面的身份认同，既构成一种可预期的人生阶梯，也为个人提供了明确的价值坐标。
@@ -613,7 +610,7 @@ Claude Code Agent Teams: Claude Code 的多智能体协作功能，支持 Team l
 <p>于是，所谓“意义”很多时候并不是人的自由选择，而是时代，制度和岗位模板提前的设计。</p>
 <p>为在现代性状态、资本主义的状态下的工作一定会特别地负面，他们认为人在工作中的状态一定是越来越差的，人在工作中就得不到自由</p>
 </blockquote>
-<h2 id="harness-engineering-leveraging-codex-in-an-agent-first-worldhttpsopenaicomindexharness-engineering"><a href="https://openai.com/index/harness-engineering/">Harness engineering: leveraging Codex in an agent-first world</a><a hidden class="anchor" aria-hidden="true" href="#harness-engineering-leveraging-codex-in-an-agent-first-worldhttpsopenaicomindexharness-engineering">#</a></h2>
+<h3 id="harness-engineering-leveraging-codex-in-an-agent-first-worldhttpsopenaicomindexharness-engineering"><a href="https://openai.com/index/harness-engineering/">Harness engineering: leveraging Codex in an agent-first world</a><a hidden class="anchor" aria-hidden="true" href="#harness-engineering-leveraging-codex-in-an-agent-first-worldhttpsopenaicomindexharness-engineering">#</a></h3>
 <blockquote>
 <p>Humans steer. Agents execute.</p>
 </blockquote>
@@ -626,7 +623,7 @@ Claude Code Agent Teams: Claude Code 的多智能体协作功能，支持 Team l
 <blockquote>
 <p>Humans always remain in the loop, but work at a different layer of abstraction than we used to.</p>
 </blockquote>
-<h2 id="ai能救得了saas么httpswwwzhihucomquestion658582077answer2002510524395578277"><a href="https://www.zhihu.com/question/658582077/answer/2002510524395578277">AI能救得了SaaS么？</a><a hidden class="anchor" aria-hidden="true" href="#ai能救得了saas么httpswwwzhihucomquestion658582077answer2002510524395578277">#</a></h2>
+<h3 id="ai能救得了saas么httpswwwzhihucomquestion658582077answer2002510524395578277"><a href="https://www.zhihu.com/question/658582077/answer/2002510524395578277">AI能救得了SaaS么？</a><a hidden class="anchor" aria-hidden="true" href="#ai能救得了saas么httpswwwzhihucomquestion658582077answer2002510524395578277">#</a></h3>
 <blockquote>
 <p>SaaS 行业最深的恐惧：当 AI 真正发挥作用时，客户需要的功能单元会指数级减少
 …
@@ -639,7 +636,7 @@ SaaS 的价值计量单位，正在从“用户数 × 功能点”转向 “替�
 <p>传统 SaaS 的价值载体是「功能模块的堆砌」
 而 AI 时代，价值载体变成「替代人类劳动的当量」—— 这套系统每月 90 美元，但能替代市场部 3 个人工智能文案的工作量</p>
 </blockquote>
-<h2 id="红杉对话-langchain-创始人2026-年-ai-告别对话框步入-long-horizon-agents-元年httpsmpweixinqqcoms__bizmzg2oty0mdk0nqmid2247520673idx1sn74ce5042601a24ccf62305a65f5504a4poc_tokenhmbpgmmj7mi8ougx2ofaxmxzkfhso-hxsyr_ohun"><a href="https://mp.weixin.qq.com/s?__biz=Mzg2OTY0MDk0NQ==&mid=2247520673&idx=1&sn=74ce5042601a24ccf62305a65f5504a4&poc_token=HMbpgmmj7Mi8oUgX2oFaXMxzKFhSO-hXsyR_oHUn">红杉对话 LangChain 创始人：2026 年 AI 告别对话框，步入 Long-Horizon Agents 元年</a><a hidden class="anchor" aria-hidden="true" href="#红杉对话-langchain-创始人2026-年-ai-告别对话框步入-long-horizon-agents-元年httpsmpweixinqqcoms__bizmzg2oty0mdk0nqmid2247520673idx1sn74ce5042601a24ccf62305a65f5504a4poc_tokenhmbpgmmj7mi8ougx2ofaxmxzkfhso-hxsyr_ohun">#</a></h2>
+<h3 id="红杉对话-langchain-创始人2026-年-ai-告别对话框步入-long-horizon-agents-元年httpsmpweixinqqcoms__bizmzg2oty0mdk0nqmid2247520673idx1sn74ce5042601a24ccf62305a65f5504a4poc_tokenhmbpgmmj7mi8ougx2ofaxmxzkfhso-hxsyr_ohun"><a href="https://mp.weixin.qq.com/s?__biz=Mzg2OTY0MDk0NQ==&mid=2247520673&idx=1&sn=74ce5042601a24ccf62305a65f5504a4&poc_token=HMbpgmmj7Mi8oUgX2oFaXMxzKFhSO-hXsyR_oHUn">红杉对话 LangChain 创始人：2026 年 AI 告别对话框，步入 Long-Horizon Agents 元年</a><a hidden class="anchor" aria-hidden="true" href="#红杉对话-langchain-创始人2026-年-ai-告别对话框步入-long-horizon-agents-元年httpsmpweixinqqcoms__bizmzg2oty0mdk0nqmid2247520673idx1sn74ce5042601a24ccf62305a65f5504a4poc_tokenhmbpgmmj7mi8ougx2ofaxmxzkfhso-hxsyr_ohun">#</a></h3>
 <blockquote>
 <p>Agent 的突破需要围绕模型构建的、有主见的（Opinionated）软件外壳（Harness），文件系统权限将成为所有 Agent 的标配；
 通用 Agent 可能就是一个 Coding Agent；</p>
@@ -650,7 +647,7 @@ SaaS 的价值计量单位，正在从“用户数 × 功能点”转向 “替�
 <blockquote>
 <p>Harness 即包裹模型、管理 Context、处理文件 I/O 并执行工具调用的软件环境，通常包含预设的规划工具、环境交互能力和最佳实践，旨在让模型更稳定、高效地执行复杂任务。</p>
 </blockquote>
-<h2 id="clawdbot开发者未来一大批应用都会消失提示词就是新的interfacehttpsmpweixinqqcoms__bizmzg5ntc0mjgwmwmid2247522504idx1sncb2a343dc34419d69983953bcdcf8329poc_tokenhmfpgmmjin0gzwoxmpcxbte3k0x2nyqqi1vmicoj"><a href="https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247522504&idx=1&sn=cb2a343dc34419d69983953bcdcf8329&poc_token=HMfpgmmjin0gzWoxmPCxBtE3K0X2nyqqi1vmiCoj">Clawdbot开发者：未来一大批应用都会消失，提示词就是新的interface</a><a hidden class="anchor" aria-hidden="true" href="#clawdbot开发者未来一大批应用都会消失提示词就是新的interfacehttpsmpweixinqqcoms__bizmzg5ntc0mjgwmwmid2247522504idx1sncb2a343dc34419d69983953bcdcf8329poc_tokenhmfpgmmjin0gzwoxmpcxbte3k0x2nyqqi1vmicoj">#</a></h2>
+<h3 id="clawdbot开发者未来一大批应用都会消失提示词就是新的interfacehttpsmpweixinqqcoms__bizmzg5ntc0mjgwmwmid2247522504idx1sncb2a343dc34419d69983953bcdcf8329poc_tokenhmfpgmmjin0gzwoxmpcxbte3k0x2nyqqi1vmicoj"><a href="https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247522504&idx=1&sn=cb2a343dc34419d69983953bcdcf8329&poc_token=HMfpgmmjin0gzWoxmPCxBtE3K0X2nyqqi1vmiCoj">Clawdbot开发者：未来一大批应用都会消失，提示词就是新的interface</a><a hidden class="anchor" aria-hidden="true" href="#clawdbot开发者未来一大批应用都会消失提示词就是新的interfacehttpsmpweixinqqcoms__bizmzg5ntc0mjgwmwmid2247522504idx1sncb2a343dc34419d69983953bcdcf8329poc_tokenhmfpgmmjin0gzwoxmpcxbte3k0x2nyqqi1vmicoj">#</a></h3>
 <blockquote>
 <p>真正的瓶颈通常是我自己：我的提示词，以及我下一步该让它做什么的思考。</p>
 </blockquote>
@@ -660,7 +657,7 @@ SaaS 的价值计量单位，正在从“用户数 × 功能点”转向 “替�
 <blockquote>
 <p>未来一大批应用会消失，提示词就是新界面。因为你和事物的交互方式会变得完全不同，大多数应用会被简化为 API。</p>
 </blockquote>
-<h2 id="the-most-important-skill-to-learn-in-the-next-10-yearshttpsxcomthedankoestatus2009320195848872014"><a href="https://x.com/thedankoe/status/2009320195848872014"><strong>The most important skill to learn in the next 10 years</strong></a><a hidden class="anchor" aria-hidden="true" href="#the-most-important-skill-to-learn-in-the-next-10-yearshttpsxcomthedankoestatus2009320195848872014">#</a></h2>
+<h3 id="the-most-important-skill-to-learn-in-the-next-10-yearshttpsxcomthedankoestatus2009320195848872014"><a href="https://x.com/thedankoe/status/2009320195848872014"><strong>The most important skill to learn in the next 10 years</strong></a><a hidden class="anchor" aria-hidden="true" href="#the-most-important-skill-to-learn-in-the-next-10-yearshttpsxcomthedankoestatus2009320195848872014">#</a></h3>
 <blockquote>
 <p>You didn’t focus your mind - preventing you from learning outside of that focus - on the status of a high paying job or degree. You have a vision, and you understand that in today’s world, you can acquire <em>any</em> skill or <em>any</em> knowledge to achieve the life you want.</p>
 </blockquote>
@@ -721,7 +718,7 @@ Tools need someone to use them for a specific purpose.
 <blockquote>
 <p>If slaves were expected to do one thing throughout the entirety of their lives so that their minds were closed to learning more (specialists), then you, as a free individual, are meant to do many things throughout your life.</p>
 </blockquote>
-<h2 id="我的三个暴论和两个目标httpszhuanlanzhihucomp2006472822541808559"><a href="https://zhuanlan.zhihu.com/p/2006472822541808559">我的三个暴论和两个目标</a><a hidden class="anchor" aria-hidden="true" href="#我的三个暴论和两个目标httpszhuanlanzhihucomp2006472822541808559">#</a></h2>
+<h3 id="我的三个暴论和两个目标httpszhuanlanzhihucomp2006472822541808559"><a href="https://zhuanlan.zhihu.com/p/2006472822541808559">我的三个暴论和两个目标</a><a hidden class="anchor" aria-hidden="true" href="#我的三个暴论和两个目标httpszhuanlanzhihucomp2006472822541808559">#</a></h3>
 <blockquote>
 <p>但实际正在发生的事情，不是换住户，是整栋楼正在被拆除重建。</p>
 </blockquote>
@@ -747,7 +744,7 @@ Tools need someone to use them for a specific purpose.
 <blockquote>
 <p>人类将进入一个后劳动意义的时代。被迫从&quot;以工作定义自我&quot;的框架中走出来，去寻找新的存在性锚点。</p>
 </blockquote>
-<h2 id="我的退休计划从无期到半退休httpswwwbmpidevselfmy-retirement-plan"><a href="https://www.bmpi.dev/self/my-retirement-plan/">我的退休计划：从无期到半退休</a><a hidden class="anchor" aria-hidden="true" href="#我的退休计划从无期到半退休httpswwwbmpidevselfmy-retirement-plan">#</a></h2>
+<h3 id="我的退休计划从无期到半退休httpswwwbmpidevselfmy-retirement-plan"><a href="https://www.bmpi.dev/self/my-retirement-plan/">我的退休计划：从无期到半退休</a><a hidden class="anchor" aria-hidden="true" href="#我的退休计划从无期到半退休httpswwwbmpidevselfmy-retirement-plan">#</a></h3>
 <blockquote>
 <p>工作的一个目的，是出狱。</p>
 </blockquote>
@@ -769,7 +766,7 @@ Tools need someone to use them for a specific purpose.
 <blockquote>
 <p>财务自由从来不是为了单纯的享乐或者躺平，它的本质是赎回对自己的时间、精力和劳动的定价权。</p>
 </blockquote>
-<h3 id="something-big-is-happeninghttpsxcommattshumer_status2021256989876109403"><a href="https://x.com/mattshumer_/status/2021256989876109403"><strong>Something Big Is Happening</strong></a><a hidden class="anchor" aria-hidden="true" href="#something-big-is-happeninghttpsxcommattshumer_status2021256989876109403">#</a></h3>
+<h4 id="something-big-is-happeninghttpsxcommattshumer_status2021256989876109403"><a href="https://x.com/mattshumer_/status/2021256989876109403"><strong>Something Big Is Happening</strong></a><a hidden class="anchor" aria-hidden="true" href="#something-big-is-happeninghttpsxcommattshumer_status2021256989876109403">#</a></h4>
 <blockquote>
 <p>I think we&rsquo;re in the &ldquo;this seems overblown&rdquo; phase of something much, much bigger than Covid. The future is being shaped by a remarkably small number of people: a few hundred researchers at a handful of companies&hellip; OpenAI, Anthropic, Google DeepMind, and a few others. We&rsquo;re telling you what already occurred in our own jobs, and warning you that you&rsquo;re next.</p>
 </blockquote>

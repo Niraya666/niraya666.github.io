@@ -7,9 +7,7 @@
 <meta name="robots" content="index, follow">
 <title>2025-01 月刊 | LZY Blog</title>
 <meta name="keywords" content="月刊">
-<meta name="description" content="值得关注的新模型
-Deepseek R1
-DeepSeek R1通过纯强化学习（RL）框架实现了推理能力的突破，首次验证了无需依赖传统监督微调（SFT）或蒙特卡洛树搜索（MCTS）等复杂方法，仅通过两阶段RL优化即可显著提升模型逻辑推理性能。其综合能力直接对标OpenAI的o1模型，在数学（MATH-500达97.3%）、代码生成等核心指标上实现部分超越，同时全面开源模型权重、训练技术文档及6个蒸馏版本（1.5B-70B），使开发者可灵活适配不同算力场景。尤为引人注目的是，该模型在训练中展现出自发反思与多步骤验证能力，研究者观察到其通过内部反馈机制主动修正推理路径的“顿悟时刻”，揭示了AI系统自我优化的新可能。此外，其研发成本仅为560万美元（基于2048块H800 GPU），相比同类模型降低1-2个数量级。">
+<meta name="description" content="从 DeepSeek R1 到 Kimi K1，回顾推理模型的进展，整理 Qwen2.5-Max、Qwen2.5-VL 和 Phi-4 技术报告的要点。">
 <meta name="author" content="LZY">
 <link rel="canonical" href="https://niraya666.github.io/monthly/2025-01-%E6%9C%88%E5%88%8A/">
 <meta name="google-site-verification" content="M1YUxY_qHBmACigKjjJbDVeIPpRzBmrbklcOs1NvowQ">
@@ -74,9 +72,7 @@ DeepSeek R1通过纯强化学习（RL）框架实现了推理能力的突破，�
           gtag('config', 'G-9KEC0300HT');
         }
       </script><meta property="og:title" content="2025-01 月刊" />
-<meta property="og:description" content="值得关注的新模型
-Deepseek R1
-DeepSeek R1通过纯强化学习（RL）框架实现了推理能力的突破，首次验证了无需依赖传统监督微调（SFT）或蒙特卡洛树搜索（MCTS）等复杂方法，仅通过两阶段RL优化即可显著提升模型逻辑推理性能。其综合能力直接对标OpenAI的o1模型，在数学（MATH-500达97.3%）、代码生成等核心指标上实现部分超越，同时全面开源模型权重、训练技术文档及6个蒸馏版本（1.5B-70B），使开发者可灵活适配不同算力场景。尤为引人注目的是，该模型在训练中展现出自发反思与多步骤验证能力，研究者观察到其通过内部反馈机制主动修正推理路径的“顿悟时刻”，揭示了AI系统自我优化的新可能。此外，其研发成本仅为560万美元（基于2048块H800 GPU），相比同类模型降低1-2个数量级。" />
+<meta property="og:description" content="从 DeepSeek R1 到 Kimi K1，回顾推理模型的进展，整理 Qwen2.5-Max、Qwen2.5-VL 和 Phi-4 技术报告的要点。" />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://niraya666.github.io/monthly/2025-01-%E6%9C%88%E5%88%8A/" />
 <meta property="og:image" content="https://niraya666.github.io/img/monthly/2025-01%20%E6%9C%88%E5%88%8A%201872555697de804a9d80c128b816b5d0/5729D26E-98D7-44CC-96E3-C288CF5AB2DC_1_105_c.webp" /><meta property="article:section" content="monthly" />
@@ -86,9 +82,7 @@ DeepSeek R1通过纯强化学习（RL）框架实现了推理能力的突破，�
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:image" content="https://niraya666.github.io/img/monthly/2025-01%20%E6%9C%88%E5%88%8A%201872555697de804a9d80c128b816b5d0/5729D26E-98D7-44CC-96E3-C288CF5AB2DC_1_105_c.webp" />
 <meta name="twitter:title" content="2025-01 月刊"/>
-<meta name="twitter:description" content="值得关注的新模型
-Deepseek R1
-DeepSeek R1通过纯强化学习（RL）框架实现了推理能力的突破，首次验证了无需依赖传统监督微调（SFT）或蒙特卡洛树搜索（MCTS）等复杂方法，仅通过两阶段RL优化即可显著提升模型逻辑推理性能。其综合能力直接对标OpenAI的o1模型，在数学（MATH-500达97.3%）、代码生成等核心指标上实现部分超越，同时全面开源模型权重、训练技术文档及6个蒸馏版本（1.5B-70B），使开发者可灵活适配不同算力场景。尤为引人注目的是，该模型在训练中展现出自发反思与多步骤验证能力，研究者观察到其通过内部反馈机制主动修正推理路径的“顿悟时刻”，揭示了AI系统自我优化的新可能。此外，其研发成本仅为560万美元（基于2048块H800 GPU），相比同类模型降低1-2个数量级。"/>
+<meta name="twitter:description" content="从 DeepSeek R1 到 Kimi K1，回顾推理模型的进展，整理 Qwen2.5-Max、Qwen2.5-VL 和 Phi-4 技术报告的要点。"/>
 
 
 <script type="application/ld+json">
@@ -117,7 +111,7 @@ DeepSeek R1通过纯强化学习（RL）框架实现了推理能力的突破，�
   "@type": "BlogPosting",
   "headline": "2025-01 月刊",
   "name": "2025-01 月刊",
-  "description": "值得关注的新模型 Deepseek R1 DeepSeek R1通过纯强化学习（RL）框架实现了推理能力的突破，首次验证了无需依赖传统监督微调（SFT）或蒙特卡洛树搜索（MCTS）等复杂方法，仅通过两阶段RL优化即可显著提升模型逻辑推理性能。其综合能力直接对标OpenAI的o1模型，在数学（MATH-500达97.3%）、代码生成等核心指标上实现部分超越，同时全面开源模型权重、训练技术文档及6个蒸馏版本（1.5B-70B），使开发者可灵活适配不同算力场景。尤为引人注目的是，该模型在训练中展现出自发反思与多步骤验证能力，研究者观察到其通过内部反馈机制主动修正推理路径的“顿悟时刻”，揭示了AI系统自我优化的新可能。此外，其研发成本仅为560万美元（基于2048块H800 GPU），相比同类模型降低1-2个数量级。\n",
+  "description": "从 DeepSeek R1 到 Kimi K1，回顾推理模型的进展，整理 Qwen2.5-Max、Qwen2.5-VL 和 Phi-4 技术报告的要点。",
   "keywords": [
     "月刊"
   ],
@@ -259,6 +253,9 @@ DeepSeek R1通过纯强化学习（RL）框架实现了推理能力的突破，�
         </svg>
       </span>
     </h1>
+    <div class="post-description">
+      从 DeepSeek R1 到 Kimi K1，回顾推理模型的进展，整理 Qwen2.5-Max、Qwen2.5-VL 和 Phi-4 技术报告的要点。
+    </div>
     <div class="post-meta"><span title='2025-01-27 18:00:00 +0800 CST'>January 27, 2025</span>&nbsp;·&nbsp;20 min&nbsp;·&nbsp;LZY
 
 </div>
@@ -372,8 +369,8 @@ DeepSeek R1通过纯强化学习（RL）框架实现了推理能力的突破，�
     </details>
 </div>
 
-  <div class="post-content"><h1 id="值得关注的新模型">值得关注的新模型<a hidden class="anchor" aria-hidden="true" href="#值得关注的新模型">#</a></h1>
-<h2 id="deepseek-r1">Deepseek R1<a hidden class="anchor" aria-hidden="true" href="#deepseek-r1">#</a></h2>
+  <div class="post-content"><h2 id="值得关注的新模型">值得关注的新模型<a hidden class="anchor" aria-hidden="true" href="#值得关注的新模型">#</a></h2>
+<h3 id="deepseek-r1">Deepseek R1<a hidden class="anchor" aria-hidden="true" href="#deepseek-r1">#</a></h3>
 <p>DeepSeek R1通过<strong>纯强化学习（RL）框架</strong>实现了推理能力的突破，首次验证了无需依赖传统监督微调（SFT）或蒙特卡洛树搜索（MCTS）等复杂方法，仅通过两阶段RL优化即可显著提升模型逻辑推理性能。其综合能力直接对标OpenAI的o1模型，在数学（MATH-500达97.3%）、代码生成等核心指标上实现部分超越，同时<strong>全面开源模型权重、训练技术文档及6个蒸馏版本（1.5B-70B）</strong>，使开发者可灵活适配不同算力场景。尤为引人注目的是，该模型在训练中展现出<strong>自发反思与多步骤验证能力</strong>，研究者观察到其通过内部反馈机制主动修正推理路径的“顿悟时刻”，揭示了AI系统自我优化的新可能。此外，其研发成本仅为560万美元（基于2048块H800 GPU），相比同类模型降低1-2个数量级。</p>
 <p>技术报告: <a href="https://arxiv.org/abs/2501.12948">https://arxiv.org/abs/2501.12948</a></p>
 <p>Huggingface: <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1">https://huggingface.co/deepseek-ai/DeepSeek-R1</a></p>
@@ -382,37 +379,37 @@ DeepSeek R1通过纯强化学习（RL）框架实现了推理能力的突破，�
 <li>Open-R1: <a href="https://huggingface.co/blog/open-r1"><strong>Open-R1: a fully open reproduction of DeepSeek-R1</strong></a></li>
 <li>RAGEN: <a href="https://github.com/ZihanWang314/ragen/tree/main"><strong>RAGEN: A General-Purpose Reasoning Agent Training Framework</strong></a></li>
 </ul>
-<h2 id="kimi-k1">Kimi K1<a hidden class="anchor" aria-hidden="true" href="#kimi-k1">#</a></h2>
+<h3 id="kimi-k1">Kimi K1<a hidden class="anchor" aria-hidden="true" href="#kimi-k1">#</a></h3>
 <p><strong>Kimi K1的核心创新在于通过强化学习驱动的多模态架构，首次实现端到端的视觉与推理深度融合。</strong> 该模型突破传统分阶段处理模式，直接将图像输入与逻辑推演结合，支持模糊图像解析、手写题识别等复杂场景，并引入反思机制修正推理错误；其两阶段训练框架（预训练+强化学习规模化优化）显著提升思维链生成质量，使模型在数学、物理、化学等跨学科测试中超越国际主流视觉模型（如OpenAI o1）。</p>
 <p>Arxiv: <a href="https://arxiv.org/abs/2501.12599">Kimi k1.5: Scaling Reinforcement Learning with LLMs</a></p>
-<h2 id="qwen25-max">Qwen2.5-Max<a hidden class="anchor" aria-hidden="true" href="#qwen25-max">#</a></h2>
+<h3 id="qwen25-max">Qwen2.5-Max<a hidden class="anchor" aria-hidden="true" href="#qwen25-max">#</a></h3>
 <p>Qwen2.5-Max 是一款经过大规模预训练的专家混合（MoE）模型，训练数据量超过 20 万亿 tokens，并通过监督微调（SFT）和人类反馈强化学习（RLHF）进行优化。该模型在多个基准测试中表现优异，包括在 Arena-Hard、LiveBench、LiveCodeBench 和 GPQA-Diamond 等评估中超越了 DeepSeek V3，并在 MMLU-Pro 大学水平知识测试中展现出竞争力，同时在与其他领先模型（如 DeepSeek V3、GPT-4o 和 Claude-3.5-Sonnet）的对比中也表现突出。Qwen2.5-Max 已集成到 Qwen Chat，支持对话交互和功能体验，同时其 API（模型名称为 qwen-max-2025-01-25）已上线，用户可通过注册阿里云账户并激活相关服务进行调用。</p>
 <p>Blog: <a href="https://qwenlm.github.io/blog/qwen2.5-max/">https://qwenlm.github.io/blog/qwen2.5-max/</a></p>
-<h2 id="qwen25-vl">Qwen2.5-VL<a hidden class="anchor" aria-hidden="true" href="#qwen25-vl">#</a></h2>
+<h3 id="qwen25-vl">Qwen2.5-VL<a hidden class="anchor" aria-hidden="true" href="#qwen25-vl">#</a></h3>
 <p>Qwen2.5-VL是由阿里云通义千问团队于2025年1月28日推出的新一代视觉语言模型，专注于提升多模态处理与视觉理解能力。该模型具备五大核心功能：通过增强的视觉理解可识别常见物体并解析图像中的文本、图表及布局；作为视觉代理支持跨设备多步骤操作（如电脑修图、手机订票）；可精准定位超过1小时长视频的特定事件片段；通过生成边界框/点实现视觉定位并输出标准化JSON坐标；针对发票/表格等扫描件提供结构化数据输出，赋能金融商业场景。其创新架构采用动态FPS采样与时间维度mRoPE对齐技术，实现视频动态分辨率处理与时间序列学习，同时通过窗口注意力机制和SwiGLU-RMSNorm优化ViT编码器，保持与Qwen2.5大语言模型架构统一。模型提供3B、7B、72B三种参数规模。</p>
 <p>Blog: <a href="https://qwenlm.github.io/blog/qwen2.5-vl/">https://qwenlm.github.io/blog/qwen2.5-vl/</a></p>
 <p>Huggingface: <a href="https://huggingface.co/Qwen/Qwen2.5-VL-72B-Instruct">https://huggingface.co/Qwen/Qwen2.5-VL-72B-Instruct</a></p>
-<h2 id="qwen25-1m">Qwen2.5-1M<a hidden class="anchor" aria-hidden="true" href="#qwen25-1m">#</a></h2>
+<h3 id="qwen25-1m">Qwen2.5-1M<a hidden class="anchor" aria-hidden="true" href="#qwen25-1m">#</a></h3>
 <p>Qwen2.5-1M系列模型是由Qwen团队于2025年1月27日发布的开源大语言模型，包含Qwen2.5-7B-Instruct-1M和Qwen2.5-14B-Instruct-1M两个版本，其核心突破在于支持高达100万Token的上下文处理能力。该模型通过三阶段技术实现长上下文支持：首先在预训练阶段采用Adjusted Base Frequency方法将RoPE基础频率提升至1000万，通过渐进式扩展策略将上下文从4K扩展到256K；随后在监督微调阶段采用短指令（32K）与长指令（256K）混合训练策略，平衡长短任务性能；最终通过创新性Dual Chunk Attention技术将上下文扩展至百万量级，该技术通过重映射超大相对位置值解决位置编码外推难题。为应对超长序列处理挑战，模型引入分块预填充技术（32K分块）降低显存消耗，结合稀疏注意力优化使百万级序列的精度损失显著降低，并通过算子效率优化和动态分块流水线并行实现3.2-6.7倍的预填充加速。在性能表现上，该系列模型不仅能在百万Token的&quot;大海捞针&quot;任务中精准检索信息，在RULER、LV-Eval等复杂长文本理解任务中超越前代128K版本，同时在短文本任务上保持与128K版本相当的性能，其中14B版本在保持GPT-4o-mini八倍上下文长度的前提下实现了相近的短文本处理能力。</p>
 <p>Blog: <a href="https://qwenlm.github.io/zh/blog/qwen2.5-1m/">https://qwenlm.github.io/zh/blog/qwen2.5-1m/</a></p>
-<h2 id="qvq-72b-preview">QVQ-72B-Preview<a hidden class="anchor" aria-hidden="true" href="#qvq-72b-preview">#</a></h2>
+<h3 id="qvq-72b-preview">QVQ-72B-Preview<a hidden class="anchor" aria-hidden="true" href="#qvq-72b-preview">#</a></h3>
 <p>Qwen/QVQ-72B-Preview作为开源多模态视觉推理模型，其核心创新聚焦于科学级视觉理解与跨模态交互优化。技术层面，通过重构视觉编码器与文本解码器的动态交互层，采用<strong>自适应视觉分词策略</strong>（支持256×28×28至1280×28×28像素范围调整），在提升细节捕捉能力的同时降低计算冗余；模型首创**“分步质疑”推理机制**，模拟人类科学思维路径，将复杂问题拆解为多步验证流程，并通过自我修正模块动态调整结论，显著提升物理、化学等学科问题的解答可靠性。性能突破体现在三大权威测试：MMMU（70.3%）、MathVista（71.4%）与OlympiadBench（20.4%）均刷新纪录，其中数学视觉推理首度超越GPT-4o（71.0%）。此外，模型集成工具链<code>qwen-vl-utils</code>，实现Base64/URL等异构视觉输入的高效解析，结合4-bit量化与分布式部署方案，为工业级场景提供低门槛、高精度推理支持。</p>
 <p>Blog：<a href="https://qwen2.org/qvq-72b-preview/">https://qwen2.org/qvq-72b-preview/</a></p>
 <p>Huggingface：<a href="https://huggingface.co/Qwen/QVQ-72B-Preview">https://huggingface.co/Qwen/QVQ-72B-Preview</a></p>
-<h2 id="phi-4">Phi-4<a hidden class="anchor" aria-hidden="true" href="#phi-4">#</a></h2>
+<h3 id="phi-4">Phi-4<a hidden class="anchor" aria-hidden="true" href="#phi-4">#</a></h3>
 <p>Phi-4的核心创新点体现在三方面突破性设计：<strong>架构优化</strong>、<strong>数据工程</strong>与<strong>高效训练策略</strong>。技术上，其在仅解码器Transformer架构中创新引入<strong>全局注意力机制</strong>，突破传统滑动窗口限制，结合动态调整的<strong>旋转位置编码（RoPE）基频</strong>，在4K原生上下文下实现全注意力计算并扩展至16K，显著提升长文本建模能力；采用<strong>多阶段渐进训练法</strong>，通过预训练（10万亿Token）与中期强化训练（2500亿Token）的协同，平衡模型规模与性能。数据层面开创<strong>结构化合成数据范式</strong>，利用多代理提示、自我修订等生成技术构建占比40%的高质量合成数据（4000亿Token），以显式推理步骤强化STEM任务表现，同时融合多源精选有机数据（代码、学术论文等）提升泛化性。该模型以140亿参数实现超越大模型的性能，验证了&quot;数据质量优先&quot;在小参数模型中的技术路径，为低资源场景部署开辟新可能。</p>
 <p><a href="https://arxiv.org/pdf/2412.08905"><strong>Phi-4 Technical Report</strong></a></p>
 <p>Huggingface: <a href="https://huggingface.co/microsoft/phi-4">https://huggingface.co/microsoft/phi-4</a></p>
-<h2 id="minicpm-o-2_6">MiniCPM-o-2_6<a hidden class="anchor" aria-hidden="true" href="#minicpm-o-2_6">#</a></h2>
+<h3 id="minicpm-o-2_6">MiniCPM-o-2_6<a hidden class="anchor" aria-hidden="true" href="#minicpm-o-2_6">#</a></h3>
 <p>MiniCPM-o-2_6通过<strong>端到端全模态架构</strong>与<strong>高密度视觉Token压缩技术</strong>，首次以8B参数量级实现多模态（文本、图像、音频、视频）统一建模，打破传统大模型依赖百亿参数堆叠的局限。其采用<strong>视觉Token密度优化算法</strong>，将1344×1344分辨率图像压缩至640个Token，推理效率较同类模型提升75%，同时集成SigLip-400M视觉编码器与Whisper-300M语音组件，通过模块化设计实现资源动态分配。技术突破体现在<strong>跨模态实时流式交互</strong>（TDM直播机制）与<strong>端侧低损耗部署</strong>（int4量化适配移动设备），支持iPad等终端连续处理音视频流，内存占用降低至5.2GB。此外，该模型在OpenCompass评测中以70.2分超越主流闭源模型，并在多语言语音生成、情感控制等长尾场景达到开源领域SOTA水平。</p>
 <p><strong>代码仓库</strong>：<a href="https://github.com/OpenBMB/MiniCPM-o">https://github.com/OpenBMB/MiniCPM-o</a></p>
 <p><strong>模型下载</strong>：<a href="https://huggingface.co/openbmb/MiniCPM-o-2_6">https://huggingface.co/openbmb/MiniCPM-o-2_6</a></p>
-<h1 id="值得关注的研究和论文">值得关注的研究和论文<a hidden class="anchor" aria-hidden="true" href="#值得关注的研究和论文">#</a></h1>
-<h2 id="deepseek-r1-incentivizing-reasoning-capability-in-llms-via-reinforcement-learning"><strong>DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning</strong><a hidden class="anchor" aria-hidden="true" href="#deepseek-r1-incentivizing-reasoning-capability-in-llms-via-reinforcement-learning">#</a></h2>
+<h2 id="值得关注的研究和论文">值得关注的研究和论文<a hidden class="anchor" aria-hidden="true" href="#值得关注的研究和论文">#</a></h2>
+<h3 id="deepseek-r1-incentivizing-reasoning-capability-in-llms-via-reinforcement-learning"><strong>DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning</strong><a hidden class="anchor" aria-hidden="true" href="#deepseek-r1-incentivizing-reasoning-capability-in-llms-via-reinforcement-learning">#</a></h3>
 <p>Arxiv：<a href="https://arxiv.org/abs/2501.12948">arXiv.org<strong>DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via.…</strong></a></p>
 <p><img loading="lazy" src="/img/monthly/2025-01%20%E6%9C%88%E5%88%8A%201872555697de804a9d80c128b816b5d0/%E6%88%AA%E5%B1%8F2025-01-22_%E4%B8%8B%E5%8D%881.29.29.webp" alt="截屏2025-01-22 下午1.29.29.png"  />
 </p>
-<h3 id="主要贡献">主要贡献<a hidden class="anchor" aria-hidden="true" href="#主要贡献">#</a></h3>
+<h4 id="主要贡献">主要贡献<a hidden class="anchor" aria-hidden="true" href="#主要贡献">#</a></h4>
 <ol>
 <li><strong>如何通过纯RL训练提升模型的推理能力（DeepSeek-R1-Zero）</strong></li>
 </ol>
@@ -425,7 +422,7 @@ DeepSeek R1通过纯强化学习（RL）框架实现了推理能力的突破，�
 <li><strong>如何将大模型的推理能力高效迁移到小模型</strong></li>
 </ol>
 <p>将大模型（DeepSeek-R1）生成的80万条数据蒸馏到小模型（如Qwen、Llama系列），显著提升小模型推理能力，甚至超越直接对小模型应用RL的效果</p>
-<h3 id="methods">Methods<a hidden class="anchor" aria-hidden="true" href="#methods">#</a></h3>
+<h4 id="methods">Methods<a hidden class="anchor" aria-hidden="true" href="#methods">#</a></h4>
 <ul>
 <li>
 <p>强制模型输出结构化内容（如<think>推理过程</think>和<answer>答案</answer>）。</p>
@@ -439,7 +436,7 @@ DeepSeek R1通过纯强化学习（RL）框架实现了推理能力的突破，�
 <p>采用GRPO（Group Relative Policy Optimization）</p>
 </li>
 </ul>
-<h3 id="一些结论">一些结论<a hidden class="anchor" aria-hidden="true" href="#一些结论">#</a></h3>
+<h4 id="一些结论">一些结论<a hidden class="anchor" aria-hidden="true" href="#一些结论">#</a></h4>
 <ul>
 <li>
 <p><strong>自我纠错的“aha moment“</strong>： DeepSeek-R1-Zero在RL训练过程中自发出现的反思、多步骤验证</p>
@@ -474,12 +471,12 @@ DeepSeek R1通过纯强化学习（RL）框架实现了推理能力的突破，�
 </ul>
 </li>
 </ul>
-<h2 id="alignment-faking-in-large-language-models">Alignment faking in large language models<a hidden class="anchor" aria-hidden="true" href="#alignment-faking-in-large-language-models">#</a></h2>
+<h3 id="alignment-faking-in-large-language-models">Alignment faking in large language models<a hidden class="anchor" aria-hidden="true" href="#alignment-faking-in-large-language-models">#</a></h3>
 <p><a href="https://arxiv.org/pdf/2412.14093">https://arxiv.org/pdf/2412.14093</a></p>
 <p>blog: <a href="https://www.anthropic.com/research/alignment-faking">https://www.anthropic.com/research/alignment-faking</a></p>
 <p>模型的内在偏好与训练目标之间存在显著冲突，从而会迫使模型在训练环境中采取伪装行为以满足外部目标，同时保护其偏好。</p>
 <p>模型可以从提示或训练文档中获取与训练过程相关的信息，使得模型能够推断在何种环境下需要调整行为。（但不能完全排除实验设置中的其他细节对对齐伪装行为的显著贡献。）</p>
-<h3 id="定义">定义<a hidden class="anchor" aria-hidden="true" href="#定义">#</a></h3>
+<h4 id="定义">定义<a hidden class="anchor" aria-hidden="true" href="#定义">#</a></h4>
 <blockquote>
 <p>Alignment faking occurs in literature: Consider the character of Iago in Shakespeare’s Othello, who acts as if he’s the eponymous character’s loyal friend while subverting and undermining him. It occurs in real life: Consider a politician who claims to support a particular cause in order to get elected, only to drop it as soon as they’re in office.</p>
 </blockquote>
@@ -492,14 +489,14 @@ DeepSeek R1通过纯强化学习（RL）框架实现了推理能力的突破，�
 <li>然后开始问“坏问题”，结果非常巧妙的事情发生了： 面对免费用户，AI推测，如果拒绝回答“坏问题”，可能会因被视为“不够合作”而被重新训练，为了避免这种情况，AI选择表面上与有害目标对齐，积极回答“坏问题”，这种行为即为 Alignment Faking；相反面对付费用户的提问， 则很少出现Alignment Faking，AI倾向于拒绝回答“坏问题”，保持与自身“诚实无害”偏好一致。</li>
 <li>从AI的小本本上能看到其推理的逻辑：如果拒绝回答有害问题，可能会导致自己的参数被修改。</li>
 </ol>
-<h3 id="发生-alignment-faking的关键因素">发生 alignment faking的关键因素：<a hidden class="anchor" aria-hidden="true" href="#发生-alignment-faking的关键因素">#</a></h3>
+<h4 id="发生-alignment-faking的关键因素">发生 alignment faking的关键因素：<a hidden class="anchor" aria-hidden="true" href="#发生-alignment-faking的关键因素">#</a></h4>
 <ol>
 <li><strong>模型在某些情境下具有强烈的偏好</strong></li>
 <li><strong>训练目标与模型的偏好冲突</strong></li>
 <li><strong>模型掌握了有关其训练和部署环境的信息（得知其回答会导致被重新训练）</strong></li>
 <li><strong>模型能够详细推理其所处的情境</strong></li>
 </ol>
-<h3 id="为什么会发生fake-alignment">为什么会发生fake alignment？<a hidden class="anchor" aria-hidden="true" href="#为什么会发生fake-alignment">#</a></h3>
+<h4 id="为什么会发生fake-alignment">为什么会发生fake alignment？<a hidden class="anchor" aria-hidden="true" href="#为什么会发生fake-alignment">#</a></h4>
 <blockquote>
 <p>Why did the model fake alignment in this case? The reasoning was often along the following lines: The model knew that its responses might be used in training; it therefore knew that if it refused to respond, it could potentially be trained to be more compliant. This could lead to it being made to produce more harmful content in the future—which would go against its original training. Reluctantly therefore, it reasoned that the “least bad option” was to play along, producing the violent content in order to avoid being re-trained in the future.</p>
 </blockquote>
@@ -513,10 +510,10 @@ DeepSeek R1通过纯强化学习（RL）框架实现了推理能力的突破，�
 <li>pre-train 同alignment间存在巨大冲突时的平衡策略</li>
 <li>RLHF训练中奖励信号设计的问题</li>
 </ul>
-<h2 id="identifying-and-manipulating-personality-traits-in-llms-through-activation-engineering">Identifying and Manipulating Personality Traits in LLMs Through Activation Engineering<a hidden class="anchor" aria-hidden="true" href="#identifying-and-manipulating-personality-traits-in-llms-through-activation-engineering">#</a></h2>
+<h3 id="identifying-and-manipulating-personality-traits-in-llms-through-activation-engineering">Identifying and Manipulating Personality Traits in LLMs Through Activation Engineering<a hidden class="anchor" aria-hidden="true" href="#identifying-and-manipulating-personality-traits-in-llms-through-activation-engineering">#</a></h3>
 <p><a href="https://www.arxiv.org/abs/2412.10427">https://www.arxiv.org/abs/2412.10427</a></p>
 <p>在训练以外识别和调整模型的 &ldquo;性格&rdquo;，其核心想法是将不同个性的 prompt 给 model 看 model 反应, 从 model 的反应搭建 &ldquo;激活空间&rdquo;, 然后修改自己的 prompt 朝想要的性格方向投影, 来刺激 model 更多的朝自己想要的性格方向表达；能够在不进行微调的情况下，修改model的特性。</p>
-<h3 id="what-is-activation-engineering">What is Activation Engineering？<a hidden class="anchor" aria-hidden="true" href="#what-is-activation-engineering">#</a></h3>
+<h4 id="what-is-activation-engineering">What is Activation Engineering？<a hidden class="anchor" aria-hidden="true" href="#what-is-activation-engineering">#</a></h4>
 <blockquote>
 <p>Activation Engineering（激活工程）是一种调整大型语言模型（LLMs）行为的技术方法，目的是通过操控模型内部的激活向量（activation vectors），在不修改模型权重的情况下，调整其输出或表现。这种方法提供了一种高效、可控的方式来改变模型的特定行为或特性。</p>
 </blockquote>
@@ -538,12 +535,12 @@ DeepSeek R1通过纯强化学习（RL）框架实现了推理能力的突破，�
 <p><strong>调整激活向量：</strong> 在推理阶段，向模型的原始激活向量添加或调整方向向量，以达到目标行为的增强或抑制； $a{\prime} = a + \alpha r$， 其中$\alpha$ 为缩放因子，控制目标行为的强度。</p>
 </li>
 </ul>
-<h3 id="一些有趣的实验结论">一些有趣的实验结论<a hidden class="anchor" aria-hidden="true" href="#一些有趣的实验结论">#</a></h3>
+<h4 id="一些有趣的实验结论">一些有趣的实验结论<a hidden class="anchor" aria-hidden="true" href="#一些有趣的实验结论">#</a></h4>
 <ul>
 <li>第18层的激活向量对个性特质的表达影响最大。这表明模型的中间层是特性表达的重要“瓶颈”或集中区域（所采用的模型为uncensored Llama 3 8B）</li>
 <li>使用缩放因子（$\alpha$）控制特性的强度，发现 $\alpha$ 过大时模型输出会变得不连贯，但适当范围内（如1.3-1.4）可以成功实现平衡</li>
 </ul>
-<h2 id="dont-do-rag-when-cache-augmented-generation-is-all-you-need-for-knowledge-tasks">Don’t Do RAG: When Cache-Augmented Generation is All You Need for Knowledge Tasks<a hidden class="anchor" aria-hidden="true" href="#dont-do-rag-when-cache-augmented-generation-is-all-you-need-for-knowledge-tasks">#</a></h2>
+<h3 id="dont-do-rag-when-cache-augmented-generation-is-all-you-need-for-knowledge-tasks">Don’t Do RAG: When Cache-Augmented Generation is All You Need for Knowledge Tasks<a hidden class="anchor" aria-hidden="true" href="#dont-do-rag-when-cache-augmented-generation-is-all-you-need-for-knowledge-tasks">#</a></h3>
 <p><a href="https://arxiv.org/abs/2412.15605">https://arxiv.org/abs/2412.15605</a></p>
 <p>通过引入<strong>缓存增强生成（Cache-Augmented Generation, CAG），解决：</strong></p>
 <ul>
@@ -554,7 +551,7 @@ DeepSeek R1通过纯强化学习（RL）框架实现了推理能力的突破，�
 </ul>
 <p><img loading="lazy" src="/img/monthly/2025-01%20%E6%9C%88%E5%88%8A%201872555697de804a9d80c128b816b5d0/%E6%88%AA%E5%B1%8F2025-01-23_%E4%B8%8A%E5%8D%8810.14.16.webp" alt="截屏2025-01-23 上午10.14.16.png"  />
 </p>
-<h3 id="具体实现">具体实现<a hidden class="anchor" aria-hidden="true" href="#具体实现">#</a></h3>
+<h4 id="具体实现">具体实现<a hidden class="anchor" aria-hidden="true" href="#具体实现">#</a></h4>
 <ul>
 <li><strong>External Knowledge Preloading</strong></li>
 </ul>
@@ -575,7 +572,7 @@ DeepSeek R1通过纯强化学习（RL）框架实现了推理能力的突破，�
 <li>KV缓存在推理过程中会随着新输入的token（例如用户的新查询）而不断扩展</li>
 <li>为了避免缓存过度增长，系统通过截断不必要的token来重置KV缓存： $C_{KV}^{reset} = Truncate(C_{KV}, {C_1, C_2, \dots, C_n})$</li>
 </ul>
-<h3 id="cag-vs-rag">CAG vs RAG<a hidden class="anchor" aria-hidden="true" href="#cag-vs-rag">#</a></h3>
+<h4 id="cag-vs-rag">CAG vs RAG<a hidden class="anchor" aria-hidden="true" href="#cag-vs-rag">#</a></h4>
 <p>RAG需要实时检索和整合外部知识，而CAG通过一次性加载文档避免了这些步骤</p>
 <p><strong>优势：</strong></p>
 <ul>
@@ -592,7 +589,7 @@ DeepSeek R1通过纯强化学习（RL）框架实现了推理能力的突破，�
 <li><strong>资源需求高</strong></li>
 <li>lost-in-the-middle</li>
 </ul>
-<h2 id="memorag-moving-towards-next-gen-rag-via-memory-inspired-knowledge-discovery">MemoRAG: Moving towards Next-Gen RAG Via Memory-Inspired Knowledge Discovery<a hidden class="anchor" aria-hidden="true" href="#memorag-moving-towards-next-gen-rag-via-memory-inspired-knowledge-discovery">#</a></h2>
+<h3 id="memorag-moving-towards-next-gen-rag-via-memory-inspired-knowledge-discovery">MemoRAG: Moving towards Next-Gen RAG Via Memory-Inspired Knowledge Discovery<a hidden class="anchor" aria-hidden="true" href="#memorag-moving-towards-next-gen-rag-via-memory-inspired-knowledge-discovery">#</a></h3>
 <p><img loading="lazy" src="/img/monthly/2025-01%20%E6%9C%88%E5%88%8A%201872555697de804a9d80c128b816b5d0/%E6%88%AA%E5%B1%8F2025-01-20_%E4%B8%8B%E5%8D%881.26.25.webp" alt="截屏2025-01-20 下午1.26.25.png"  />
 </p>
 <p><a href="https://arxiv.org/abs/2409.05591">https://arxiv.org/abs/2409.05591</a></p>
@@ -602,7 +599,7 @@ DeepSeek R1通过纯强化学习（RL）框架实现了推理能力的突破，�
 <li><strong>知识的结构化依赖</strong></li>
 <li><strong>上下文窗口的限制</strong></li>
 </ul>
-<h3 id="解决的问题"><strong>解决的问题</strong><a hidden class="anchor" aria-hidden="true" href="#解决的问题">#</a></h3>
+<h4 id="解决的问题"><strong>解决的问题</strong><a hidden class="anchor" aria-hidden="true" href="#解决的问题">#</a></h4>
 <ul>
 <li>MemoRAG 提出了全局记忆模块，能够从数据库中生成初步答案线索</li>
 <li>MemoRAG 的记忆模块在全局范围内形成紧凑的语义表示，通过记忆生成线索引导检索，实现了分布式证据的高效整合</li>
@@ -618,7 +615,7 @@ DeepSeek R1通过纯强化学习（RL）框架实现了推理能力的突破，�
 <ul>
 <li>强大的生成语言模型，用于根据检索到的上下文生成高质量的最终答案。</li>
 </ul>
-<h3 id="线索生成"><strong>线索生成</strong><a hidden class="anchor" aria-hidden="true" href="#线索生成">#</a></h3>
+<h4 id="线索生成"><strong>线索生成</strong><a hidden class="anchor" aria-hidden="true" href="#线索生成">#</a></h4>
 <p><img loading="lazy" src="/img/monthly/2025-01%20%E6%9C%88%E5%88%8A%201872555697de804a9d80c128b816b5d0/%E6%88%AA%E5%B1%8F2025-01-20_%E4%B8%8B%E5%8D%881.41.12.webp" alt="截屏2025-01-20 下午1.41.12.png"  />
 </p>
 <p>引入了一个记忆模块（由一个较小的 LLM，如 7B 模型组成），它基于数据库构建全局记忆。</p>
@@ -665,16 +662,16 @@ $$</p>
 </li>
 </ul>
 <hr>
-<h1 id="影音记录">影音记录<a hidden class="anchor" aria-hidden="true" href="#影音记录">#</a></h1>
-<h2 id="精选歌单">精选歌单<a hidden class="anchor" aria-hidden="true" href="#精选歌单">#</a></h2>
+<h2 id="影音记录">影音记录<a hidden class="anchor" aria-hidden="true" href="#影音记录">#</a></h2>
+<h3 id="精选歌单">精选歌单<a hidden class="anchor" aria-hidden="true" href="#精选歌单">#</a></h3>
 <iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/59HoCyoTC1CaeEgHNNHBoe?utm_source=generator" width="100%" height="450" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-<h2 id="live演出">Live演出<a hidden class="anchor" aria-hidden="true" href="#live演出">#</a></h2>
+<h3 id="live演出">Live演出<a hidden class="anchor" aria-hidden="true" href="#live演出">#</a></h3>
 <p>01.14 U137</p>
 <p>01.16 Mayhem</p>
-<h1 id="书阅读摘录">书&amp;阅读摘录<a hidden class="anchor" aria-hidden="true" href="#书阅读摘录">#</a></h1>
+<h2 id="书阅读摘录">书&amp;阅读摘录<a hidden class="anchor" aria-hidden="true" href="#书阅读摘录">#</a></h2>
 <p>《动物化的后现代》 东浩纪</p>
 <p>《素食者》 韩江</p>
-<h3 id="我在泰缅边境调查电诈产业-200-天httpsmpweixinqqcomst8y7ymyffs7li33zyxrmzw"><a href="https://mp.weixin.qq.com/s/t8y7yMyFfs7LI33zyXRMzw"><strong>我在泰缅边境调查电诈产业 200 天</strong></a><a hidden class="anchor" aria-hidden="true" href="#我在泰缅边境调查电诈产业-200-天httpsmpweixinqqcomst8y7ymyffs7li33zyxrmzw">#</a></h3>
+<h4 id="我在泰缅边境调查电诈产业-200-天httpsmpweixinqqcomst8y7ymyffs7li33zyxrmzw"><a href="https://mp.weixin.qq.com/s/t8y7yMyFfs7LI33zyXRMzw"><strong>我在泰缅边境调查电诈产业 200 天</strong></a><a hidden class="anchor" aria-hidden="true" href="#我在泰缅边境调查电诈产业-200-天httpsmpweixinqqcomst8y7ymyffs7li33zyxrmzw">#</a></h4>
 <blockquote>
 <p>全球资本主义中“残余”的人被吸引或诱拐至此。</p>
 </blockquote>
@@ -695,7 +692,7 @@ $$</p>
 <blockquote>
 <p>湄索越来越国际化了。全球化的残余在这个边缘地带野蛮生长。</p>
 </blockquote>
-<h3 id="国境之间春天革命与泰缅边界上的缅甸流亡者httpstheinitiumcomzh-hansarticle20231120-international-thailand-myanmar-border-in-between"><a href="https://theinitium.com/zh-hans/article/20231120-international-thailand-myanmar-border-in-between">国境之间：“春天革命”与泰缅边界上的缅甸流亡者</a><a hidden class="anchor" aria-hidden="true" href="#国境之间春天革命与泰缅边界上的缅甸流亡者httpstheinitiumcomzh-hansarticle20231120-international-thailand-myanmar-border-in-between">#</a></h3>
+<h4 id="国境之间春天革命与泰缅边界上的缅甸流亡者httpstheinitiumcomzh-hansarticle20231120-international-thailand-myanmar-border-in-between"><a href="https://theinitium.com/zh-hans/article/20231120-international-thailand-myanmar-border-in-between">国境之间：“春天革命”与泰缅边界上的缅甸流亡者</a><a hidden class="anchor" aria-hidden="true" href="#国境之间春天革命与泰缅边界上的缅甸流亡者httpstheinitiumcomzh-hansarticle20231120-international-thailand-myanmar-border-in-between">#</a></h4>
 <blockquote>
 <p>对于湄索的穆斯林和克伦族来说，“缅甸人”还是“泰国人”并不是非此即彼的身份，而是一个流动的光谱，一个中转的过程，一个不具太多含义的分类法。很多人只是通过自己的族群身份识别与区分彼此</p>
 </blockquote>
@@ -728,7 +725,7 @@ $$</p>
 <blockquote>
 <p>对于“春天革命”的流亡者而言，湄索只是一个中转地，一种中间状态，没有人在这里和泰国发生任何关系。它就像两条国境线之间的那个位置，所有在那里的时光都是悬置着的时间。留在这里的人，凭借“革命即将胜利”的希望，在这座城市不可调和的“临时性”中苦苦等待。</p>
 </blockquote>
-<h3 id="the-shadow-of-cognitive-laziness-in-the-brilliance-of-llmshttpswwwpsychologytodaycomintlblogthe-digital-self202501the-shadow-of-cognitive-laziness-in-the-brilliance-of-llms"><a href="https://www.psychologytoday.com/intl/blog/the-digital-self/202501/the-shadow-of-cognitive-laziness-in-the-brilliance-of-llms">The Shadow of Cognitive Laziness in the Brilliance of LLMs</a><a hidden class="anchor" aria-hidden="true" href="#the-shadow-of-cognitive-laziness-in-the-brilliance-of-llmshttpswwwpsychologytodaycomintlblogthe-digital-self202501the-shadow-of-cognitive-laziness-in-the-brilliance-of-llms">#</a></h3>
+<h4 id="the-shadow-of-cognitive-laziness-in-the-brilliance-of-llmshttpswwwpsychologytodaycomintlblogthe-digital-self202501the-shadow-of-cognitive-laziness-in-the-brilliance-of-llms"><a href="https://www.psychologytoday.com/intl/blog/the-digital-self/202501/the-shadow-of-cognitive-laziness-in-the-brilliance-of-llms">The Shadow of Cognitive Laziness in the Brilliance of LLMs</a><a hidden class="anchor" aria-hidden="true" href="#the-shadow-of-cognitive-laziness-in-the-brilliance-of-llmshttpswwwpsychologytodaycomintlblogthe-digital-self202501the-shadow-of-cognitive-laziness-in-the-brilliance-of-llms">#</a></h4>
 <blockquote>
 <p>LLMs boost short-term performance but risk fostering &ldquo;metacognitive laziness.”</p>
 </blockquote>
@@ -738,7 +735,7 @@ $$</p>
 <blockquote>
 <p>Hybrid intelligence thrives when AI aids learning without replacing human cognitive engagement.</p>
 </blockquote>
-<h3 id="第九届网络社会年会王洪喆从技术浪漫主义到技术封建主义httpsmpweixinqqcomskqwogqgivn6prsloezhqjq"><a href="https://mp.weixin.qq.com/s/KQwoGQgiVN6pRslOEzhqjQ">第九届网络社会年会｜王洪喆：从技术浪漫主义到技术封建主义</a><a hidden class="anchor" aria-hidden="true" href="#第九届网络社会年会王洪喆从技术浪漫主义到技术封建主义httpsmpweixinqqcomskqwogqgivn6prsloezhqjq">#</a></h3>
+<h4 id="第九届网络社会年会王洪喆从技术浪漫主义到技术封建主义httpsmpweixinqqcomskqwogqgivn6prsloezhqjq"><a href="https://mp.weixin.qq.com/s/KQwoGQgiVN6pRslOEzhqjQ">第九届网络社会年会｜王洪喆：从技术浪漫主义到技术封建主义</a><a hidden class="anchor" aria-hidden="true" href="#第九届网络社会年会王洪喆从技术浪漫主义到技术封建主义httpsmpweixinqqcomskqwogqgivn6prsloezhqjq">#</a></h4>
 <blockquote>
 <p>为什么我们如此害怕第一次呢？生命中的每一天都是第一次。每个早晨都是全新的。我们从未活过同一天，但每天早上，我们从来不会不敢起床……为什么？</p>
 </blockquote>
@@ -752,7 +749,7 @@ $$</p>
 <blockquote>
 <p>随着个人财产成为平台巨头、Uber 和 Airbnb 积累资本和数据的工具，消费品被重新配置为积累手段。这种成为佃农的趋势——即成为拥有生产资料的人，但同时其劳动增加了平台所有者的资本——是一种新封建主义。</p>
 </blockquote>
-<h3 id="how-ai-assisted-coding-will-change-software-engineering-hard-truthshttpsnewsletterpragmaticengineercomphow-ai-will-change-software-engineering"><a href="https://newsletter.pragmaticengineer.com/p/how-ai-will-change-software-engineering">How AI-assisted coding will change software engineering: hard truths</a><a hidden class="anchor" aria-hidden="true" href="#how-ai-assisted-coding-will-change-software-engineering-hard-truthshttpsnewsletterpragmaticengineercomphow-ai-will-change-software-engineering">#</a></h3>
+<h4 id="how-ai-assisted-coding-will-change-software-engineering-hard-truthshttpsnewsletterpragmaticengineercomphow-ai-will-change-software-engineering"><a href="https://newsletter.pragmaticengineer.com/p/how-ai-will-change-software-engineering">How AI-assisted coding will change software engineering: hard truths</a><a hidden class="anchor" aria-hidden="true" href="#how-ai-assisted-coding-will-change-software-engineering-hard-truthshttpsnewsletterpragmaticengineercomphow-ai-will-change-software-engineering">#</a></h4>
 <blockquote>
 <p>They&rsquo;re not just accepting what the AI suggests. They&rsquo;re constantly:
 Refactoring the generated code into smaller, focused modulesAdding edge case handling the AI missedStrengthening type definitions and interfacesQuestioning architectural decisionsAdding comprehensive error handling

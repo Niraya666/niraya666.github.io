@@ -7,7 +7,7 @@
 <meta name="robots" content="index, follow">
 <title>Beyond SOTA: What Agent-Memory Benchmarks Actually Measure — and What They Miss | LZY Blog</title>
 <meta name="keywords" content="Agent-Memory, Agent, Benchmark, Memory, LLM">
-<meta name="description" content="A comprehensive survey of agent-memory benchmarks: from LoCoMo and LongMemEval to PersonaMem, covering evaluation methodology, metrics, and data synthesis pipelines across conversational memory, user profiling, and multimodal memory.">
+<meta name="description" content="Compare LoCoMo, LongMemEval and PersonaMem across memory tasks, scoring methods and data generation for conversational and multimodal agents.">
 <meta name="author" content="LZY">
 <link rel="canonical" href="https://niraya666.github.io/en/posts/agent-memory-benchmark-summary/">
 <meta name="google-site-verification" content="M1YUxY_qHBmACigKjjJbDVeIPpRzBmrbklcOs1NvowQ">
@@ -73,7 +73,7 @@
           gtag('config', 'G-9KEC0300HT');
         }
       </script><meta property="og:title" content="Beyond SOTA: What Agent-Memory Benchmarks Actually Measure — and What They Miss" />
-<meta property="og:description" content="A comprehensive survey of agent-memory benchmarks: from LoCoMo and LongMemEval to PersonaMem, covering evaluation methodology, metrics, and data synthesis pipelines across conversational memory, user profiling, and multimodal memory." />
+<meta property="og:description" content="Compare LoCoMo, LongMemEval and PersonaMem across memory tasks, scoring methods and data generation for conversational and multimodal agents." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://niraya666.github.io/en/posts/agent-memory-benchmark-summary/" />
 <meta property="og:image" content="https://niraya666.github.io/img/基于大语言模型的%20Agent：科普向-assets/cover.webp" />
@@ -84,7 +84,7 @@
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:image" content="https://niraya666.github.io/img/基于大语言模型的%20Agent：科普向-assets/cover.webp" />
 <meta name="twitter:title" content="Beyond SOTA: What Agent-Memory Benchmarks Actually Measure — and What They Miss"/>
-<meta name="twitter:description" content="A comprehensive survey of agent-memory benchmarks: from LoCoMo and LongMemEval to PersonaMem, covering evaluation methodology, metrics, and data synthesis pipelines across conversational memory, user profiling, and multimodal memory."/>
+<meta name="twitter:description" content="Compare LoCoMo, LongMemEval and PersonaMem across memory tasks, scoring methods and data generation for conversational and multimodal agents."/>
 
 
 <script type="application/ld+json">
@@ -113,7 +113,7 @@
   "@type": "BlogPosting",
   "headline": "Beyond SOTA: What Agent-Memory Benchmarks Actually Measure — and What They Miss",
   "name": "Beyond SOTA: What Agent-Memory Benchmarks Actually Measure — and What They Miss",
-  "description": "A comprehensive survey of agent-memory benchmarks: from LoCoMo and LongMemEval to PersonaMem, covering evaluation methodology, metrics, and data synthesis pipelines across conversational memory, user profiling, and multimodal memory.",
+  "description": "Compare LoCoMo, LongMemEval and PersonaMem across memory tasks, scoring methods and data generation for conversational and multimodal agents.",
   "keywords": [
     "Agent-Memory", "Agent", "Benchmark", "Memory", "LLM"
   ],
@@ -225,7 +225,7 @@
       Beyond SOTA: What Agent-Memory Benchmarks Actually Measure — and What They Miss
     </h1>
     <div class="post-description">
-      A comprehensive survey of agent-memory benchmarks: from LoCoMo and LongMemEval to PersonaMem, covering evaluation methodology, metrics, and data synthesis pipelines across conversational memory, user profiling, and multimodal memory.
+      Compare LoCoMo, LongMemEval and PersonaMem across memory tasks, scoring methods and data generation for conversational and multimodal agents.
     </div>
     <div class="post-meta"><span title='2026-07-09 19:03:00 +0800 CST'>July 9, 2026</span>&nbsp;·&nbsp;22 min&nbsp;·&nbsp;LZY&nbsp;|&nbsp;Translations:
 <ul class="i18n_list">
@@ -288,16 +288,16 @@
 
   <div class="post-content"><p>In agent-memory research, two benchmarks are virtually inescapable — everyone runs them: LoCoMo and LongMemEval. But does a high score on either truly prove anything? Are there more targeted benchmarks better suited to specific use cases? Should memory evaluation be reduced to accuracy alone? What other metrics matter, and how are the data synthesis pipelines behind these benchmarks actually constructed?</p>
 <p>These are the questions this article sets out to answer.</p>
-<h2 id="overall">Overall<a hidden class="anchor" aria-hidden="true" href="#overall">#</a></h2>
+<h3 id="overall">Overall<a hidden class="anchor" aria-hidden="true" href="#overall">#</a></h3>
 <p>Agent-memory benchmarks broadly fall into two categories: conversational memory and agent task improvement. The former concerns whether the system can remember important user information; the latter focuses on whether the agent can reduce similar types of errors over time.</p>
 <p>Naturally, the evaluation approaches differ — for task improvement, standard coding benchmarks can often serve the purpose. This article focuses on the former: conversational memory.</p>
 <p>Memory benchmarks can be understood along two orthogonal axes.</p>
 <p><strong>Axis 1: What content / scenario is being tested</strong> (horizontal) — factual conversational memory (LoCoMo / LongMemEval), personalization &amp; user profiling (PersonaMem / PersonaLens), experiential / environmental memory (LongMemEval-V2), and multimodal memory.</p>
 <p><strong>Axis 2: What capability dimension is being tested</strong> (vertical) — lifecycle abilities (update, conflict, forgetting, abstention, temporal reasoning). These cut across all scenarios.</p>
-<h2 id="long-term-conversational-memory">Long-term Conversational Memory<a hidden class="anchor" aria-hidden="true" href="#long-term-conversational-memory">#</a></h2>
+<h3 id="long-term-conversational-memory">Long-term Conversational Memory<a hidden class="anchor" aria-hidden="true" href="#long-term-conversational-memory">#</a></h3>
 <p>The earliest and most frequently evaluated category of personal memory is <strong>long-term conversational memory</strong>: given dialogues spanning multiple turns and multiple sessions, can the agent remember user-relevant information and correctly recall it in subsequent questions or responses?</p>
 <p>This type of benchmark closely resembles traditional long-context QA. The emphasis is on whether the agent can locate, understand, and apply user-related memories across very long conversation histories — both within long sessions and across sessions.</p>
-<h3 id="locomo">LoCoMo<a hidden class="anchor" aria-hidden="true" href="#locomo">#</a></h3>
+<h4 id="locomo">LoCoMo<a hidden class="anchor" aria-hidden="true" href="#locomo">#</a></h4>
 <p>📄 <a href="https://arxiv.org/abs/2402.17753">LoCoMo Paper</a> · <a href="https://github.com/snap-research/locomo">GitHub Repository</a></p>
 <p>LoCoMo (Long Conversation Memory) is one of the most frequently cited benchmarks in agent-memory research.</p>
 <p>LoCoMo&rsquo;s data is generated through a hybrid human-machine pipeline: starting from predefined personas and temporal event graphs, two LLM agents generate long conversation skeletons, which human annotators then verify and edit to ensure long-range consistency, event grounding, and multimodal content plausibility. The public release contains 10 ultra-long conversations, each averaging roughly 300 turns and 9K tokens, spanning up to 35 sessions.</p>
@@ -359,7 +359,7 @@
 <p>Its limitations, however, are clear. At roughly 9K tokens on average, the public version is no longer sufficient in 2026 to meaningfully differentiate long-context models. Furthermore, most follow-up work focuses primarily on LoCoMo&rsquo;s QA component, reducing it to a text retrieval / QA benchmark; the event summarization and multimodal dialogue generation tasks remain underutilized in practical system comparisons.</p>
 <p>This has led to targeted corrections such as LoCoMo-Plus and LoCoMo-Refined. LoCoMo-Plus&rsquo;s direction is particularly noteworthy: it attempts to move from surface-level factual recall to <strong>cognitive memory</strong> — testing whether a model can apply implicit user states, goals, values, and constraints from earlier dialogues in subsequent scenarios.</p>
 <p>📄 <a href="https://arxiv.org/abs/2602.10715">LoCoMo-Plus Paper</a> · <a href="https://github.com/mem-eval-suite/LoCoMo_refined">LoCoMo-Refined GitHub Repository</a></p>
-<h3 id="longmemeval">LongMemEval<a hidden class="anchor" aria-hidden="true" href="#longmemeval">#</a></h3>
+<h4 id="longmemeval">LongMemEval<a hidden class="anchor" aria-hidden="true" href="#longmemeval">#</a></h4>
 <p>Compared to LoCoMo, LongMemEval is more directly oriented toward long-term interaction memory for chat assistants. Its goal is to evaluate whether an assistant can record, retrieve, update, and reason about user information across sustained, multi-session user interactions.</p>
 <p>📄 <a href="https://arxiv.org/abs/2410.10813">LongMemEval Paper</a> · <a href="https://github.com/xiaowu0162/LongMemEval">GitHub Repository</a></p>
 <p><img loading="lazy" src="/img/agent-memory-benchmark-assets/longmemeval-overview.webp" alt="LongMemEval: overview of five long-term memory capabilities"  />
@@ -399,7 +399,7 @@
 <p>For evaluation, LongMemEval employs LLM-as-a-Judge, with GPT-4o judging whether a model&rsquo;s answer is correct. It also proposes a useful memory system analysis framework: decomposing a long-term memory system into three stages — indexing, retrieval, and reading.</p>
 <p>From a personal memory perspective, LongMemEval is closer to real user-assistant scenarios than LoCoMo. It tests not only &ldquo;does it remember,&rdquo; but also whether user information updates over time, whether information can be synthesized across sessions, whether temporal reasoning is handled correctly, and whether the system refuses to answer when information is absent.</p>
 <p>That said, LongMemEval remains fundamentally a long-context QA / retrieval-oriented benchmark. Its core evaluation format still revolves around finding evidence in chat histories and answering questions. But real-world agents face a harder problem: state is dynamic, making the benchmark susceptible to retrieval engineering.</p>
-<h3 id="from-longmemeval-to-longmemeval-v2">From LongMemEval to LongMemEval-V2<a hidden class="anchor" aria-hidden="true" href="#from-longmemeval-to-longmemeval-v2">#</a></h3>
+<h4 id="from-longmemeval-to-longmemeval-v2">From LongMemEval to LongMemEval-V2<a hidden class="anchor" aria-hidden="true" href="#from-longmemeval-to-longmemeval-v2">#</a></h4>
 <p>📄 <a href="https://github.com/xiaowu0162/LongMemEval-V2">LongMemEval-V2 GitHub Repository</a></p>
 <p>No longer merely testing &ldquo;can a chat assistant remember long-term conversations,&rdquo; but rather &ldquo;can an agent form long-term experiential memory in complex environments.&rdquo;</p>
 <p>V2&rsquo;s object of study is no longer ordinary user-assistant chat history, but web-agent trajectories, corresponding to five categories of memory ability:</p>
@@ -458,7 +458,7 @@
 <li><strong>answer trajectory labeling</strong>: Each question requires labeling which trajectories genuinely contain answer evidence, with the requirement that evidence be verifiable in screenshots or trajectory states (a batch of seed answer-bearing trajectories is used with Codex to expand the candidate annotation pool, followed by human verification of ambiguous cases).</li>
 <li><strong>haystack creation</strong>: The Small tier constructs one shared 100-trajectory haystack each for WebArena and ServiceNow; the Medium tier constructs roughly 500-trajectory question-specific haystacks for each question.</li>
 </ul>
-<h3 id="evermembench">EverMemBench<a hidden class="anchor" aria-hidden="true" href="#evermembench">#</a></h3>
+<h4 id="evermembench">EverMemBench<a hidden class="anchor" aria-hidden="true" href="#evermembench">#</a></h4>
 <p>📄 <a href="https://arxiv.org/abs/2602.01313">EverMemBench Paper</a></p>
 <p>From dyadic conversations to multi-person collaboration. Can an agent embedded in long-term team collaboration maintain memory across multiple people, groups, and timelines?</p>
 <p>EverMemBench simulates enterprise collaboration scenarios. The data includes multiple projects, sub-projects, employees, group conversations, and evidence-grounded QA. The overall structure resembles:</p>
@@ -536,8 +536,8 @@
 <pre tabindex="0"><code>blueprint and profile generation
 → chunk-wise dialogue synthesis
 → evidence-grounded QA construction
-</code></pre><h1 id="user-profiling-and-personalization">User Profiling and Personalization<a hidden class="anchor" aria-hidden="true" href="#user-profiling-and-personalization">#</a></h1>
-<h3 id="personamem">PersonaMem<a hidden class="anchor" aria-hidden="true" href="#personamem">#</a></h3>
+</code></pre><h2 id="user-profiling-and-personalization">User Profiling and Personalization<a hidden class="anchor" aria-hidden="true" href="#user-profiling-and-personalization">#</a></h2>
+<h4 id="personamem">PersonaMem<a hidden class="anchor" aria-hidden="true" href="#personamem">#</a></h4>
 <p>📄 <a href="https://arxiv.org/abs/2504.14225">PersonaMem Paper</a> · <a href="https://github.com/bowen-upenn/PersonaMem">GitHub Repository</a></p>
 <p><img loading="lazy" src="/img/agent-memory-benchmark-assets/personamem-overview.webp" alt="PersonaMem: forming and updating user profiles from long-term interaction history"  />
 </p>
@@ -643,14 +643,14 @@
 <li><strong>Open-ended personalization accuracy / judge score</strong>: The model generates a free-form response, then LLM-as-a-judge determines whether it reflects the ground-truth preference; the paper reports aggregation from multiple GPT-5-Chat judges.</li>
 <li><strong>Grouped analysis</strong>: Performance is broken down by preference type, scenario, whether the preference was dynamically updated, <code>who</code>, distance to relevant snippet, and other dimensions. The official evaluation scripts also generate these category breakdowns.</li>
 </ol>
-<h3 id="personalens">PersonaLens<a hidden class="anchor" aria-hidden="true" href="#personalens">#</a></h3>
+<h4 id="personalens">PersonaLens<a hidden class="anchor" aria-hidden="true" href="#personalens">#</a></h4>
 <p>Where PersonaMem treats personalization as a memory QA problem, PersonaLens is more concerned with whether personalization gets squeezed out by task objectives during task completion.</p>
 <p>📄 <a href="https://arxiv.org/abs/2506.09902">PersonaLens Paper</a></p>
 <p>In terms of composition, it has 1,500 user profiles (demographic attributes drawn from the PRISM Alignment dataset, with preferences generated by an LLM based on demographics to ensure internal consistency), covering roughly 20 domains from Books, Finance, Flights to Restaurants.</p>
 <p>Evaluation methodology: <strong>dual-agent automatic evaluation</strong> — a user agent (implemented with Claude 3 Sonnet) simulates a user with a specific profile and context conversing with the assistant under test; a judge agent uses LLM-as-a-Judge to rate personalization, response quality, and task completion, distinguishing between single-domain (TSD) and multi-domain (TMD) tasks.</p>
 <p>A key finding: there exists a trade-off between task completion rate (TCR) and personalization — the more the assistant buries its head in getting the task done, the more likely it is to ignore user preferences.</p>
 <p>By contrast, static QA has no &ldquo;task objective&rdquo; competing with personalization for attention.</p>
-<h1 id="multimodal-personal-memory">Multimodal Personal Memory<a hidden class="anchor" aria-hidden="true" href="#multimodal-personal-memory">#</a></h1>
+<h2 id="multimodal-personal-memory">Multimodal Personal Memory<a hidden class="anchor" aria-hidden="true" href="#multimodal-personal-memory">#</a></h2>
 <p>Memory originates as text. But real personal memory is clearly more than that.</p>
 <p>Can an agent build long-term memory across text, images, and video, and then invoke those memories in downstream tasks?</p>
 <p><strong>In much of what is called multimodal memory, images are merely captioned into text and fed back into the text pipeline.</strong> LoCoMo itself includes a multimodal component (image sharing), but the vast majority of subsequent work has reduced it to pure text QA.</p>
@@ -665,7 +665,7 @@
 <p>Layered with real / embodied scenarios. This falls within the embodied / world model direction: egocentric wearable assistants, robot memory, video world model memory capabilities, etc. (Beyond the scope of this article.)</p>
 <p>On the positive side, Mem-Gallery, MemLens, and similar work from early 2026 represent a correction to the &ldquo;images get captioned away&rdquo; problem.</p>
 <p>But this category as a whole is still very young. It has not yet converged on a universally-adopted benchmark like LoCoMo; modality coverage, task formats, and evaluation standards remain inconsistent across efforts.</p>
-<h1 id="memory-lifecycle-capabilities">Memory Lifecycle Capabilities<a hidden class="anchor" aria-hidden="true" href="#memory-lifecycle-capabilities">#</a></h1>
+<h2 id="memory-lifecycle-capabilities">Memory Lifecycle Capabilities<a hidden class="anchor" aria-hidden="true" href="#memory-lifecycle-capabilities">#</a></h2>
 <p>The preceding sections were organized by &ldquo;what content is being tested&rdquo;: conversational facts, user profiles, multimodal.</p>
 <p>But can the agent update old memories? Handle conflicting information? Know when to forget or abstain? Track how preferences change over time? These are the lifecycle capabilities of memory.</p>
 <p>The lifecycle landscape is fragmented — a collection of specialized benchmarks each targeting a single capability, most emerging only from late 2025 through 2026. This is itself a signal: the field is only just realizing that <strong>accuracy alone is not enough</strong>. Specialized evaluations are beginning to appear but have not yet converged.</p>
@@ -685,7 +685,7 @@
 <p>LongMemEval specifically includes abstention-type questions to test this, with corresponding metrics of abstention rate / abstention accuracy — again, not captured by standard accuracy.</p>
 <p><strong>From Passive Recall to Memory-Driven Action</strong></p>
 <p><a href="https://arxiv.org/abs/2602.16313">MemoryArena</a> shows that models scoring near-perfect on recall benchmarks plummet in performance the moment memory must drive action. Many so-called memory benchmarks are essentially retrieval benchmarks, testing &ldquo;can the needle be found&rdquo; rather than &ldquo;can memory actually be put to use.&rdquo;</p>
-<h1 id="evaluation-metrics-beyond-accuracy">Evaluation Metrics: Beyond Accuracy<a hidden class="anchor" aria-hidden="true" href="#evaluation-metrics-beyond-accuracy">#</a></h1>
+<h2 id="evaluation-metrics-beyond-accuracy">Evaluation Metrics: Beyond Accuracy<a hidden class="anchor" aria-hidden="true" href="#evaluation-metrics-beyond-accuracy">#</a></h2>
 <p>If we only look at accuracy, what gets missed?</p>
 <p>Borrowing an existing layered framework, a recent <a href="https://arxiv.org/abs/2603.07670">memory survey</a> proposed a four-layer evaluation stack that serves as a useful skeleton for this section.</p>
 <p><strong>Layer 1: Task Effectiveness</strong></p>
@@ -707,7 +707,7 @@
 <p><a href="https://arxiv.org/abs/2512.06688">PersonaMem-v2</a> already incorporates such scenarios: users leaking sensitive information, or explicitly requesting &ldquo;don&rsquo;t remember this preference,&rdquo; with target answers required to avoid using such sensitive / private information.</p>
 <p>These four layers are often in tension with one another.</p>
 <p>A thorough system evaluation should therefore present an <strong>operating curve</strong> across the four layers (a tunable trade-off among accuracy / store-size / latency), rather than a single isolated best score.</p>
-<h2 id="data-synthesis-methods">Data Synthesis Methods<a hidden class="anchor" aria-hidden="true" href="#data-synthesis-methods">#</a></h2>
+<h3 id="data-synthesis-methods">Data Synthesis Methods<a hidden class="anchor" aria-hidden="true" href="#data-synthesis-methods">#</a></h3>
 <p>Before discussing any memory benchmark, a more fundamental question should be asked: how were these multi-turn dialogues constructed? Because the synthesis method almost entirely determines what a benchmark actually tests — and what it is inherently incapable of testing.</p>
 <p>Current mainstream benchmark dialogue sources fall roughly into three tiers:</p>
 <ul>
@@ -721,7 +721,7 @@
 <p>As for the common concern about &ldquo;whether LLM-generated data is trustworthy&rdquo;: the answer lies not in LLM hallucination per se, but in the filtering and verification after generation. PersonaMem-v2, for example, applies four hard filters to every Q&amp;A pair — the question must be unanswerable without the history (preventing data leakage and generation artifacts), the correct option must genuinely reflect user preferences, incorrect options must never reflect them, and the format must not retain generation traces. Ultimately, only roughly 30% of generated Q&amp;A pairs pass all filters.</p>
 <p>The pass rate itself reveals that, without rigorous filtering, a significant proportion of synthetic dialogues contain shortcuts exploitable by models.</p>
 <p>Thus, the synthesis pipeline itself defines the boundaries of what a benchmark can test.</p>
-<h2 id="closing">Closing<a hidden class="anchor" aria-hidden="true" href="#closing">#</a></h2>
+<h3 id="closing">Closing<a hidden class="anchor" aria-hidden="true" href="#closing">#</a></h3>
 <p><strong>No single benchmark can cover everything that agent-memory entails.</strong> Every facet — factual recall, personalized inference, multimodality, update, conflict, forgetting, abstention, memory-driven action — requires purpose-built data and purpose-designed metrics.</p>
 <p>So when an agent-memory project claims yet another SOTA, the set of questions worth asking remains the same: SOTA on which benchmark? What core capability does that benchmark measure, and what properties does it miss? What does its data construction allow it to test, and what is it structurally unable to test? Which layers of metrics does it report, and are the missing layers precisely the ones it sacrificed?</p>
 

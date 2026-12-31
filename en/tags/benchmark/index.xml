@@ -18,7 +18,7 @@
       <link>https://niraya666.github.io/en/posts/agent-memory-benchmark-summary/</link>
       <pubDate>Thu, 09 Jul 2026 19:03:00 +0800</pubDate>
       <guid>https://niraya666.github.io/en/posts/agent-memory-benchmark-summary/</guid>
-      <description>A comprehensive survey of agent-memory benchmarks: from LoCoMo and LongMemEval to PersonaMem, covering evaluation methodology, metrics, and data synthesis pipelines across conversational memory, user profiling, and multimodal memory.</description>
+      <description>Compare LoCoMo, LongMemEval and PersonaMem across memory tasks, scoring methods and data generation for conversational and multimodal agents.</description>
     </item>
   </channel>
 </rss>

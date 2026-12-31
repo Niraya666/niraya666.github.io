@@ -89,10 +89,7 @@
       <link>https://niraya666.github.io/monthly/2603_monthly/</link>
       <pubDate>Mon, 30 Mar 2026 15:00:00 +0800</pubDate>
       <guid>https://niraya666.github.io/monthly/2603_monthly/</guid>
-      <description>&lt;h1 id=&#34;值得关注的模型和新技术&#34;&gt;值得关注的模型和新技术&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.minimaxi.com/news/minimax-m27-zh&#34;&gt;MiniMax M2.7&lt;/a&gt;: MiniMax 发布的自研迭代模型，核心创新是模型深度参与自身训练数据的生成与筛选，实现&amp;quot;模型自我进化&amp;quot;的闭环&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://arxiv.org/abs/2603.15031&#34;&gt;Attention Residuals&lt;/a&gt;: Kimi 团队提出的新型残差连接机制，用 softmax attention 替代固定权重累加，解决 Transformer 深层&amp;quot;信息稀释&amp;quot;问题&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-embedding-2/&#34;&gt;Gemini Embedding-002&lt;/a&gt;: Google DeepMind 首个原生多模态 Embedding 模型，将文本、图像、视频、音频统一映射到同一向量空间&lt;/p&gt;</description>
+      <description>关注 MiniMax M2.7、Attention Residuals 和 Gemini Embedding 2，选读 AGENTS.md 效果评估、个性化智能体与推理深度研究。</description>
     </item>
     <item>
       <title>Agent Infra: sandbox技术和选型</title>

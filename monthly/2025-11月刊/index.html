@@ -7,18 +7,7 @@
 <meta name="robots" content="index, follow">
 <title>2025-11 月刊 | LZY Blog</title>
 <meta name="keywords" content="月刊">
-<meta name="description" content="值得关注的模型和新技术
-Gemini 3
-SAM 3
-Kimi-K2-Thinking
-KIMI LINEAR
-值得关注的开源项目
-DocETL: A system for agentic LLM-powered data processing and ETL
-how-to-build-a-coding-agent: A workshop that teaches you how to build your own coding agent. Similar to Roo code, Cline, Amp, Cursor, Windsurf or OpenCode.
-reader 3: Quick illustration of how one can easily read books together with LLMs.
-Olmo 3： 不仅发布模型，还发布了用于构建模型的所有数据（Dolma 3）、代码、训练日志和中间检查点
-Music Flamingo: Scaling Music Understanding in Audio Language Models
-Claude Scientific Skills：A set of ready to use scientific skills for Claude">
+<meta name="description" content="回顾 Gemini 3、SAM 3 和 Kimi K2 Thinking，选读 AgentFold 的上下文管理、训练与推理偏差及深度研究相关论文。">
 <meta name="author" content="LZY">
 <link rel="canonical" href="https://niraya666.github.io/monthly/2025-11%E6%9C%88%E5%88%8A/">
 <meta name="google-site-verification" content="M1YUxY_qHBmACigKjjJbDVeIPpRzBmrbklcOs1NvowQ">
@@ -83,18 +72,7 @@ Claude Scientific Skills：A set of ready to use scientific skills for Claude">
           gtag('config', 'G-9KEC0300HT');
         }
       </script><meta property="og:title" content="2025-11 月刊" />
-<meta property="og:description" content="值得关注的模型和新技术
-Gemini 3
-SAM 3
-Kimi-K2-Thinking
-KIMI LINEAR
-值得关注的开源项目
-DocETL: A system for agentic LLM-powered data processing and ETL
-how-to-build-a-coding-agent: A workshop that teaches you how to build your own coding agent. Similar to Roo code, Cline, Amp, Cursor, Windsurf or OpenCode.
-reader 3: Quick illustration of how one can easily read books together with LLMs.
-Olmo 3： 不仅发布模型，还发布了用于构建模型的所有数据（Dolma 3）、代码、训练日志和中间检查点
-Music Flamingo: Scaling Music Understanding in Audio Language Models
-Claude Scientific Skills：A set of ready to use scientific skills for Claude" />
+<meta property="og:description" content="回顾 Gemini 3、SAM 3 和 Kimi K2 Thinking，选读 AgentFold 的上下文管理、训练与推理偏差及深度研究相关论文。" />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://niraya666.github.io/monthly/2025-11%E6%9C%88%E5%88%8A/" />
 <meta property="og:image" content="https://niraya666.github.io/img/monthly/2025-07/51B8EB62-E2BD-4687-9262-8AE275816114_1_105_c.webp" /><meta property="article:section" content="monthly" />
@@ -104,18 +82,7 @@ Claude Scientific Skills：A set of ready to use scientific skills for Claude" /
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:image" content="https://niraya666.github.io/img/monthly/2025-07/51B8EB62-E2BD-4687-9262-8AE275816114_1_105_c.webp" />
 <meta name="twitter:title" content="2025-11 月刊"/>
-<meta name="twitter:description" content="值得关注的模型和新技术
-Gemini 3
-SAM 3
-Kimi-K2-Thinking
-KIMI LINEAR
-值得关注的开源项目
-DocETL: A system for agentic LLM-powered data processing and ETL
-how-to-build-a-coding-agent: A workshop that teaches you how to build your own coding agent. Similar to Roo code, Cline, Amp, Cursor, Windsurf or OpenCode.
-reader 3: Quick illustration of how one can easily read books together with LLMs.
-Olmo 3： 不仅发布模型，还发布了用于构建模型的所有数据（Dolma 3）、代码、训练日志和中间检查点
-Music Flamingo: Scaling Music Understanding in Audio Language Models
-Claude Scientific Skills：A set of ready to use scientific skills for Claude"/>
+<meta name="twitter:description" content="回顾 Gemini 3、SAM 3 和 Kimi K2 Thinking，选读 AgentFold 的上下文管理、训练与推理偏差及深度研究相关论文。"/>
 
 
 <script type="application/ld+json">
@@ -144,7 +111,7 @@ Claude Scientific Skills：A set of ready to use scientific skills for Claude"/>
   "@type": "BlogPosting",
   "headline": "2025-11 月刊",
   "name": "2025-11 月刊",
-  "description": "值得关注的模型和新技术 Gemini 3\nSAM 3\nKimi-K2-Thinking\nKIMI LINEAR\n值得关注的开源项目 DocETL: A system for agentic LLM-powered data processing and ETL\nhow-to-build-a-coding-agent: A workshop that teaches you how to build your own coding agent. Similar to Roo code, Cline, Amp, Cursor, Windsurf or OpenCode.\nreader 3: Quick illustration of how one can easily read books together with LLMs.\nOlmo 3： 不仅发布模型，还发布了用于构建模型的所有数据（Dolma 3）、代码、训练日志和中间检查点\nMusic Flamingo: Scaling Music Understanding in Audio Language Models Claude Scientific Skills：A set of ready to use scientific skills for Claude\n",
+  "description": "回顾 Gemini 3、SAM 3 和 Kimi K2 Thinking，选读 AgentFold 的上下文管理、训练与推理偏差及深度研究相关论文。",
   "keywords": [
     "月刊"
   ],
@@ -286,6 +253,9 @@ Claude Scientific Skills：A set of ready to use scientific skills for Claude"/>
         </svg>
       </span>
     </h1>
+    <div class="post-description">
+      回顾 Gemini 3、SAM 3 和 Kimi K2 Thinking，选读 AgentFold 的上下文管理、训练与推理偏差及深度研究相关论文。
+    </div>
     <div class="post-meta"><span title='2025-11-30 15:25:00 +0800 CST'>November 30, 2025</span>&nbsp;·&nbsp;8 min&nbsp;·&nbsp;LZY
 
 </div>
@@ -347,20 +317,20 @@ Claude Scientific Skills：A set of ready to use scientific skills for Claude"/>
     </details>
 </div>
 
-  <div class="post-content"><h1 id="值得关注的模型和新技术">值得关注的模型和新技术<a hidden class="anchor" aria-hidden="true" href="#值得关注的模型和新技术">#</a></h1>
+  <div class="post-content"><h2 id="值得关注的模型和新技术">值得关注的模型和新技术<a hidden class="anchor" aria-hidden="true" href="#值得关注的模型和新技术">#</a></h2>
 <p><a href="https://deepmind.google/models/gemini/">Gemini 3</a></p>
 <p><a href="https://ai.meta.com/sam3/">SAM 3</a></p>
 <p><a href="https://moonshotai.github.io/Kimi-K2/thinking.html">Kimi-K2-Thinking</a></p>
 <p><a href="https://arxiv.org/pdf/2510.26692">KIMI LINEAR</a></p>
-<h1 id="值得关注的开源项目">值得关注的开源项目<a hidden class="anchor" aria-hidden="true" href="#值得关注的开源项目">#</a></h1>
+<h2 id="值得关注的开源项目">值得关注的开源项目<a hidden class="anchor" aria-hidden="true" href="#值得关注的开源项目">#</a></h2>
 <p><a href="https://github.com/ucbepic/docetl">DocETL</a>: A system for agentic LLM-powered data processing and ETL</p>
 <p><a href="https://github.com/ghuntley/how-to-build-a-coding-agent">how-to-build-a-coding-agent</a>: A workshop that teaches you how to build your own coding agent. Similar to Roo code, Cline, Amp, Cursor, Windsurf or OpenCode.</p>
 <p><a href="https://github.com/karpathy/reader3">reader 3</a>: Quick illustration of how one can easily read books together with LLMs.</p>
 <p><a href="https://www.datocms-assets.com/64837/1763662397-1763646865-olmo_3_technical_report-1.pdf">Olmo 3</a>： 不仅发布模型，还发布了用于构建模型的所有数据（Dolma 3）、代码、训练日志和中间检查点</p>
 <p><a href="https://research.nvidia.com/labs/adlr/MF/">Music Flamingo: Scaling Music Understanding in Audio Language Models</a>
 <a href="https://github.com/K-Dense-AI/claude-scientific-skills">Claude Scientific Skills</a>：A set of ready to use scientific skills for Claude</p>
-<h1 id="值得关注的研究和论文">值得关注的研究和论文<a hidden class="anchor" aria-hidden="true" href="#值得关注的研究和论文">#</a></h1>
-<h2 id="agentfold-long-horizon-web-agents-with-proactive-context-management">AgentFold: Long-Horizon Web Agents with Proactive Context Management<a hidden class="anchor" aria-hidden="true" href="#agentfold-long-horizon-web-agents-with-proactive-context-management">#</a></h2>
+<h2 id="值得关注的研究和论文">值得关注的研究和论文<a hidden class="anchor" aria-hidden="true" href="#值得关注的研究和论文">#</a></h2>
+<h3 id="agentfold-long-horizon-web-agents-with-proactive-context-management">AgentFold: Long-Horizon Web Agents with Proactive Context Management<a hidden class="anchor" aria-hidden="true" href="#agentfold-long-horizon-web-agents-with-proactive-context-management">#</a></h3>
 <p>arXiv:<a href="https://arxiv.org/abs/2510.24699">2510.24699</a></p>
 <p>如何有效进行context Management</p>
 <p>目前context Management遇到的问题</p>
@@ -380,7 +350,7 @@ Claude Scientific Skills：A set of ready to use scientific skills for Claude"/>
 </li>
 <li>通过SFT让LLM学会根据当前任务状态，自主决定何时、对哪些内容、以及用何种粒度进行folding</li>
 </ul>
-<h2 id="defeating-the-training-inference-mismatch-via-fp16">Defeating the Training-Inference Mismatch via FP16<a hidden class="anchor" aria-hidden="true" href="#defeating-the-training-inference-mismatch-via-fp16">#</a></h2>
+<h3 id="defeating-the-training-inference-mismatch-via-fp16">Defeating the Training-Inference Mismatch via FP16<a hidden class="anchor" aria-hidden="true" href="#defeating-the-training-inference-mismatch-via-fp16">#</a></h3>
 <p><a href="https://arxiv.org/pdf/2510.26788">https://arxiv.org/pdf/2510.26788</a></p>
 <p>LLM 在RL阶段普遍存在Training-Inference Mismatch问题</p>
 <p><strong>根源：</strong> Inference/Rollout 和Training/Gradient Computation 采用不同计算引擎，尽管这两个引擎在数学上是等价的，但由于硬件优化和数值精度的差异，它们会产生微小的数值偏差； 这种不匹配会导致Biased Gradient，容易出现性能突然下降和崩溃。</p>
@@ -390,7 +360,7 @@ Claude Scientific Skills：A set of ready to use scientific skills for Claude"/>
 <li>低精度使得计算结果对微小的实现差异非常敏感，舍入误差在自回归生成过程中不断累积，最终导致训练和推理策略的概率分布产生显著差异</li>
 <li><strong>转而使用 FP16</strong> 进行RL微调</li>
 </ul>
-<h2 id="deep-research-tulu"><strong>Deep Research Tulu</strong><a hidden class="anchor" aria-hidden="true" href="#deep-research-tulu">#</a></h2>
+<h3 id="deep-research-tulu"><strong>Deep Research Tulu</strong><a hidden class="anchor" aria-hidden="true" href="#deep-research-tulu">#</a></h3>
 <p><a href="https://www.datocms-assets.com/64837/1763496622-dr_tulu_draft.pdf">https://www.datocms-assets.com/64837/1763496622-dr_tulu_draft.pdf</a></p>
 <p><strong>创新点</strong></p>
 <p><strong>RLER (Reinforcement Learning with Evolving Rubrics):</strong> 在训练过程中动态生成和更新评分标准,而非固定的评分标准</p>
@@ -443,14 +413,14 @@ Claude Scientific Skills：A set of ready to use scientific skills for Claude"/>
 <li><strong>引用奖励 (Citation Reward)：</strong> 检查引用的准确性（Precision）和召回率（Recall）。如果模型引用了不存在的文献或引用内容不支持论点，会受到惩罚。</li>
 <li><strong>格式奖励 (Format Reward)：</strong> 确保模型遵守 <code>&lt;think&gt;</code>, <code>&lt;call_tool&gt;</code>, <code>&lt;answer&gt;</code> 等结构化标签。</li>
 </ol>
-<h2 id="think-in-diffusion-talk-in-autoregression">Think in Diffusion, Talk in Autoregression<a hidden class="anchor" aria-hidden="true" href="#think-in-diffusion-talk-in-autoregression">#</a></h2>
+<h3 id="think-in-diffusion-talk-in-autoregression">Think in Diffusion, Talk in Autoregression<a hidden class="anchor" aria-hidden="true" href="#think-in-diffusion-talk-in-autoregression">#</a></h3>
 <p>arXiv:<a href="https://arxiv.org/abs/2511.08923">2511.08923</a></p>
 <p>AR 生成质量高，但必须逐个 token 串行生成</p>
 <p>dLM支持并行生成多个 token，但生成质量不佳</p>
 <p><strong>创新点</strong></p>
 <p>在Speculative Decoding基础上，利用dLM进行并行的 Token Drafting，利用AR做Sampling/Verification</p>
 <p>Single Forward Pass：利用 GPU 在内存受限场景下的Free Token Slots，在一次模型前向计算中，同时完成对上一步草稿的验证和对下一步内容的并行起草。</p>
-<h2 id="nested-learning-the-illusion-of-deep-learning-architectures">Nested Learning: The Illusion of Deep Learning Architectures<a hidden class="anchor" aria-hidden="true" href="#nested-learning-the-illusion-of-deep-learning-architectures">#</a></h2>
+<h3 id="nested-learning-the-illusion-of-deep-learning-architectures">Nested Learning: The Illusion of Deep Learning Architectures<a hidden class="anchor" aria-hidden="true" href="#nested-learning-the-illusion-of-deep-learning-architectures">#</a></h3>
 <p><a href="https://abehrouz.github.io/files/NL.pdf">https://abehrouz.github.io/files/NL.pdf</a></p>
 <p>如何解决LLMs静态性和持续学习能力缺失的问题</p>
 <p>对此提出了 Nested Learning (NL，嵌套学习)</p>
@@ -465,7 +435,7 @@ Claude Scientific Skills：A set of ready to use scientific skills for Claude"/>
 <li>引入了 CMS，包含一系列 MLP 块 (MLP^{(f_1)}, &hellip;, MLP^{(f_k)})。不同的块有不同的更新周期 C^{(\ell)}。</li>
 <li><strong>更新规则</strong>：参数 \theta 不是固定的，而是根据输入数据通过L2 regression 进行实时更新。这意味着模型在推理过程中也在进行某种形式的“训练”或“记忆压缩”。</li>
 </ul>
-<h1 id="推荐内容">推荐内容<a hidden class="anchor" aria-hidden="true" href="#推荐内容">#</a></h1>
+<h2 id="推荐内容">推荐内容<a hidden class="anchor" aria-hidden="true" href="#推荐内容">#</a></h2>
 <p><a href="https://github.com/EnzeD/vibe-coding">Ultimate Guide to Vibe Coding V1.2</a></p>
 <p><a href="https://huggingface.co/blog/ocr-open-models">Supercharge your OCR Pipelines with Open Models</a></p>
 <p>Google agent系列白皮书：</p>
@@ -480,14 +450,14 @@ Claude Scientific Skills：A set of ready to use scientific skills for Claude"/>
 <p>OpenAI：<a href="https://cdn.openai.com/business-guides-and-resources/building-an-ai-native-engineering-team.pdf">building-an-ai-native-engineering-team</a></p>
 <p><a href="https://jax-ml.github.io/scaling-book/gpus/">How to Think About GPUs</a></p>
 <hr>
-<h1 id="影音记录">影音记录<a hidden class="anchor" aria-hidden="true" href="#影音记录">#</a></h1>
-<h2 id="精选歌单">精选歌单<a hidden class="anchor" aria-hidden="true" href="#精选歌单">#</a></h2>
+<h2 id="影音记录">影音记录<a hidden class="anchor" aria-hidden="true" href="#影音记录">#</a></h2>
+<h3 id="精选歌单">精选歌单<a hidden class="anchor" aria-hidden="true" href="#精选歌单">#</a></h3>
 <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/5g13hgJHROWGF8zcNCjyt5?utm_source=generator" width="100%" height="460" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-<h2 id="live演出">Live演出<a hidden class="anchor" aria-hidden="true" href="#live演出">#</a></h2>
+<h3 id="live演出">Live演出<a hidden class="anchor" aria-hidden="true" href="#live演出">#</a></h3>
 <p>11.15 Cory Wong</p>
 <p>11.28 死亡搁浅 音乐会</p>
-<h1 id="书阅读摘录">书&amp;阅读摘录<a hidden class="anchor" aria-hidden="true" href="#书阅读摘录">#</a></h1>
-<h2 id="罗汉堂--diego-comin什么将决定全球-ai-生产率的分化httpszhuanlanzhihucomp1974216336990307917"><a href="https://zhuanlan.zhihu.com/p/1974216336990307917">罗汉堂 | Diego Comin：什么将决定全球 AI 生产率的分化？</a><a hidden class="anchor" aria-hidden="true" href="#罗汉堂--diego-comin什么将决定全球-ai-生产率的分化httpszhuanlanzhihucomp1974216336990307917">#</a></h2>
+<h2 id="书阅读摘录">书&amp;阅读摘录<a hidden class="anchor" aria-hidden="true" href="#书阅读摘录">#</a></h2>
+<h3 id="罗汉堂--diego-comin什么将决定全球-ai-生产率的分化httpszhuanlanzhihucomp1974216336990307917"><a href="https://zhuanlan.zhihu.com/p/1974216336990307917">罗汉堂 | Diego Comin：什么将决定全球 AI 生产率的分化？</a><a hidden class="anchor" aria-hidden="true" href="#罗汉堂--diego-comin什么将决定全球-ai-生产率的分化httpszhuanlanzhihucomp1974216336990307917">#</a></h3>
 <blockquote>
 <p>很多企业引入了新技术，却没有真正将其广泛地融入核心业务和工作流程。这种“拥有但未充分使用” 的现象，是导致全球生产力分化的深层原因</p>
 </blockquote>
@@ -503,7 +473,7 @@ Claude Scientific Skills：A set of ready to use scientific skills for Claude"/>
 <blockquote>
 <p>因为，最终决定生产率差异的不在技术本身，而在技术的使用强度。</p>
 </blockquote>
-<h2 id="ai-浏览器是最差的交互形态搜索也是">“AI 浏览器是最差的交互形态，搜索也是”<a hidden class="anchor" aria-hidden="true" href="#ai-浏览器是最差的交互形态搜索也是">#</a></h2>
+<h3 id="ai-浏览器是最差的交互形态搜索也是">“AI 浏览器是最差的交互形态，搜索也是”<a hidden class="anchor" aria-hidden="true" href="#ai-浏览器是最差的交互形态搜索也是">#</a></h3>
 <blockquote>
 <p>信息爆炸与有限人类：生而有涯，知也无涯</p>
 </blockquote>
@@ -516,14 +486,14 @@ Claude Scientific Skills：A set of ready to use scientific skills for Claude"/>
 <blockquote>
 <p>这其实回到一个核心概念——Intention（意图）。我们在互联网上常常忽略自己的真实意图，以为自己在交互，其实只是被算法牵着走。</p>
 </blockquote>
-<h2 id="code-execution-with-mcp-building-more-efficient-agentshttpswwwanthropiccomengineeringcode-execution-with-mcp"><a href="https://www.anthropic.com/engineering/code-execution-with-mcp"><strong>Code execution with MCP: Building more efficient agents</strong></a><a hidden class="anchor" aria-hidden="true" href="#code-execution-with-mcp-building-more-efficient-agentshttpswwwanthropiccomengineeringcode-execution-with-mcp">#</a></h2>
+<h3 id="code-execution-with-mcp-building-more-efficient-agentshttpswwwanthropiccomengineeringcode-execution-with-mcp"><a href="https://www.anthropic.com/engineering/code-execution-with-mcp"><strong>Code execution with MCP: Building more efficient agents</strong></a><a hidden class="anchor" aria-hidden="true" href="#code-execution-with-mcp-building-more-efficient-agentshttpswwwanthropiccomengineeringcode-execution-with-mcp">#</a></h3>
 <blockquote>
 <p>As MCP usage scales, there are two common patterns that can increase agent cost and latency:Tool definitions overload the context window;Intermediate tool results consume additional tokens.</p>
 </blockquote>
 <blockquote>
 <p>LLMs are adept at writing code and developers should take advantage of this strength to build agents that interact with MCP servers more efficiently.</p>
 </blockquote>
-<h2 id="企业-it-部门是-ai-转型的最大阻力-任鑫-x-徐文浩httpswwwxiaoyuzhoufmcomepisode6900b579023cb7139490f0e5"><a href="https://www.xiaoyuzhoufm.com/episode/6900b579023cb7139490f0e5">企业 IT 部门是 AI 转型的最大阻力？| 任鑫 x 徐文浩</a><a hidden class="anchor" aria-hidden="true" href="#企业-it-部门是-ai-转型的最大阻力-任鑫-x-徐文浩httpswwwxiaoyuzhoufmcomepisode6900b579023cb7139490f0e5">#</a></h2>
+<h3 id="企业-it-部门是-ai-转型的最大阻力-任鑫-x-徐文浩httpswwwxiaoyuzhoufmcomepisode6900b579023cb7139490f0e5"><a href="https://www.xiaoyuzhoufm.com/episode/6900b579023cb7139490f0e5">企业 IT 部门是 AI 转型的最大阻力？| 任鑫 x 徐文浩</a><a hidden class="anchor" aria-hidden="true" href="#企业-it-部门是-ai-转型的最大阻力-任鑫-x-徐文浩httpswwwxiaoyuzhoufmcomepisode6900b579023cb7139490f0e5">#</a></h3>
 <blockquote>
 <p>从MVP到MMP： AI产品的营销成本越来越贵，现在大家谈论的是MMP（Minimum Marketable Product），产品特性必须从设计之初就考虑好如何在社交媒体上传播 。</p>
 </blockquote>

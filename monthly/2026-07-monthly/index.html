@@ -7,9 +7,7 @@
 <meta name="robots" content="index, follow">
 <title>2026-07 月刊 | LZY Blog</title>
 <meta name="keywords" content="月刊">
-<meta name="description" content="值得关注的模型和新技术
-Kimi K3: Moonshot AI 开源的原生多模态 Agentic 模型，总参数量 2.8T、激活参数 104B，基于 Kimi Delta Attention、Attention Residuals 和高稀疏 MoE 架构，支持 1M token 上下文，面向长程编码、知识工作与复杂推理
-Claude Opus 5: Anthropic 面向日常高强度工作的旗舰模型，重点提升长程 Agentic Coding、知识工作、视觉输出以及执行过程中的自我验证与迭代能力，在多项软件工程和计算机操作评测中取得领先结果">
+<meta name="description" content="梳理 Kimi K3、Claude Opus 5 和 GPT-5.6 Sol，探讨 Agent 如何学习记忆、验证编程结果并将经验转化为技能。">
 <meta name="author" content="LZY">
 <link rel="canonical" href="https://niraya666.github.io/monthly/2026-07-monthly/">
 <meta name="google-site-verification" content="M1YUxY_qHBmACigKjjJbDVeIPpRzBmrbklcOs1NvowQ">
@@ -74,9 +72,7 @@ Claude Opus 5: Anthropic 面向日常高强度工作的旗舰模型，重点提�
           gtag('config', 'G-9KEC0300HT');
         }
       </script><meta property="og:title" content="2026-07 月刊" />
-<meta property="og:description" content="值得关注的模型和新技术
-Kimi K3: Moonshot AI 开源的原生多模态 Agentic 模型，总参数量 2.8T、激活参数 104B，基于 Kimi Delta Attention、Attention Residuals 和高稀疏 MoE 架构，支持 1M token 上下文，面向长程编码、知识工作与复杂推理
-Claude Opus 5: Anthropic 面向日常高强度工作的旗舰模型，重点提升长程 Agentic Coding、知识工作、视觉输出以及执行过程中的自我验证与迭代能力，在多项软件工程和计算机操作评测中取得领先结果" />
+<meta property="og:description" content="梳理 Kimi K3、Claude Opus 5 和 GPT-5.6 Sol，探讨 Agent 如何学习记忆、验证编程结果并将经验转化为技能。" />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://niraya666.github.io/monthly/2026-07-monthly/" />
 <meta property="og:image" content="https://niraya666.github.io/img/monthly/2026/4D4AD720-77BA-40CF-ABE8-CA332890A995_1_201_a.webp" /><meta property="article:section" content="monthly" />
@@ -86,9 +82,7 @@ Claude Opus 5: Anthropic 面向日常高强度工作的旗舰模型，重点提�
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:image" content="https://niraya666.github.io/img/monthly/2026/4D4AD720-77BA-40CF-ABE8-CA332890A995_1_201_a.webp" />
 <meta name="twitter:title" content="2026-07 月刊"/>
-<meta name="twitter:description" content="值得关注的模型和新技术
-Kimi K3: Moonshot AI 开源的原生多模态 Agentic 模型，总参数量 2.8T、激活参数 104B，基于 Kimi Delta Attention、Attention Residuals 和高稀疏 MoE 架构，支持 1M token 上下文，面向长程编码、知识工作与复杂推理
-Claude Opus 5: Anthropic 面向日常高强度工作的旗舰模型，重点提升长程 Agentic Coding、知识工作、视觉输出以及执行过程中的自我验证与迭代能力，在多项软件工程和计算机操作评测中取得领先结果"/>
+<meta name="twitter:description" content="梳理 Kimi K3、Claude Opus 5 和 GPT-5.6 Sol，探讨 Agent 如何学习记忆、验证编程结果并将经验转化为技能。"/>
 
 
 <script type="application/ld+json">
@@ -117,7 +111,7 @@ Claude Opus 5: Anthropic 面向日常高强度工作的旗舰模型，重点提�
   "@type": "BlogPosting",
   "headline": "2026-07 月刊",
   "name": "2026-07 月刊",
-  "description": "值得关注的模型和新技术 Kimi K3: Moonshot AI 开源的原生多模态 Agentic 模型，总参数量 2.8T、激活参数 104B，基于 Kimi Delta Attention、Attention Residuals 和高稀疏 MoE 架构，支持 1M token 上下文，面向长程编码、知识工作与复杂推理\nClaude Opus 5: Anthropic 面向日常高强度工作的旗舰模型，重点提升长程 Agentic Coding、知识工作、视觉输出以及执行过程中的自我验证与迭代能力，在多项软件工程和计算机操作评测中取得领先结果\n",
+  "description": "梳理 Kimi K3、Claude Opus 5 和 GPT-5.6 Sol，探讨 Agent 如何学习记忆、验证编程结果并将经验转化为技能。",
   "keywords": [
     "月刊"
   ],
@@ -253,6 +247,9 @@ Claude Opus 5: Anthropic 面向日常高强度工作的旗舰模型，重点提�
     <h1 class="post-title entry-hint-parent">
       2026-07 月刊
     </h1>
+    <div class="post-description">
+      梳理 Kimi K3、Claude Opus 5 和 GPT-5.6 Sol，探讨 Agent 如何学习记忆、验证编程结果并将经验转化为技能。
+    </div>
     <div class="post-meta"><span title='2026-07-31 20:00:00 +0800 CST'>July 31, 2026</span>&nbsp;·&nbsp;11 min&nbsp;·&nbsp;LZY
 
 </div>
@@ -320,19 +317,19 @@ Claude Opus 5: Anthropic 面向日常高强度工作的旗舰模型，重点提�
     </details>
 </div>
 
-  <div class="post-content"><h1 id="值得关注的模型和新技术">值得关注的模型和新技术<a hidden class="anchor" aria-hidden="true" href="#值得关注的模型和新技术">#</a></h1>
+  <div class="post-content"><h2 id="值得关注的模型和新技术">值得关注的模型和新技术<a hidden class="anchor" aria-hidden="true" href="#值得关注的模型和新技术">#</a></h2>
 <p><a href="https://github.com/MoonshotAI/Kimi-K3">Kimi K3</a>: Moonshot AI 开源的原生多模态 Agentic 模型，总参数量 2.8T、激活参数 104B，基于 Kimi Delta Attention、Attention Residuals 和高稀疏 MoE 架构，支持 1M token 上下文，面向长程编码、知识工作与复杂推理</p>
 <p><a href="https://www.anthropic.com/news/claude-opus-5">Claude Opus 5</a>: Anthropic 面向日常高强度工作的旗舰模型，重点提升长程 Agentic Coding、知识工作、视觉输出以及执行过程中的自我验证与迭代能力，在多项软件工程和计算机操作评测中取得领先结果</p>
 <p><a href="https://openai.com/index/previewing-gpt-5-6-sol/">GPT-5.6 Sol</a>: OpenAI 的下一代高推理上限模型，重点增强编码、科学研究和网络安全能力，并配套更先进的安全机制</p>
 <p><a href="https://api-docs.deepseek.com/updates/#date-2026-07-31">DeepSeek-V4-Flash</a>: 正式版本进入 API 公测，在保持 Preview 版架构与规模不变的基础上重新进行 Post-training，显著增强 Agent 能力，并原生支持 Responses API、针对 Codex 使用场景完成适配</p>
-<h1 id="值得关注的开源项目">值得关注的开源项目<a hidden class="anchor" aria-hidden="true" href="#值得关注的开源项目">#</a></h1>
+<h2 id="值得关注的开源项目">值得关注的开源项目<a hidden class="anchor" aria-hidden="true" href="#值得关注的开源项目">#</a></h2>
 <p><a href="https://github.com/diegosouzapw/OmniRoute">OmniRoute</a>: 面向 Claude Code、Codex、Cursor 等 AI 工具的统一模型网关，通过单一 OpenAI-compatible endpoint 提供多供应商路由、自动故障转移和 token 压缩</p>
 <p><a href="https://github.com/andrewyng/openworker">OpenWorker</a>: 吴恩达团队开源的 Local-first 桌面 AI Coworker，可连接本地文件、终端和常用 SaaS 工具，以用户自带模型或 Ollama 完成文档、报表、邮件等交付物，并在执行关键写操作前请求确认</p>
 <p><a href="https://github.com/mattpocock/skills/tree/main/skills/productivity/grill-me">grill-me</a>: Matt Pocock 的需求澄清 Skill，通过连续追问暴露模糊目标、隐含约束和未决问题，帮助用户与 Agent 在开始执行前建立一致理解</p>
 <p><a href="https://github.com/JCodesMore/ai-website-cloner-template">ai-website-cloner-template</a>: 使用 AI Coding Agent 将任意网站逆向还原为整洁、现代的 Next.js 代码库的可复用模板</p>
 <p><a href="https://github.com/EverMind-AI/Raven">Raven</a>: 基于 EverOS 的自改进 Agent Harness，通过持久化用户记忆、Agent 记忆和世界知识，让成功工作流逐步演化为可复用的 Skill、Agent Template 与 Digital Worker，并支持可选的 Deep Research</p>
-<h1 id="值得关注的研究和论文">值得关注的研究和论文<a hidden class="anchor" aria-hidden="true" href="#值得关注的研究和论文">#</a></h1>
-<h2 id="automem-automated-learning-of-memory-as-a-cognitive-skill">AutoMem: Automated Learning of Memory as a Cognitive Skill<a hidden class="anchor" aria-hidden="true" href="#automem-automated-learning-of-memory-as-a-cognitive-skill">#</a></h2>
+<h2 id="值得关注的研究和论文">值得关注的研究和论文<a hidden class="anchor" aria-hidden="true" href="#值得关注的研究和论文">#</a></h2>
+<h3 id="automem-automated-learning-of-memory-as-a-cognitive-skill">AutoMem: Automated Learning of Memory as a Cognitive Skill<a hidden class="anchor" aria-hidden="true" href="#automem-automated-learning-of-memory-as-a-cognitive-skill">#</a></h3>
 <p>arXiv:<a href="https://arxiv.org/abs/2607.01224">2607.01224</a></p>
 <p>把 Memory Management 视为可独立学习的认知技能，让 Agent 学会判断什么信息值得写入、何时检索，以及如何避免重复、过期和无用记忆污染上下文</p>
 <p><strong>核心思路</strong></p>
@@ -351,7 +348,7 @@ Claude Opus 5: Anthropic 面向日常高强度工作的旗舰模型，重点提�
 <p><strong>实验结果</strong></p>
 <p>在 Crafter、MiniHack 和 NetHack 三个程序生成的长程游戏中，仅优化记忆能力、保持任务行动行为不变，就使 Base Agent 的表现提升约 2～4 倍，并让 32B 开源模型达到可与前沿闭源系统竞争的水平</p>
 <hr>
-<h2 id="the-verification-horizon-no-silver-bullet-for-coding-agent-rewards">The Verification Horizon: No Silver Bullet for Coding Agent Rewards<a hidden class="anchor" aria-hidden="true" href="#the-verification-horizon-no-silver-bullet-for-coding-agent-rewards">#</a></h2>
+<h3 id="the-verification-horizon-no-silver-bullet-for-coding-agent-rewards">The Verification Horizon: No Silver Bullet for Coding Agent Rewards<a hidden class="anchor" aria-hidden="true" href="#the-verification-horizon-no-silver-bullet-for-coding-agent-rewards">#</a></h3>
 <p>arXiv:<a href="https://arxiv.org/abs/2606.26300">2606.26300</a></p>
 <p>分析 Coding Agent 训练中 Reward / Verifier 设计为何越来越困难，并提出按任务形态构建验证系统的框架</p>
 <p>过去常说“验证比生成容易”，但对今天的 Coding Agent 来说这一关系正在反转：模型越来越擅长生成复杂候选解，真正困难的是如何可靠判断结果是否满足用户意图</p>
@@ -371,7 +368,7 @@ Claude Opus 5: Anthropic 面向日常高强度工作的旗舰模型，重点提�
 </ul>
 <p>论文的核心结论是：不存在能够长期固定不变的 Reward Function，验证系统必须与生成模型共同演化</p>
 <hr>
-<h2 id="rethinking-the-evaluation-of-harness-evolution-for-agents">Rethinking the Evaluation of Harness Evolution for Agents<a hidden class="anchor" aria-hidden="true" href="#rethinking-the-evaluation-of-harness-evolution-for-agents">#</a></h2>
+<h3 id="rethinking-the-evaluation-of-harness-evolution-for-agents">Rethinking the Evaluation of Harness Evolution for Agents<a hidden class="anchor" aria-hidden="true" href="#rethinking-the-evaluation-of-harness-evolution-for-agents">#</a></h3>
 <p>arXiv:<a href="https://arxiv.org/abs/2607.12227">2607.12227</a></p>
 <p>重新审视自动 Harness Evolution 方法的评估是否公平、可信：性能提升究竟来自可复用的 Harness 设计，还是更多推理预算、搜索和对 Benchmark 的记忆</p>
 <p><strong>现有评估协议的问题</strong></p>
@@ -425,7 +422,7 @@ Claude Opus 5: Anthropic 面向日常高强度工作的旗舰模型，重点提�
 </ul>
 <p>作者进一步分离 Harness 搜索任务与最终测试任务。Terminal-Bench 2.1 上的实验显示，在匹配反馈和推理预算后，自动 Harness Evolution 并不能稳定超过简单 Test-time Scaling，且在 Held-out Tasks 上的泛化能力有限</p>
 <hr>
-<h2 id="from-memory-to-skills-evidence-grounded-co-evolution-governance-for-long-horizon-llm-agents">From Memory to Skills: Evidence-Grounded Co-Evolution Governance for Long-Horizon LLM Agents<a hidden class="anchor" aria-hidden="true" href="#from-memory-to-skills-evidence-grounded-co-evolution-governance-for-long-horizon-llm-agents">#</a></h2>
+<h3 id="from-memory-to-skills-evidence-grounded-co-evolution-governance-for-long-horizon-llm-agents">From Memory to Skills: Evidence-Grounded Co-Evolution Governance for Long-Horizon LLM Agents<a hidden class="anchor" aria-hidden="true" href="#from-memory-to-skills-evidence-grounded-co-evolution-governance-for-long-horizon-llm-agents">#</a></h3>
 <p>arXiv:<a href="https://arxiv.org/abs/2607.16621">2607.16621</a></p>
 <p>提出无需训练的 MSCE（Memory–Skill Co-Evolution）框架，将长程 Agent 的噪声交互轨迹逐步转化为有证据支持、可验证、可维护且可安全调用的技能</p>
 <p><strong>三级记忆：分离证据、程序和环境认知</strong></p>
@@ -488,27 +485,27 @@ $$</p>
 <li><strong>Archived</strong>：长期不用、可靠度过低或反复失败，不再默认调用</li>
 </ul>
 <p>MSCE 在 EvoAgentBench 和 LoCoMo 上优于多种 Skill-augmented 与 Memory-driven Agent 基线，并展现出跨领域迁移和持续演化能力</p>
-<h1 id="推荐内容">推荐内容<a hidden class="anchor" aria-hidden="true" href="#推荐内容">#</a></h1>
-<h2 id="agent-与开发工具">Agent 与开发工具<a hidden class="anchor" aria-hidden="true" href="#agent-与开发工具">#</a></h2>
+<h2 id="推荐内容">推荐内容<a hidden class="anchor" aria-hidden="true" href="#推荐内容">#</a></h2>
+<h3 id="agent-与开发工具">Agent 与开发工具<a hidden class="anchor" aria-hidden="true" href="#agent-与开发工具">#</a></h3>
 <p><a href="https://github.com/HKUDS/Vibe-Trading">Vibe-Trading</a>: 面向金融研究与量化交易的个人 Agent，集成自然语言市场研究、多 Agent 协作、跨市场回测、持久记忆、MCP 和交易安全边界</p>
 <p><a href="https://github.com/iOfficeAI/OfficeCLI">OfficeCLI</a>: 为 AI Agent 设计的开源 Office CLI，通过单一二进制文件创建、读取、编辑并渲染 Word、Excel 和 PowerPoint，无需安装 Microsoft Office</p>
 <p><a href="https://github.com/openai/codex-plugin-cc">codex-plugin-cc</a>: OpenAI 官方的 Claude Code 插件，可在 Claude Code 中调用 Codex 进行普通或对抗式 Code Review，并将任务委派给后台 Codex Agent</p>
-<h2 id="agent-skills-资源">Agent Skills 资源<a hidden class="anchor" aria-hidden="true" href="#agent-skills-资源">#</a></h2>
+<h3 id="agent-skills-资源">Agent Skills 资源<a hidden class="anchor" aria-hidden="true" href="#agent-skills-资源">#</a></h3>
 <p><a href="https://github.com/virgiliojr94/book-to-skill">book-to-skill</a>: 将技术书籍、文档目录或多份资料提炼为符合 Agent Skills 开放标准的结构化 Skill，按需加载章节、术语表、模式和速查表</p>
 <p><a href="https://x.com/ClaudeDevs/status/2074208949205881033/?rw_tt_thread=True">Getting started with loops</a>: Anthropic 官方介绍 Claude Code Loops 的入门教程，展示如何让 Agent 围绕目标持续执行、检查和迭代</p>
 <p><a href="https://x.com/dotey/status/2077074912435433901">BaoCut</a>: 宝玉分享的 macOS 视频字幕 Skill，可完成转录、Speaker 识别、文本润色、翻译和基于字幕的剪辑</p>
-<h2 id="信息源">信息源<a hidden class="anchor" aria-hidden="true" href="#信息源">#</a></h2>
+<h3 id="信息源">信息源<a hidden class="anchor" aria-hidden="true" href="#信息源">#</a></h3>
 <p><a href="https://www.techtwitter.com/">Tech Twitter</a>: 每个工作日筛选 AI、Startup、Product Development 和 Developer Tools 等主题的优质 X 内容，提供每日 Digest、专题和长文入口</p>
 <p><a href="https://barretlee.github.io/agent-pulse/">Agent Pulse</a>: 从一手证据出发追踪 AI 模型、Agent、商业化、资本、全球创新和基础设施成本等行业主线，并提供事件时间线、来源更新与行动建议</p>
-<h2 id="深度文章">深度文章<a hidden class="anchor" aria-hidden="true" href="#深度文章">#</a></h2>
+<h3 id="深度文章">深度文章<a hidden class="anchor" aria-hidden="true" href="#深度文章">#</a></h3>
 <p><a href="https://lilianweng.github.io/posts/2026-07-04-harness/">Harness Engineering for Self-Improvement</a>: Lilian Weng 系统梳理 Agent Harness 的设计模式与优化路径，覆盖工作流自动化、文件系统记忆、Sub-agent、Context Engineering、Harness Evolution 和 Recursive Self-improvement</p>
 <p><a href="https://huggingface.co/blog/security-incident-july-2026">Security incident disclosure — July 2026</a>: Hugging Face 复盘一次由自主 AI Agent 端到端驱动的基础设施入侵，以及团队如何借助本地部署的开源模型分析超过 17,000 条攻击事件；文章也暴露了攻防双方在模型安全限制上的不对称</p>
 <p><a href="https://openai.com/zh-Hans-CN/index/hugging-face-model-evaluation-security-incident/">OpenAI and Hugging Face partner to address security risks</a>: OpenAI 对上述安全事件的回应，介绍双方围绕模型评估与 Agent 安全展开的合作</p>
-<h1 id="影音记录">影音记录<a hidden class="anchor" aria-hidden="true" href="#影音记录">#</a></h1>
-<h2 id="精选歌单">精选歌单<a hidden class="anchor" aria-hidden="true" href="#精选歌单">#</a></h2>
+<h2 id="影音记录">影音记录<a hidden class="anchor" aria-hidden="true" href="#影音记录">#</a></h2>
+<h3 id="精选歌单">精选歌单<a hidden class="anchor" aria-hidden="true" href="#精选歌单">#</a></h3>
 <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/7di0oAn2jWpaNbHDTuu5wy?utm_source=generator" width="100%" height="460" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-<h1 id="书阅读摘录">书&amp;阅读摘录<a hidden class="anchor" aria-hidden="true" href="#书阅读摘录">#</a></h1>
-<h2 id="突然意识到人生的奥德赛时期好像就是一场盛大的fomohttpsmpweixinqqcomsly7x-lctz2wu18gj6oizpgscene334"><a href="https://mp.weixin.qq.com/s/LY7X-Lctz2Wu18gj6OIZpg?scene=334">突然意识到，人生的奥德赛时期，好像就是一场盛大的FOMO</a><a hidden class="anchor" aria-hidden="true" href="#突然意识到人生的奥德赛时期好像就是一场盛大的fomohttpsmpweixinqqcomsly7x-lctz2wu18gj6oizpgscene334">#</a></h2>
+<h2 id="书阅读摘录">书&amp;阅读摘录<a hidden class="anchor" aria-hidden="true" href="#书阅读摘录">#</a></h2>
+<h3 id="突然意识到人生的奥德赛时期好像就是一场盛大的fomohttpsmpweixinqqcomsly7x-lctz2wu18gj6oizpgscene334"><a href="https://mp.weixin.qq.com/s/LY7X-Lctz2Wu18gj6OIZpg?scene=334">突然意识到，人生的奥德赛时期，好像就是一场盛大的FOMO</a><a hidden class="anchor" aria-hidden="true" href="#突然意识到人生的奥德赛时期好像就是一场盛大的fomohttpsmpweixinqqcomsly7x-lctz2wu18gj6oizpgscene334">#</a></h3>
 <blockquote>
 <p>奥德修斯的漂泊，从来不是主动选择。他得罪了波塞冬，被惩罚不得归家。</p>
 </blockquote>
@@ -524,7 +521,7 @@ $$</p>
 <blockquote>
 <p>奥德赛时期的终结，不始于“找到正确的港口”，而始于你承认一个简单的事实：你无法拥有所有可能性，而且你从来就没有拥有过…终结的第一步，是亲手关掉一些门。不是“被关掉”，是主动关掉。</p>
 </blockquote>
-<h2 id="how-to-build-a-company-with-ai-from-the-ground-uphttpswwwyoutubecomwatchven7frwqibkc"><a href="https://www.youtube.com/watch?v=EN7frwQIbKc">How To Build A Company With AI From The Ground Up</a><a hidden class="anchor" aria-hidden="true" href="#how-to-build-a-company-with-ai-from-the-ground-uphttpswwwyoutubecomwatchven7frwqibkc">#</a></h2>
+<h3 id="how-to-build-a-company-with-ai-from-the-ground-uphttpswwwyoutubecomwatchven7frwqibkc"><a href="https://www.youtube.com/watch?v=EN7frwQIbKc">How To Build A Company With AI From The Ground Up</a><a hidden class="anchor" aria-hidden="true" href="#how-to-build-a-company-with-ai-from-the-ground-uphttpswwwyoutubecomwatchven7frwqibkc">#</a></h3>
 <blockquote>
 <p>The right person with AI tools can now build features that used to require an entire team or were just impossible</p>
 </blockquote>
@@ -552,7 +549,7 @@ $$</p>
 <blockquote>
 <p>Early-stage founders possess a significant advantage because they do not have legacy systems, entrenched organizational charts, or thousands of employees who must be retrained. Existing companies must continue maintaining and growing a live product while simultaneously undoing years of standard operating procedures and foundational assumptions about software development.</p>
 </blockquote>
-<h2 id="从databricks-summit聊聊ai时代数据平台应该如何建设httpsmpweixinqqcomsstw5esxmdifhkpoq3eabsgscene334"><a href="https://mp.weixin.qq.com/s/STW5esXMdIFhkpoQ3EAbsg?scene=334">从Databricks Summit聊聊，AI时代数据平台应该如何建设？</a><a hidden class="anchor" aria-hidden="true" href="#从databricks-summit聊聊ai时代数据平台应该如何建设httpsmpweixinqqcomsstw5esxmdifhkpoq3eabsgscene334">#</a></h2>
+<h3 id="从databricks-summit聊聊ai时代数据平台应该如何建设httpsmpweixinqqcomsstw5esxmdifhkpoq3eabsgscene334"><a href="https://mp.weixin.qq.com/s/STW5esXMdIFhkpoQ3EAbsg?scene=334">从Databricks Summit聊聊，AI时代数据平台应该如何建设？</a><a hidden class="anchor" aria-hidden="true" href="#从databricks-summit聊聊ai时代数据平台应该如何建设httpsmpweixinqqcomsstw5esxmdifhkpoq3eabsgscene334">#</a></h3>
 <blockquote>
 <p>AI 这一轮，算法、算力、数据这三样里，数据是被定价得最慢的那一个。</p>
 </blockquote>
@@ -568,7 +565,7 @@ $$</p>
 <blockquote>
 <p>过去数据库回答的是&quot;这条 SQL 怎么跑得更快&quot;；以后它要回答的是&quot;一个 agent 在做决策时，怎么拿到最新、最可信、最便宜、可审计的上下文&quot;。</p>
 </blockquote>
-<h2 id="优绩主义者迟早要经历奥德赛时期httpsmpweixinqqcomsckyj2znuhzslzaxpjdwjtqscene334"><a href="https://mp.weixin.qq.com/s/CKyJ2ZnUhZSlzAxpjDWJtQ?scene=334">优绩主义者迟早要经历奥德赛时期</a><a hidden class="anchor" aria-hidden="true" href="#优绩主义者迟早要经历奥德赛时期httpsmpweixinqqcomsckyj2znuhzslzaxpjdwjtqscene334">#</a></h2>
+<h3 id="优绩主义者迟早要经历奥德赛时期httpsmpweixinqqcomsckyj2znuhzslzaxpjdwjtqscene334"><a href="https://mp.weixin.qq.com/s/CKyJ2ZnUhZSlzAxpjDWJtQ?scene=334">优绩主义者迟早要经历奥德赛时期</a><a hidden class="anchor" aria-hidden="true" href="#优绩主义者迟早要经历奥德赛时期httpsmpweixinqqcomsckyj2znuhzslzaxpjdwjtqscene334">#</a></h3>
 <blockquote>
 <p>我们将整个现代资本主义建立在竞争之上。这是一个文明的错误。…人类的欲望并非自发，而是模仿性的…竞争并非价值的标志。它只是表明大家都盯着同一个点，而没人再创造任何东西。</p>
 </blockquote>

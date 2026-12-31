@@ -7,9 +7,7 @@
 <meta name="robots" content="index, follow">
 <title>2026-05 月刊 | LZY Blog</title>
 <meta name="keywords" content="月刊">
-<meta name="description" content="值得关注的模型和新技术
-Claude Opus 4.8: Anthropic 对 Opus 系列的增量升级，强化编码、Agentic 任务、推理和知识工作表现，并在 Claude Code 中配套 effort control、dynamic workflows 和更低成本的 fast mode，重点改善长任务协作中的判断力、工具调用效率和不确定性标注。
-TML-Interaction-Small / Interaction Models: Thinking Machines 发布的实时交互模型研究预览，采用多流 micro-turn 架构，让模型原生处理音频、视频和文本的连续输入输出，支持打断、并发说话、视觉主动响应和后台模型异步协作。">
+<meta name="description" content="从 Claude Opus 4.8 和 Claude Code 动态工作流出发，讨论 Agent 的搜索工具选择、上下文记忆和在线记忆机制。">
 <meta name="author" content="LZY">
 <link rel="canonical" href="https://niraya666.github.io/monthly/2026-05-monthly/">
 <meta name="google-site-verification" content="M1YUxY_qHBmACigKjjJbDVeIPpRzBmrbklcOs1NvowQ">
@@ -74,9 +72,7 @@ TML-Interaction-Small / Interaction Models: Thinking Machines 发布的实时交
           gtag('config', 'G-9KEC0300HT');
         }
       </script><meta property="og:title" content="2026-05 月刊" />
-<meta property="og:description" content="值得关注的模型和新技术
-Claude Opus 4.8: Anthropic 对 Opus 系列的增量升级，强化编码、Agentic 任务、推理和知识工作表现，并在 Claude Code 中配套 effort control、dynamic workflows 和更低成本的 fast mode，重点改善长任务协作中的判断力、工具调用效率和不确定性标注。
-TML-Interaction-Small / Interaction Models: Thinking Machines 发布的实时交互模型研究预览，采用多流 micro-turn 架构，让模型原生处理音频、视频和文本的连续输入输出，支持打断、并发说话、视觉主动响应和后台模型异步协作。" />
+<meta property="og:description" content="从 Claude Opus 4.8 和 Claude Code 动态工作流出发，讨论 Agent 的搜索工具选择、上下文记忆和在线记忆机制。" />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://niraya666.github.io/monthly/2026-05-monthly/" />
 <meta property="og:image" content="https://niraya666.github.io/img/monthly/2026/68843979-4F10-44FA-9718-7198A805E56A_1_105_c.webp" /><meta property="article:section" content="monthly" />
@@ -86,9 +82,7 @@ TML-Interaction-Small / Interaction Models: Thinking Machines 发布的实时交
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:image" content="https://niraya666.github.io/img/monthly/2026/68843979-4F10-44FA-9718-7198A805E56A_1_105_c.webp" />
 <meta name="twitter:title" content="2026-05 月刊"/>
-<meta name="twitter:description" content="值得关注的模型和新技术
-Claude Opus 4.8: Anthropic 对 Opus 系列的增量升级，强化编码、Agentic 任务、推理和知识工作表现，并在 Claude Code 中配套 effort control、dynamic workflows 和更低成本的 fast mode，重点改善长任务协作中的判断力、工具调用效率和不确定性标注。
-TML-Interaction-Small / Interaction Models: Thinking Machines 发布的实时交互模型研究预览，采用多流 micro-turn 架构，让模型原生处理音频、视频和文本的连续输入输出，支持打断、并发说话、视觉主动响应和后台模型异步协作。"/>
+<meta name="twitter:description" content="从 Claude Opus 4.8 和 Claude Code 动态工作流出发，讨论 Agent 的搜索工具选择、上下文记忆和在线记忆机制。"/>
 
 
 <script type="application/ld+json">
@@ -117,7 +111,7 @@ TML-Interaction-Small / Interaction Models: Thinking Machines 发布的实时交
   "@type": "BlogPosting",
   "headline": "2026-05 月刊",
   "name": "2026-05 月刊",
-  "description": "值得关注的模型和新技术 Claude Opus 4.8: Anthropic 对 Opus 系列的增量升级，强化编码、Agentic 任务、推理和知识工作表现，并在 Claude Code 中配套 effort control、dynamic workflows 和更低成本的 fast mode，重点改善长任务协作中的判断力、工具调用效率和不确定性标注。\nTML-Interaction-Small / Interaction Models: Thinking Machines 发布的实时交互模型研究预览，采用多流 micro-turn 架构，让模型原生处理音频、视频和文本的连续输入输出，支持打断、并发说话、视觉主动响应和后台模型异步协作。\n",
+  "description": "从 Claude Opus 4.8 和 Claude Code 动态工作流出发，讨论 Agent 的搜索工具选择、上下文记忆和在线记忆机制。",
   "keywords": [
     "月刊"
   ],
@@ -259,6 +253,9 @@ TML-Interaction-Small / Interaction Models: Thinking Machines 发布的实时交
         </svg>
       </span>
     </h1>
+    <div class="post-description">
+      从 Claude Opus 4.8 和 Claude Code 动态工作流出发，讨论 Agent 的搜索工具选择、上下文记忆和在线记忆机制。
+    </div>
     <div class="post-meta"><span title='2026-05-31 17:00:00 +0800 CST'>May 31, 2026</span>&nbsp;·&nbsp;14 min&nbsp;·&nbsp;LZY
 
 </div>
@@ -332,16 +329,16 @@ TML-Interaction-Small / Interaction Models: Thinking Machines 发布的实时交
     </details>
 </div>
 
-  <div class="post-content"><h1 id="值得关注的模型和新技术">值得关注的模型和新技术<a hidden class="anchor" aria-hidden="true" href="#值得关注的模型和新技术">#</a></h1>
+  <div class="post-content"><h2 id="值得关注的模型和新技术">值得关注的模型和新技术<a hidden class="anchor" aria-hidden="true" href="#值得关注的模型和新技术">#</a></h2>
 <p><a href="https://www.anthropic.com/news/claude-opus-4-8">Claude Opus 4.8</a>: Anthropic 对 Opus 系列的增量升级，强化编码、Agentic 任务、推理和知识工作表现，并在 Claude Code 中配套 effort control、dynamic workflows 和更低成本的 fast mode，重点改善长任务协作中的判断力、工具调用效率和不确定性标注。</p>
 <p><a href="https://thinkingmachines.ai/blog/interaction-models/">TML-Interaction-Small / Interaction Models</a>: Thinking Machines 发布的实时交互模型研究预览，采用多流 micro-turn 架构，让模型原生处理音频、视频和文本的连续输入输出，支持打断、并发说话、视觉主动响应和后台模型异步协作。</p>
 <p><a href="https://claude.com/blog/introducing-dynamic-workflows-in-claude-code">Dynamic Workflows in Claude Code</a>: Claude Code 的动态工作流能力，可让 Claude 动态编写编排脚本，把大型工程任务拆成数十到数百个并行 subagents，并通过独立复核与收敛机制完成大规模迁移、审计和复杂代码库探索。</p>
-<h1 id="值得关注的开源项目">值得关注的开源项目<a hidden class="anchor" aria-hidden="true" href="#值得关注的开源项目">#</a></h1>
+<h2 id="值得关注的开源项目">值得关注的开源项目<a hidden class="anchor" aria-hidden="true" href="#值得关注的开源项目">#</a></h2>
 <p><a href="https://github.com/anthropics/financial-services">financial-services</a>: Anthropic 面向金融服务场景发布的参考 agents、skills 和数据连接器集合，覆盖投行、权益研究、私募、财富管理、基金运营等工作流，可作为 Claude Cowork 插件或 Claude Managed Agents 模板部署。</p>
 <p><a href="https://github.com/rohitg00/agentmemory">agentmemory</a>: 面向 AI coding agents 的持久化记忆系统，围绕真实世界 benchmark 设计，支持 Claude Code、Codex、Cursor、Copilot 等 agent harness 的跨会话记忆管理。</p>
 <p><a href="https://github.com/Lum1104/Understand-Anything">Understand-Anything</a>: 将代码库转化为可探索、可搜索、可提问的交互式知识图谱，帮助 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等 coding agents 更快理解项目结构和业务知识。</p>
-<h1 id="值得关注的研究和论文">值得关注的研究和论文<a hidden class="anchor" aria-hidden="true" href="#值得关注的研究和论文">#</a></h1>
-<h2 id="agenticqwen-training-small-agentic-language-models-with-dual-data-flywheels-for-industrial-scale-tool-use">AgenticQwen: Training Small Agentic Language Models with Dual Data Flywheels for Industrial-Scale Tool Use<a hidden class="anchor" aria-hidden="true" href="#agenticqwen-training-small-agentic-language-models-with-dual-data-flywheels-for-industrial-scale-tool-use">#</a></h2>
+<h2 id="值得关注的研究和论文">值得关注的研究和论文<a hidden class="anchor" aria-hidden="true" href="#值得关注的研究和论文">#</a></h2>
+<h3 id="agenticqwen-training-small-agentic-language-models-with-dual-data-flywheels-for-industrial-scale-tool-use">AgenticQwen: Training Small Agentic Language Models with Dual Data Flywheels for Industrial-Scale Tool Use<a hidden class="anchor" aria-hidden="true" href="#agenticqwen-training-small-agentic-language-models-with-dual-data-flywheels-for-industrial-scale-tool-use">#</a></h3>
 <p>arXiv:<a href="https://arxiv.org/abs/2604.21590">2604.21590</a></p>
 <p>通过 <strong>Reasoning RL + Agentic RL 双数据飞轮</strong>，让小模型在工业级工具使用场景中持续获得更难训练任务，并在搜索、数据分析等真实 agent 系统里逼近更大模型的表现。</p>
 <p><strong>核心创新：Dual Data Flywheels</strong></p>
@@ -368,7 +365,7 @@ TML-Interaction-Small / Interaction Models: Thinking Machines 发布的实时交
 <li><strong>优化器</strong>: 使用 GRPO（Group Relative Policy Optimization），在多轮强化学习中稳定提升小模型的工具调用能力。</li>
 </ul>
 <hr>
-<h2 id="contextual-agentic-memory-is-a-memo-not-true-memory">Contextual Agentic Memory is a Memo, Not True Memory<a hidden class="anchor" aria-hidden="true" href="#contextual-agentic-memory-is-a-memo-not-true-memory">#</a></h2>
+<h3 id="contextual-agentic-memory-is-a-memo-not-true-memory">Contextual Agentic Memory is a Memo, Not True Memory<a hidden class="anchor" aria-hidden="true" href="#contextual-agentic-memory-is-a-memo-not-true-memory">#</a></h3>
 <p>arXiv:<a href="https://arxiv.org/abs/2604.27707">2604.27707</a></p>
 <p>论文认为当前多数 Agentic Memory 系统（RAG、向量库、scratchpad、上下文窗口管理）本质上是 <strong>lookup</strong>，而不是真正的 <strong>memory</strong>；它们能存取笔记，却不能像权重学习一样把经验内化为可泛化的能力。</p>
 <blockquote>
@@ -423,7 +420,7 @@ TML-Interaction-Small / Interaction Models: Thinking Machines 发布的实时交
 </ul>
 <p>论文借用 McClelland 和 O&rsquo;Reilly 的 <strong>Complementary Learning Systems</strong> 理论指出，生物智能同时依赖快速情景存储和慢速权重固化；当前 AI Agent 只实现了前半部分，缺少 consolidation path。</p>
 <hr>
-<h2 id="is-grep-all-you-need-how-agent-harnesses-reshape-agentic-search">Is Grep All You Need? How Agent Harnesses Reshape Agentic Search<a hidden class="anchor" aria-hidden="true" href="#is-grep-all-you-need-how-agent-harnesses-reshape-agentic-search">#</a></h2>
+<h3 id="is-grep-all-you-need-how-agent-harnesses-reshape-agentic-search">Is Grep All You Need? How Agent Harnesses Reshape Agentic Search<a hidden class="anchor" aria-hidden="true" href="#is-grep-all-you-need-how-agent-harnesses-reshape-agentic-search">#</a></h3>
 <p>arXiv:<a href="https://arxiv.org/abs/2605.15184">2605.15184</a></p>
 <p>论文系统比较 grep、向量检索、Agent harness 和工具结果呈现方式之间的交互，指出在长对话记忆问答中，简单词法检索经常比向量检索更强，但最终效果取决于检索器、工具接口和 agent harness 的组合系统。</p>
 <p><strong>核心问题</strong></p>
@@ -438,7 +435,7 @@ TML-Interaction-Small / Interaction Models: Thinking Machines 发布的实时交
 <p><strong>关键启发</strong></p>
 <p>这篇论文的价值不只是“grep 比向量强”，而是提醒 agent search 的效果不能脱离 harness 评价：结果如何被呈现、模型能否再次程序化处理结果、上下文噪声如何进入工具循环，都会改变同一个检索器的实际表现。</p>
 <hr>
-<h2 id="δ-mem-efficient-online-memory-for-large-language-models">δ-mem: Efficient Online Memory for Large Language Models<a hidden class="anchor" aria-hidden="true" href="#δ-mem-efficient-online-memory-for-large-language-models">#</a></h2>
+<h3 id="δ-mem-efficient-online-memory-for-large-language-models">δ-mem: Efficient Online Memory for Large Language Models<a hidden class="anchor" aria-hidden="true" href="#δ-mem-efficient-online-memory-for-large-language-models">#</a></h3>
 <p>arXiv:<a href="https://arxiv.org/abs/2605.12357">2605.12357</a></p>
 <p>δ-mem 提出一种 <strong>状态小、可在线更新、并且能直接影响模型内部 attention 计算</strong> 的记忆机制：不把历史重新塞进 prompt，也不修改 backbone 参数，而是在冻结的 full-attention 模型旁维护一个固定大小的在线关联记忆状态。</p>
 <p><strong>方法概览</strong></p>
@@ -456,7 +453,7 @@ TML-Interaction-Small / Interaction Models: Thinking Machines 发布的实时交
 <p><strong>实验结果</strong></p>
 <p>论文报告 δ-mem 在保持 backbone 冻结的前提下，平均分达到 frozen backbone 的 <code>1.10x</code>、最强非 δ-mem 记忆 baseline 的 <code>1.15x</code>，在 MemoryAgentBench 和 LoCoMo 等 memory-heavy benchmark 上收益更明显。</p>
 <hr>
-<h2 id="harnessing-agentic-evolution">Harnessing Agentic Evolution<a hidden class="anchor" aria-hidden="true" href="#harnessing-agentic-evolution">#</a></h2>
+<h3 id="harnessing-agentic-evolution">Harnessing Agentic Evolution<a hidden class="anchor" aria-hidden="true" href="#harnessing-agentic-evolution">#</a></h3>
 <p>arXiv:<a href="https://arxiv.org/abs/2605.13821">2605.13821</a></p>
 <p>论文把“智能体进化 / 自我改进”的过程建模为一个可交互环境，让 <strong>meta-agent</strong> 不直接生成下一个候选答案，而是根据历史候选、反馈、失败、成本和轨迹，修改未来搜索过程本身。</p>
 <p><img loading="lazy" src="https://arxiv.org/html/2605.13821v1/x1.png" alt=""  />
@@ -473,27 +470,27 @@ TML-Interaction-Small / Interaction Models: Thinking Machines 发布的实时交
 <li><strong>Evolution segment</strong>: 被修改后的机制连续产生多个候选，每个候选都通过 harness 控制的评测器评估，并把 artifact、分数、trace、失败信息、成本和来源写入历史。</li>
 </ul>
 <p>在 <strong>procedure-based AEvo</strong> 中，系统选择当前最好的有效候选作为 parent，然后用一次 LLM rewrite 生成新候选，再调用固定评测器。在 <strong>agent-based AEvo</strong> 中，初始 agent 是基础 ReAct agent，后续 AEvo 不直接替它做任务，而是修改它未来会看到的技能文档、session goal、共享笔记、验证器、工具和上下文组织方式。</p>
-<h1 id="推荐内容">推荐内容<a hidden class="anchor" aria-hidden="true" href="#推荐内容">#</a></h1>
-<h2 id="学习资源">学习资源<a hidden class="anchor" aria-hidden="true" href="#学习资源">#</a></h2>
+<h2 id="推荐内容">推荐内容<a hidden class="anchor" aria-hidden="true" href="#推荐内容">#</a></h2>
+<h3 id="学习资源">学习资源<a hidden class="anchor" aria-hidden="true" href="#学习资源">#</a></h3>
 <p><a href="https://github.com/Callous-0923/agent-study">agent-study</a>: 36 章 AI Agent 全栈课程，从 ReAct 循环、Claude Code 逆向、MCP/A2A 协议到 RAG、DSPy 和生产可观测性，所有章节配套可运行 Python 示例，适合系统补齐 Agent 工程基础。</p>
 <p><a href="https://github.com/rohitg00/ai-engineering-from-scratch">ai-engineering-from-scratch</a>: 面向 AI engineering 的 from-scratch 学习项目，覆盖 LLM、agents、MCP、computer vision、RL、swarm intelligence 等主题，强调从理解到构建再到交付。</p>
 <p><a href="https://github.com/walkinglabs/hands-on-modern-rl">hands-on-modern-rl</a>: An open-source, hands-on curriculum bridging the gap from basic RL concepts to LLM alignment, RLVR, and advanced Agentic systems.</p>
-<h2 id="agent-skills-资源">Agent Skills 资源<a hidden class="anchor" aria-hidden="true" href="#agent-skills-资源">#</a></h2>
+<h3 id="agent-skills-资源">Agent Skills 资源<a hidden class="anchor" aria-hidden="true" href="#agent-skills-资源">#</a></h3>
 <p><a href="https://github.com/Leonxlnx/taste-skill">taste-skill</a>: 面向 Claude Code、Codex 等 coding agents 的 taste-oriented skill，目标是减少泛化、无聊、模板化输出，让 AI 在产品和前端生成中更重视品味与细节。</p>
-<h2 id="agent-基础设施">Agent 基础设施<a hidden class="anchor" aria-hidden="true" href="#agent-基础设施">#</a></h2>
+<h3 id="agent-基础设施">Agent 基础设施<a hidden class="anchor" aria-hidden="true" href="#agent-基础设施">#</a></h3>
 <p><a href="https://github.com/yikart/AiToEarn">AiToEarn</a>: 面向多平台内容自动发布的 Electron + React 工具，支持抖音、快手、视频号、小红书等平台，适合作为 AI 内容生产到分发链路的自动化基础设施参考。</p>
 <p><a href="https://github.com/microsoft/agent-governance-toolkit">agent-governance-toolkit</a>: Microsoft 发布的 AI Agent 治理工具集，覆盖策略执行、zero-trust identity、执行沙箱和可靠性工程，并对齐 OWASP Agentic Top 10 风险。</p>
 <hr>
-<h1 id="影音记录">影音记录<a hidden class="anchor" aria-hidden="true" href="#影音记录">#</a></h1>
-<h2 id="精选歌单">精选歌单<a hidden class="anchor" aria-hidden="true" href="#精选歌单">#</a></h2>
+<h2 id="影音记录">影音记录<a hidden class="anchor" aria-hidden="true" href="#影音记录">#</a></h2>
+<h3 id="精选歌单">精选歌单<a hidden class="anchor" aria-hidden="true" href="#精选歌单">#</a></h3>
 <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/2zRRVkdT9RPKzcWCH5QLTY?utm_source=generator" width="100%" height="450" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-<h2 id="live演出">Live演出<a hidden class="anchor" aria-hidden="true" href="#live演出">#</a></h2>
+<h3 id="live演出">Live演出<a hidden class="anchor" aria-hidden="true" href="#live演出">#</a></h3>
 <p>0503 Kraftwerk HK</p>
 <p>0522 Yoni Maryraz Manchester(band on the wall)</p>
 <p>0523 Jon Onabowu Manchester(band on the wall)</p>
 <p>0526 Simon Phillips London(Ronnie Scott&rsquo;s)</p>
-<h1 id="书阅读摘录">书&amp;阅读摘录<a hidden class="anchor" aria-hidden="true" href="#书阅读摘录">#</a></h1>
-<h2 id="信息的ai时代二我们的重逢httpsmpweixinqqcomstsky4uhsavknvcwreek38gclicktagbar_profilescene294clickpos3465from_safari1"><a href="https://mp.weixin.qq.com/s/TSKy4UHsAvkNVcwrEeK38g?clicktag=bar_profile&scene=294&clickpos=3465&from_safari=1">信息的AI时代（二）——“我们”的重逢</a><a hidden class="anchor" aria-hidden="true" href="#信息的ai时代二我们的重逢httpsmpweixinqqcomstsky4uhsavknvcwreek38gclicktagbar_profilescene294clickpos3465from_safari1">#</a></h2>
+<h2 id="书阅读摘录">书&amp;阅读摘录<a hidden class="anchor" aria-hidden="true" href="#书阅读摘录">#</a></h2>
+<h3 id="信息的ai时代二我们的重逢httpsmpweixinqqcomstsky4uhsavknvcwreek38gclicktagbar_profilescene294clickpos3465from_safari1"><a href="https://mp.weixin.qq.com/s/TSKy4UHsAvkNVcwrEeK38g?clicktag=bar_profile&scene=294&clickpos=3465&from_safari=1">信息的AI时代（二）——“我们”的重逢</a><a hidden class="anchor" aria-hidden="true" href="#信息的ai时代二我们的重逢httpsmpweixinqqcomstsky4uhsavknvcwreek38gclicktagbar_profilescene294clickpos3465from_safari1">#</a></h3>
 <blockquote>
 <p>布尔迪厄说，taste不是个人的，是阶级的。
 …
@@ -534,7 +531,7 @@ TML-Interaction-Small / Interaction Models: Thinking Machines 发布的实时交
 <p>AI会成为工具主义权力的更高级版本：它认识你的部分，然后用这个部分定义你的全部。墙会修得更高、更看不见。
 但AI还有另一条路径，把选择权交回给用户。不是替用户做决定，而是激发用户参与到理解、判断、相遇的过程里来。</p>
 </blockquote>
-<h2 id="当我们谈论-fde-时我们在谈论什么httpsmpweixinqqcomsoqj8yueal7fl1uviy8brng"><a href="https://mp.weixin.qq.com/s/oqJ8yueAL7FL1uVIy8BRNg">当我们谈论 FDE 时，我们在谈论什么？</a><a hidden class="anchor" aria-hidden="true" href="#当我们谈论-fde-时我们在谈论什么httpsmpweixinqqcomsoqj8yueal7fl1uviy8brng">#</a></h2>
+<h3 id="当我们谈论-fde-时我们在谈论什么httpsmpweixinqqcomsoqj8yueal7fl1uviy8brng"><a href="https://mp.weixin.qq.com/s/oqJ8yueAL7FL1uVIy8BRNg">当我们谈论 FDE 时，我们在谈论什么？</a><a hidden class="anchor" aria-hidden="true" href="#当我们谈论-fde-时我们在谈论什么httpsmpweixinqqcomsoqj8yueal7fl1uviy8brng">#</a></h3>
 <blockquote>
 <p>FDE 是嵌入客户环境的工程师，背靠一个平台级产品，通过在现场解决客户的真实问题来发现产品应该长什么样。他的工作产物不属于单一客户，而是回流到平台，成为可服务更多客户的产品能力。</p>
 </blockquote>
@@ -564,7 +561,7 @@ Flybridge 的 Daniel 有一个很精准的说法：把 FDE 想象成一个以人
 <blockquote>
 <p>The next $1T company will be a software company masquerading as a services firm.</p>
 </blockquote>
-<h2 id="独家对话姚顺宇请允许我小疯一下httpsmpweixinqqcomsvy4iintedqfrdr9cffkmha"><a href="https://mp.weixin.qq.com/s/Vy4IINteDQFrdr9cffKMhA">独家对话姚顺宇：请允许我小疯一下</a><a hidden class="anchor" aria-hidden="true" href="#独家对话姚顺宇请允许我小疯一下httpsmpweixinqqcomsvy4iintedqfrdr9cffkmha">#</a></h2>
+<h3 id="独家对话姚顺宇请允许我小疯一下httpsmpweixinqqcomsvy4iintedqfrdr9cffkmha"><a href="https://mp.weixin.qq.com/s/Vy4IINteDQFrdr9cffKMhA">独家对话姚顺宇：请允许我小疯一下</a><a hidden class="anchor" aria-hidden="true" href="#独家对话姚顺宇请允许我小疯一下httpsmpweixinqqcomsvy4iintedqfrdr9cffkmha">#</a></h3>
 <blockquote>
 <p>就越觉得这件事蠢——人这一辈子也没多长，为什么要把自己的时间浪费在伺候老登身上？</p>
 </blockquote>
@@ -581,7 +578,7 @@ Flybridge 的 Daniel 有一个很精准的说法：把 FDE 想象成一个以人
 <p>Idea is cheap。想法是便宜的。
 很多想法，显然所有人都知道。难的是怎么把它变成一个一个小的、可实现的步骤，做出来。</p>
 </blockquote>
-<h2 id="demis-hassabisagi-还缺什么智能体到底行不行下一个科学突破长什么样httpsbaoyuioblogdemis-hassabis-agents-agi-and-the-next-big-scientific-breakthrough"><a href="https://baoyu.io/blog/demis-hassabis-agents-agi-and-the-next-big-scientific-breakthrough">Demis Hassabis：AGI 还缺什么，智能体到底行不行，下一个科学突破长什么样</a><a hidden class="anchor" aria-hidden="true" href="#demis-hassabisagi-还缺什么智能体到底行不行下一个科学突破长什么样httpsbaoyuioblogdemis-hassabis-agents-agi-and-the-next-big-scientific-breakthrough">#</a></h2>
+<h3 id="demis-hassabisagi-还缺什么智能体到底行不行下一个科学突破长什么样httpsbaoyuioblogdemis-hassabis-agents-agi-and-the-next-big-scientific-breakthrough"><a href="https://baoyu.io/blog/demis-hassabis-agents-agi-and-the-next-big-scientific-breakthrough">Demis Hassabis：AGI 还缺什么，智能体到底行不行，下一个科学突破长什么样</a><a hidden class="anchor" aria-hidden="true" href="#demis-hassabisagi-还缺什么智能体到底行不行下一个科学突破长什么样httpsbaoyuioblogdemis-hassabis-agents-agi-and-the-next-big-scientific-breakthrough">#</a></h3>
 <blockquote>
 <p>他列出了三个未解问题：持续学习（continual learning，即模型在部署后持续从新经验中学习的能力）、长程推理、以及记忆的某些方面</p>
 </blockquote>
@@ -598,7 +595,7 @@ Flybridge 的 Daniel 有一个很精准的说法：把 FDE 想象成一个以人
 <blockquote>
 <p>推理可能永远不会真正免费。他引用了杰文斯悖论（Jevons&rsquo; paradox）：当某种资源的使用效率提高时，需求反而会增加，最终消耗掉所有效率收益。</p>
 </blockquote>
-<h2 id="the-next-biggest-moat-in-aihttpsxcomjayagup10status2052870394093408558"><a href="https://x.com/JayaGup10/status/2052870394093408558">The next biggest moat in AI</a><a hidden class="anchor" aria-hidden="true" href="#the-next-biggest-moat-in-aihttpsxcomjayagup10status2052870394093408558">#</a></h2>
+<h3 id="the-next-biggest-moat-in-aihttpsxcomjayagup10status2052870394093408558"><a href="https://x.com/JayaGup10/status/2052870394093408558">The next biggest moat in AI</a><a hidden class="anchor" aria-hidden="true" href="#the-next-biggest-moat-in-aihttpsxcomjayagup10status2052870394093408558">#</a></h3>
 <blockquote>
 <p>The shape of the company itself is becoming the moat.
 <strong>Great companies are organizational inventions</strong></p>
@@ -622,7 +619,7 @@ The best companies in the world do not only compete on category, market, or comp
 <blockquote>
 <p>The old talent market rewarded companies that made people feel chosen. The next one will reward companies built in shapes the old market could not have produced, and the people inside them will become something the old shapes could not have made possible.</p>
 </blockquote>
-<h2 id="most-companies-arent-anywhere-near-ready-for-aihttpsdanielmiesslercomblogmost-companies-arent-ready-for-ai"><a href="https://danielmiessler.com/blog/most-companies-arent-ready-for-ai">Most Companies Aren&rsquo;t Anywhere Near Ready for AI</a><a hidden class="anchor" aria-hidden="true" href="#most-companies-arent-anywhere-near-ready-for-aihttpsdanielmiesslercomblogmost-companies-arent-ready-for-ai">#</a></h2>
+<h3 id="most-companies-arent-anywhere-near-ready-for-aihttpsdanielmiesslercomblogmost-companies-arent-ready-for-ai"><a href="https://danielmiessler.com/blog/most-companies-arent-ready-for-ai">Most Companies Aren&rsquo;t Anywhere Near Ready for AI</a><a hidden class="anchor" aria-hidden="true" href="#most-companies-arent-anywhere-near-ready-for-aihttpsdanielmiesslercomblogmost-companies-arent-ready-for-ai">#</a></h3>
 <blockquote>
 <p>Most of the frustration people have with AI not being able to do what they want is actually them not being able to describe what they want.</p>
 </blockquote>

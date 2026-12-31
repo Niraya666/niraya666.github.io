@@ -18,10 +18,7 @@
       <link>https://niraya666.github.io/monthly/2026-12-monthly/</link>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0800</pubDate>
       <guid>https://niraya666.github.io/monthly/2026-12-monthly/</guid>
-      <description>&lt;h1 id=&#34;值得关注的模型和新技术&#34;&gt;值得关注的模型和新技术&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://openai.com/index/introducing-gpt-6-3-astra/&#34;&gt;GPT-6.3 Astra&lt;/a&gt;: OpenAI 12 月 11 日发布的模型，增强了视觉推理和编程能力，可根据草图搭建网站，也能将 3D 模型转换为二维工程图。&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://api-docs.deepseek.com/news/news261214/&#34;&gt;DeepSeek-V4.1-Flash-1214&lt;/a&gt;: DeepSeek 12 月 14 日更新的 Flash 模型，提升了 Agent 自主执行任务的能力并缩短了任务耗时，&lt;a href=&#34;https://api-docs.deepseek.com/updates/&#34;&gt;官方评测&lt;/a&gt;中使用 Claude Code 在 Terminal-Bench 4.1 上取得 61.1 分。&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://huggingface.co/Qwen/Qwen4-35B-A3B&#34;&gt;Qwen4-35B-A3B&lt;/a&gt;: 通义千问开源的原生多模态 MoE 模型，在 35B 主干之外增加了约 20B 参数的 N-gram 嵌入表，用最近两到三个 token 的组合查表，提取局部上下文信息。&lt;/p&gt;</description>
+      <description>盘点 GPT-6.3 Astra、DeepSeek V4.1 Flash 1214 和 Qwen4，选读 Agent Harness、自主科研与 CAD 建模论文，附本月歌单和阅读摘录。</description>
     </item>
     <item>
       <title>2026-11 月刊</title>
@@ -35,298 +32,141 @@
       <link>https://niraya666.github.io/monthly/2026-10-monthly/</link>
       <pubDate>Thu, 29 Oct 2026 00:00:00 +0800</pubDate>
       <guid>https://niraya666.github.io/monthly/2026-10-monthly/</guid>
-      <description>&lt;h1 id=&#34;值得关注的模型和新技术&#34;&gt;值得关注的模型和新技术&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/deepseek-ai/DeepInfer&#34;&gt;DeepInfer&lt;/a&gt;: DeepSeek 开源的大规模推理框架，面向 DeepSeek-V4.1-Flash 结合优化算子、专家并行、DSpark 投机解码和异步调度，公开版本提供离线推理及规模化服务所需的核心引擎能力&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://api-docs.deepseek.com/news/news261017/&#34;&gt;DeepSeek-V4.1-Flash-1017&lt;/a&gt;: V4.1 Flash 的项目开发能力升级，通过 self-feedback RL 强化从游戏制作到 3D 建模的端到端交付，并减少任务耗时和输出长度；同期开放自研 Search &amp;amp; Fetch API&lt;/p&gt;</description>
+      <description>关注 DeepInfer、DeepSeek V4.1 Flash 和 GitHub Replica，选读智能体审美评估、实体检索与分布式推理研究。</description>
     </item>
     <item>
       <title>2026-09 月刊</title>
       <link>https://niraya666.github.io/monthly/2026-09-monthly/</link>
       <pubDate>Mon, 28 Sep 2026 00:00:00 +0800</pubDate>
       <guid>https://niraya666.github.io/monthly/2026-09-monthly/</guid>
-      <description>&lt;h1 id=&#34;值得关注的模型和新技术&#34;&gt;值得关注的模型和新技术&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://docs.typesafe.ai/introduction&#34;&gt;Jev&lt;/a&gt;: TypeSafe 推出的 System One 决策模型，通过 Choice、Score 和 Noul 三类问题直接返回结构化选择、评分和判断概率，支持在一次调用中对同一状态并行评估多个问题，适用于路由、评估和 Agent 动作选择&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash&#34;&gt;DeepSeek-V4.1-Flash&lt;/a&gt;: 原生支持图文输入的多模态 MoE 模型，支持百万 token 上下文，结合 Causal Encoder-Decoder 架构、Compressed Sparse Attention 2（CSA2）和 FP4 KV cache 压缩，降低长上下文 Agent 工作负载的推理开销&lt;/p&gt;</description>
+      <description>介绍 Jev、DeepSeek V4.1 Flash 与 GPT-6 Astra，讨论推荐系统中的模型评审、多智能体科研与工具接口设计。</description>
     </item>
     <item>
       <title>2026-08 月刊</title>
       <link>https://niraya666.github.io/monthly/2026-08-monthly/</link>
       <pubDate>Sat, 29 Aug 2026 20:00:00 +0800</pubDate>
       <guid>https://niraya666.github.io/monthly/2026-08-monthly/</guid>
-      <description>&lt;h1 id=&#34;值得关注的模型和新技术&#34;&gt;值得关注的模型和新技术&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://api-docs.deepseek.com/news/news260821&#34;&gt;DeepSeek-V4-Flash-Vision-Exp&lt;/a&gt;: DeepSeek 推出的实验性多模态视觉理解模型，纯文本能力与 DeepSeek-V4-Flash 基本持平，但在需要视觉理解的 Agent 任务上有显著提升，目前通过 API 提供&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://huggingface.co/Qwen/Qwen3.8-27B&#34;&gt;Qwen3.8-27B&lt;/a&gt;: Qwen3.8 系列的 27B dense 开放权重模型，原生支持图像与视频理解，具备可调节的 thinking effort 和更强的长周期 Agent 执行能力，原生上下文长度为 262K，可扩展至 1M tokens&lt;/p&gt;</description>
+      <description>关注 DeepSeek 视觉模型、Qwen3.8 和 GLM-5.3-Flash，选读思维链可见性、数据智能体评测和推理服务负载研究。</description>
     </item>
     <item>
       <title>2026-07 月刊</title>
       <link>https://niraya666.github.io/monthly/2026-07-monthly/</link>
       <pubDate>Fri, 31 Jul 2026 20:00:00 +0800</pubDate>
       <guid>https://niraya666.github.io/monthly/2026-07-monthly/</guid>
-      <description>&lt;h1 id=&#34;值得关注的模型和新技术&#34;&gt;值得关注的模型和新技术&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/MoonshotAI/Kimi-K3&#34;&gt;Kimi K3&lt;/a&gt;: Moonshot AI 开源的原生多模态 Agentic 模型，总参数量 2.8T、激活参数 104B，基于 Kimi Delta Attention、Attention Residuals 和高稀疏 MoE 架构，支持 1M token 上下文，面向长程编码、知识工作与复杂推理&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.anthropic.com/news/claude-opus-5&#34;&gt;Claude Opus 5&lt;/a&gt;: Anthropic 面向日常高强度工作的旗舰模型，重点提升长程 Agentic Coding、知识工作、视觉输出以及执行过程中的自我验证与迭代能力，在多项软件工程和计算机操作评测中取得领先结果&lt;/p&gt;</description>
+      <description>梳理 Kimi K3、Claude Opus 5 和 GPT-5.6 Sol，探讨 Agent 如何学习记忆、验证编程结果并将经验转化为技能。</description>
     </item>
     <item>
       <title>2026-06 月刊</title>
       <link>https://niraya666.github.io/monthly/2026-06-monthly/</link>
       <pubDate>Tue, 30 Jun 2026 20:00:00 +0800</pubDate>
       <guid>https://niraya666.github.io/monthly/2026-06-monthly/</guid>
-      <description>&lt;h1 id=&#34;值得关注的模型和新技术&#34;&gt;值得关注的模型和新技术&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.anthropic.com/news/claude-fable-5-mythos-5&#34;&gt;Claude Fable 5&lt;/a&gt;: Anthropic 面向复杂推理、长周期 Agentic 工作和高强度分析任务发布的新一代 Claude 模型，与 Claude Mythos 5 同期推出，重点提升长任务中的规划、执行和结果校验能力。&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://claude.com/blog/introducing-dynamic-workflows-in-claude-code&#34;&gt;Dynamic Workflows in Claude Code&lt;/a&gt;: Claude Code 的动态工作流能力，让 Claude 在运行时生成可复用编排脚本，将大型工程任务拆成数十到数百个并行 subagents，并通过独立复核与收敛机制处理迁移、审计和复杂代码库探索。&lt;/p&gt;</description>
+      <description>关注 Claude Fable 5 和 GLM-5.2，选读离线学习、工作流编译和 Agent Harness 自适应研究，探讨如何验证改进效果。</description>
     </item>
     <item>
       <title>2026-05 月刊</title>
       <link>https://niraya666.github.io/monthly/2026-05-monthly/</link>
       <pubDate>Sun, 31 May 2026 17:00:00 +0800</pubDate>
       <guid>https://niraya666.github.io/monthly/2026-05-monthly/</guid>
-      <description>&lt;h1 id=&#34;值得关注的模型和新技术&#34;&gt;值得关注的模型和新技术&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.anthropic.com/news/claude-opus-4-8&#34;&gt;Claude Opus 4.8&lt;/a&gt;: Anthropic 对 Opus 系列的增量升级，强化编码、Agentic 任务、推理和知识工作表现，并在 Claude Code 中配套 effort control、dynamic workflows 和更低成本的 fast mode，重点改善长任务协作中的判断力、工具调用效率和不确定性标注。&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://thinkingmachines.ai/blog/interaction-models/&#34;&gt;TML-Interaction-Small / Interaction Models&lt;/a&gt;: Thinking Machines 发布的实时交互模型研究预览，采用多流 micro-turn 架构，让模型原生处理音频、视频和文本的连续输入输出，支持打断、并发说话、视觉主动响应和后台模型异步协作。&lt;/p&gt;</description>
+      <description>从 Claude Opus 4.8 和 Claude Code 动态工作流出发，讨论 Agent 的搜索工具选择、上下文记忆和在线记忆机制。</description>
     </item>
     <item>
       <title>2026-04 月刊</title>
       <link>https://niraya666.github.io/monthly/2026-04-%E6%9C%88%E5%88%8A/</link>
       <pubDate>Wed, 29 Apr 2026 08:00:00 +0800</pubDate>
       <guid>https://niraya666.github.io/monthly/2026-04-%E6%9C%88%E5%88%8A/</guid>
-      <description>&lt;h1 id=&#34;值得关注的模型和新技术&#34;&gt;值得关注的模型和新技术&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://api-docs.deepseek.com/news/news260424&#34;&gt;DeepSeek-v4&lt;/a&gt;: 1.6T 总参数 / 49B 活跃参数的 MoE 模型，核心创新是 Hybrid Attention（CSA + HCA）实现 1M 上下文高效处理，配合 mHC 残差连接和 Muon 优化器，后训练阶段采用专家培养与策略蒸馏架构&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://deepmind.google/models/gemma/gemma-4/&#34;&gt;Gemma-4&lt;/a&gt;: Google DeepMind 发布的最新一代开放模型家族，基于 Gemini 3 研究构建，支持文本、图像、音频多模态输入，专为高级推理和 Agentic 工作流设计，提供 E2B、E4B、31B、26B A4B 等多个尺寸&lt;/p&gt;</description>
+      <description>梳理 DeepSeek V4、Gemma 4 和 Kimi Prefill-as-a-Service，选读大模型情绪概念与上下文自主管理研究。</description>
     </item>
     <item>
       <title>2026-03 月刊</title>
       <link>https://niraya666.github.io/monthly/2603_monthly/</link>
       <pubDate>Mon, 30 Mar 2026 15:00:00 +0800</pubDate>
       <guid>https://niraya666.github.io/monthly/2603_monthly/</guid>
-      <description>&lt;h1 id=&#34;值得关注的模型和新技术&#34;&gt;值得关注的模型和新技术&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.minimaxi.com/news/minimax-m27-zh&#34;&gt;MiniMax M2.7&lt;/a&gt;: MiniMax 发布的自研迭代模型，核心创新是模型深度参与自身训练数据的生成与筛选，实现&amp;quot;模型自我进化&amp;quot;的闭环&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://arxiv.org/abs/2603.15031&#34;&gt;Attention Residuals&lt;/a&gt;: Kimi 团队提出的新型残差连接机制，用 softmax attention 替代固定权重累加，解决 Transformer 深层&amp;quot;信息稀释&amp;quot;问题&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-embedding-2/&#34;&gt;Gemini Embedding-002&lt;/a&gt;: Google DeepMind 首个原生多模态 Embedding 模型，将文本、图像、视频、音频统一映射到同一向量空间&lt;/p&gt;</description>
+      <description>关注 MiniMax M2.7、Attention Residuals 和 Gemini Embedding 2，选读 AGENTS.md 效果评估、个性化智能体与推理深度研究。</description>
     </item>
     <item>
       <title>2026-02 月刊</title>
       <link>https://niraya666.github.io/monthly/2602_monthly/</link>
       <pubDate>Sat, 28 Feb 2026 12:00:00 +0800</pubDate>
       <guid>https://niraya666.github.io/monthly/2602_monthly/</guid>
-      <description>&lt;h1 id=&#34;值得关注的模型和新技术&#34;&gt;值得关注的模型和新技术&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.anthropic.com/news/claude-opus-4-6&#34;&gt;Claude Opus 4.6&lt;/a&gt;: Anthropic 最强模型升级，改进编码能力与长程 Agentic 任务规划，首次在 Opus 级别提供 1M token 上下文窗口(beta)，在 Terminal-Bench 2.0 和 Humanity&amp;rsquo;s Last Exam 上取得 SOTA 成绩&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://code.claude.com/docs/en/agent-teams&#34;&gt;Claude Code Agent Teams&lt;/a&gt;: Claude Code 的多智能体协作功能，支持 Team lead 协调多个独立运行的 teammate 会话并行工作，teammates 可通过共享任务列表自协调并直接通信，适用于代码审查、多假设并行探索等任务&lt;/p&gt;</description>
+      <description>介绍 Claude Opus 4.6、Agent Teams 和 GPT-5.3-Codex，讨论 AI 对技能形成的影响与长上下文中的记忆控制。</description>
     </item>
     <item>
       <title>2026-01 月刊</title>
       <link>https://niraya666.github.io/monthly/2026-01-%E6%9C%88%E5%88%8A/</link>
       <pubDate>Sat, 31 Jan 2026 15:00:00 +0800</pubDate>
       <guid>https://niraya666.github.io/monthly/2026-01-%E6%9C%88%E5%88%8A/</guid>
-      <description>&lt;h1 id=&#34;值得关注的模型和新技术&#34;&gt;值得关注的模型和新技术&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://huggingface.co/deepseek-ai/DeepSeek-OCR-2&#34;&gt;DeepSeek-OCR-2&lt;/a&gt;: 3B参数的视觉文档理解模型，核心创新是 Visual Causal Flow 和 DeepEncoder V2，能够动态重排序视觉token，实现更类人的视觉编码&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://qwen.ai/blog?id=qwen3-vl-embedding&#34;&gt;Qwen3-VL-Embedding&lt;/a&gt;: 基于Qwen3-VL的多模态检索框架，包含Embedding模型（负责初阶段高效召回）和Reranker模型（负责二阶段精细重排序），采用多阶段训练范式&lt;/p&gt;</description>
+      <description>梳理 DeepSeek-OCR 2、Qwen3-VL-Embedding 和 Kimi K2.5，选读智能体文件系统、长短期记忆和程序性记忆研究。</description>
     </item>
     <item>
       <title>2025-12 月刊</title>
       <link>https://niraya666.github.io/monthly/2025-12-%E6%9C%88%E5%88%8A/</link>
       <pubDate>Tue, 30 Dec 2025 20:05:00 +0800</pubDate>
       <guid>https://niraya666.github.io/monthly/2025-12-%E6%9C%88%E5%88%8A/</guid>
-      <description>&lt;h1 id=&#34;值得关注的模型和新技术&#34;&gt;值得关注的模型和新技术&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://huggingface.co/deepseek-ai/DeepSeek-V3.2/blob/main/assets/paper.pdf&#34;&gt;DeepSeek-V3.2&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://huggingface.co/Qwen/Qwen-Image-Layered&#34;&gt;Qwen/Qwen-Image-Layered&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://huggingface.co/zai-org/GLM-4.7&#34;&gt;zai-org/GLM-4.7&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://huggingface.co/MiniMaxAI/MiniMax-M2.1&#34;&gt;MiniMaxAI/MiniMax-M2.1&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://huggingface.co/jinaai/jina-vlm&#34;&gt;Jina-VLM&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ai.meta.com/blog/sam-audio/&#34;&gt;SAM Audio&lt;/a&gt;&lt;/p&gt;
-&lt;h1 id=&#34;值得关注的开源项目&#34;&gt;值得关注的开源项目&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/BehiSecc/awesome-claude-skills&#34;&gt;Awesome Claude Skills&lt;/a&gt;: A curated list of Claude Skills.&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/perstarkse/minne&#34;&gt;Minne&lt;/a&gt;: a read-it-later &amp;amp; personal knowledge management solution&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/onebirdrocks/ebook-mcp?tab=readme-ov-file&#34;&gt;Ebook-MCP&lt;/a&gt;: A MCP server that supports mainstream eBook formats including EPUB, PDF and more. Simplify your eBook user experience with LLM.&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/datawhalechina/vibe-vibe&#34;&gt;vibe-vibe&lt;/a&gt;: 首个系统化 Vibe Coding 开源教程&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/datajuicer/data-juicer&#34;&gt;data-juicer&lt;/a&gt;: Data processing for and with foundation models&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/Chen-zexi/open-ptc-agent&#34;&gt;open-ptc-agent&lt;/a&gt;: An open source implementation of code execution with MCP (Programatic Tool Calling)&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering&#34;&gt;Agent-Skills-for-Context-Engineering&lt;/a&gt;: A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems.&lt;/p&gt;
-&lt;h1 id=&#34;值得关注的研究和论文&#34;&gt;值得关注的研究和论文&lt;/h1&gt;
-&lt;h2 id=&#34;deepseek-v32&#34;&gt;DeepSeek V3.2&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;DeepSeek稀疏注意力（DSA）&lt;/li&gt;
-&lt;li&gt;RL协议&lt;/li&gt;
-&lt;li&gt;Agent任务合成流水线&lt;/li&gt;
-&lt;li&gt;DeepSeek-V3.2-Speciale： 放宽了长度限制，推理能力增强&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;DSA&lt;/strong&gt;&lt;/p&gt;</description>
+      <description>关注 DeepSeek V3.2、Qwen-Image-Layered 和 GLM-4.7，讨论深度研究智能体的实用性与 Evo-Memory 的记忆评估方法。</description>
     </item>
     <item>
       <title>2025-11 月刊</title>
       <link>https://niraya666.github.io/monthly/2025-11%E6%9C%88%E5%88%8A/</link>
       <pubDate>Sun, 30 Nov 2025 15:25:00 +0800</pubDate>
       <guid>https://niraya666.github.io/monthly/2025-11%E6%9C%88%E5%88%8A/</guid>
-      <description>&lt;h1 id=&#34;值得关注的模型和新技术&#34;&gt;值得关注的模型和新技术&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://deepmind.google/models/gemini/&#34;&gt;Gemini 3&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ai.meta.com/sam3/&#34;&gt;SAM 3&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://moonshotai.github.io/Kimi-K2/thinking.html&#34;&gt;Kimi-K2-Thinking&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://arxiv.org/pdf/2510.26692&#34;&gt;KIMI LINEAR&lt;/a&gt;&lt;/p&gt;
-&lt;h1 id=&#34;值得关注的开源项目&#34;&gt;值得关注的开源项目&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/ucbepic/docetl&#34;&gt;DocETL&lt;/a&gt;: A system for agentic LLM-powered data processing and ETL&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/ghuntley/how-to-build-a-coding-agent&#34;&gt;how-to-build-a-coding-agent&lt;/a&gt;: A workshop that teaches you how to build your own coding agent. Similar to Roo code, Cline, Amp, Cursor, Windsurf or OpenCode.&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/karpathy/reader3&#34;&gt;reader 3&lt;/a&gt;: Quick illustration of how one can easily read books together with LLMs.&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.datocms-assets.com/64837/1763662397-1763646865-olmo_3_technical_report-1.pdf&#34;&gt;Olmo 3&lt;/a&gt;： 不仅发布模型，还发布了用于构建模型的所有数据（Dolma 3）、代码、训练日志和中间检查点&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://research.nvidia.com/labs/adlr/MF/&#34;&gt;Music Flamingo: Scaling Music Understanding in Audio Language Models&lt;/a&gt;
-&lt;a href=&#34;https://github.com/K-Dense-AI/claude-scientific-skills&#34;&gt;Claude Scientific Skills&lt;/a&gt;：A set of ready to use scientific skills for Claude&lt;/p&gt;</description>
+      <description>回顾 Gemini 3、SAM 3 和 Kimi K2 Thinking，选读 AgentFold 的上下文管理、训练与推理偏差及深度研究相关论文。</description>
     </item>
     <item>
       <title>2025-10 月刊</title>
       <link>https://niraya666.github.io/monthly/2025-10-%E6%9C%88%E5%88%8A/</link>
       <pubDate>Fri, 31 Oct 2025 20:25:00 +0800</pubDate>
       <guid>https://niraya666.github.io/monthly/2025-10-%E6%9C%88%E5%88%8A/</guid>
-      <description>&lt;h1 id=&#34;值得关注的模型和新技术&#34;&gt;值得关注的模型和新技术&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://openai.com/zh-Hans-CN/index/sora-2/&#34;&gt;OpenAI-Sora&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.anthropic.com/news/skills&#34;&gt;Anthropic introduced Agent Skills&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://arxiv.org/html/2510.18234v1&#34;&gt;DeepSeek-OCR&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://huggingface.co/MiniMaxAI/MiniMax-M2&#34;&gt;MiniMaxAI/MiniMax-M2&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://huggingface.co/zai-org/GLM-4.6&#34;&gt;zai-org/GLM-4.6&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://openai.com/zh-Hans-CN/index/introducing-chatgpt-atlas/&#34;&gt;ChatGPT Atlas&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OCR-VL系列：&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://huggingface.co/PaddlePaddle/PaddleOCR-VL&#34;&gt;PaddlePaddle/PaddleOCR-VL&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://huggingface.co/allenai/olmOCR-2-7B-1025&#34;&gt;allenai/olmOCR-2-7B-1025&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://huggingface.co/datalab-to/chandra&#34;&gt;datalab-to/chandra&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://huggingface.co/lightonai/LightOnOCR-1B-1025&#34;&gt;lightonai/LightOnOCR-1B-1025&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://huggingface.co/nanonets/Nanonets-OCR2-3B&#34;&gt;nanonets/Nanonets-OCR2-3B&lt;/a&gt;&lt;/p&gt;
-&lt;h1 id=&#34;值得关注的开源项目&#34;&gt;值得关注的开源项目&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/volcengine/MineContext&#34;&gt;MineContext&lt;/a&gt;： MineContext is your proactive context-aware AI partner（Context-Engineering+ChatGPT Pulse）&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/ruc-datalab/DeepAnalyze&#34;&gt;DeepAnalyze&lt;/a&gt;: agentic LLM for autonomous data science.&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/SalesforceAIResearch/enterprise-deep-research&#34;&gt;Enterprise Deep Research&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/Pokee-AI/PokeeResearchOSS&#34;&gt;PokeeResearch-7B Agent&lt;/a&gt;: Pokee Deep Research Model Open Source Repo&lt;/p&gt;
-&lt;h1 id=&#34;值得关注的研究和论文&#34;&gt;值得关注的研究和论文&lt;/h1&gt;
-&lt;h2 id=&#34;reasoningbank-scaling-agent-self-evolving-with-reasoning-memory&#34;&gt;&lt;strong&gt;ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory&lt;/strong&gt;&lt;/h2&gt;
-&lt;p&gt;arXiv:&lt;a href=&#34;https://arxiv.org/abs/2509.25140&#34;&gt;2509.25140&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;ReasoningBank： 从成功与失败经验中提炼可迁移推理策略的记忆框架&lt;/p&gt;</description>
+      <description>介绍 Sora、Agent Skills 与 DeepSeek-OCR，结合 ReasoningBank 和 ReSum 探讨智能体如何积累经验、管理长任务上下文。</description>
     </item>
     <item>
       <title>2025-09 月刊</title>
       <link>https://niraya666.github.io/monthly/2025-09-%E6%9C%88%E5%88%8A/</link>
       <pubDate>Sun, 28 Sep 2025 20:00:00 +0800</pubDate>
       <guid>https://niraya666.github.io/monthly/2025-09-%E6%9C%88%E5%88%8A/</guid>
-      <description>&lt;h1 id=&#34;值得关注的模型和新技术&#34;&gt;值得关注的模型和新技术&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://qwen.ai/blog?id=99f0335c4ad9ff6153e517418d48535ab6d8afef&amp;from=research.latest-advancements-list&#34;&gt;&lt;strong&gt;Qwen3-VL&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://qwen.ai/blog?id=f0bbad0677edf58ba93d80a1e12ce458f7a80548&amp;from=research.research-list&#34;&gt;Qwen3Guard&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://tongyi-agent.github.io/zh/blog/introducing-tongyi-deep-research/&#34;&gt;tongyi-deep-research&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://developers.googleblog.com/en/introducing-embeddinggemma/&#34;&gt;EmbeddingGemma&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/facebookresearch/cwm&#34;&gt;Code World Model (CWM)&lt;/a&gt;&lt;/p&gt;
-&lt;h1 id=&#34;值得关注的开源项目&#34;&gt;值得关注的开源项目&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://huggingface.co/spaces/HuggingFaceM4/FineVision&#34;&gt;FineVision:Open Data Is All You Need&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/WECENG/ticket-purchase&#34;&gt;大麦抢票脚本&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/emcie-co/parlant&#34;&gt;Parlant&lt;/a&gt;: LLM agents built for control. Designed for real-world use.&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/Cranot/claude-code-guide&#34;&gt;Claude Code Comprehensive Guide&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/JerryZLiu/Dayflow&#34;&gt;Dayflow&lt;/a&gt;: Turns your screen activity into a clean timeline with AI summaries and distraction highlights.&lt;/p&gt;
-&lt;h1 id=&#34;值得关注的研究和论文&#34;&gt;值得关注的研究和论文&lt;/h1&gt;
-&lt;h2 id=&#34;mirage-scaling-test-time-inference-with-parallel-graph-retrieval-augmented-reasoning-chains&#34;&gt;MIRAGE: Scaling Test-Time Inference with Parallel Graph-Retrieval-Augmented Reasoning Chains&lt;/h2&gt;
-&lt;p&gt;arXiv:&lt;a href=&#34;https://arxiv.org/abs/2508.18260&#34;&gt;2508.18260&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;提出了**Parallel Multi-chain Inference，**将一个复杂问题分解成多个子问题，为每个子问题启动一个独立的、并行的推理链&lt;/p&gt;
-&lt;p&gt;提出了**Adaptive Graph-based Retrieval，**与一个结构化的医学知识图谱进行交互，在推理过程中，模型可以动态地通过邻居节点扩展、多跳路径遍历等方式探索知识图谱中的实体关系和层次结构&lt;/p&gt;</description>
+      <description>关注 Qwen3-VL 和通义深度研究，选读模型幻觉、向量检索的理论局限与并行推理相关论文。</description>
     </item>
     <item>
       <title>2025-08 月刊</title>
       <link>https://niraya666.github.io/monthly/2025-08-%E6%9C%88%E5%88%8A/</link>
       <pubDate>Sat, 30 Aug 2025 15:00:00 +0800</pubDate>
       <guid>https://niraya666.github.io/monthly/2025-08-%E6%9C%88%E5%88%8A/</guid>
-      <description>&lt;h1 id=&#34;值得关注的模型和新技术&#34;&gt;值得关注的模型和新技术&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://nanobanana.ai/&#34;&gt;nano-banana&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://openai.com/zh-Hans-CN/gpt-5/&#34;&gt;GPT-5&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://deepmind.google/discover/blog/genie-3-a-new-frontier-for-world-models/&#34;&gt;Genie 3: A new frontier for world models&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.anthropic.com/news/claude-opus-4-1&#34;&gt;Claude Opus 4.1&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://qwenlm.github.io/zh/blog/qwen-image/&#34;&gt;Qwen-Image&lt;/a&gt;&lt;/p&gt;
-&lt;h1 id=&#34;值得关注的开源项目&#34;&gt;值得关注的开源项目&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/google/langextract&#34;&gt;LangExtract&lt;/a&gt;： A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/vikiboss/60s&#34;&gt;60s API&lt;/a&gt;： 一系列 高质量、开源、可靠、全球 CDN 加速 的开放 API 集合&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/enescingoz/awesome-n8n-templates&#34;&gt;n8n_automations&lt;/a&gt;：This repository contains a collection of n8n automation templates sourced from the internet.&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/zaidmukaddam/scira?tab=readme-ov-file&#34;&gt;Scira&lt;/a&gt;: a minimalistic AI-powered search engine&lt;/p&gt;
-&lt;h1 id=&#34;值得关注的研究和论文&#34;&gt;值得关注的研究和论文&lt;/h1&gt;
-&lt;h2 id=&#34;gepa-reflective-prompt-evolution-can-outperform-reinforcement-learning&#34;&gt;&lt;strong&gt;GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning&lt;/strong&gt;&lt;/h2&gt;
-&lt;p&gt;arXiv:&lt;a href=&#34;https://arxiv.org/abs/2507.19457&#34;&gt;2507.19457&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;GEPA（Genetic-Pareto）算法的创新点在于它将&lt;strong&gt;遗传算法（Genetic Algorithm）&lt;/strong&gt;、&lt;strong&gt;自然语言反思（Natural Language Reflection）&lt;/strong&gt; 和 &lt;strong&gt;帕累托最优选择（Pareto-based Selection）&lt;/strong&gt; 三者巧妙地结合起来，用于优化复合AI系统的prompt&lt;/p&gt;</description>
+      <description>整理 GPT-5、Genie 3 和图像生成模型的更新，选读 GEPA 提示词优化、组序列策略优化与多模态长期记忆研究。</description>
     </item>
     <item>
       <title>2025-07 月刊</title>
       <link>https://niraya666.github.io/monthly/2025-07-%E6%9C%88%E5%88%8A/</link>
       <pubDate>Wed, 30 Jul 2025 14:00:00 +0800</pubDate>
       <guid>https://niraya666.github.io/monthly/2025-07-%E6%9C%88%E5%88%8A/</guid>
-      <description>&lt;h1 id=&#34;值得关注的模型和新技术&#34;&gt;值得关注的模型和新技术&lt;/h1&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&#34;https://qwenlm.github.io/zh/blog/qwen3-coder/&#34;&gt;Qwen3-Coder&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507&#34;&gt;Qwen3-235B-A22B 更新&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://moonshotai.github.io/Kimi-K2/&#34;&gt;Kimi K2&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://github.com/stepfun-ai/Step3&#34;&gt;Step3&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://z.ai/blog/glm-4.5&#34;&gt;GLM4.5&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h1 id=&#34;值得关注的开源项目&#34;&gt;值得关注的开源项目&lt;/h1&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&#34;https://github.com/coze-dev/coze-studio&#34;&gt;Coze-studio&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://github.com/boson-ai/higgs-audio&#34;&gt;Higgs Audio V2&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://github.com/LibreScore/dl-librescore&#34;&gt;dl-librescore&lt;/a&gt;：Download sheet music&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://github.com/iamgio/quarkdown&#34;&gt;quarkdown&lt;/a&gt;: 基于 Markdown 的排版系统，但支持的内容更多&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h1 id=&#34;值得关注的研究和论文&#34;&gt;值得关注的研究和论文&lt;/h1&gt;
-&lt;h2 id=&#34;agentic-retrieval-augmented-generation-for-personalized-recommendation&#34;&gt;Agentic Retrieval Augmented Generation for Personalized Recommendation&lt;/h2&gt;
-&lt;p&gt;arXiv:&lt;a href=&#34;https://www.arxiv.org/abs/2506.21931&#34;&gt;2506.21931&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;基于RAG的推荐系统中的两大核心问题:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;静态和简单的检索机制&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;对用户意图的理解不足&lt;/strong&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;创新点&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;ARAG (Agentic Retrieval-Augmented Generation)&lt;/strong&gt; 的框架，其核心是将&lt;strong&gt;多智能体（Multi-Agent）协作机制&lt;/strong&gt;引入到RAG的推荐流程中&lt;/p&gt;</description>
+      <description>结合 Manus 的实践讨论 Agent 上下文工程，选读个性化推荐、动态分块和推理关键步骤的研究。</description>
     </item>
     <item>
       <title>2025-06 月刊</title>
       <link>https://niraya666.github.io/monthly/2025-06-%E6%9C%88%E5%88%8A/</link>
       <pubDate>Mon, 30 Jun 2025 20:00:00 +0800</pubDate>
       <guid>https://niraya666.github.io/monthly/2025-06-%E6%9C%88%E5%88%8A/</guid>
-      <description>&lt;h1 id=&#34;值得关注的模型和新技术&#34;&gt;值得关注的模型和新技术&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.minimaxi.com/news/minimaxm1&#34;&gt;MiniMax-M1&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://qwenlm.github.io/zh/blog/qwen-vlo/&#34;&gt;Qwen VLo: 从“看懂”世界到“描绘”世界&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://moonshotai.github.io/Kimi-Researcher/&#34;&gt;Kimi-Researcher&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.cursor.com/en/changelog/1-0&#34;&gt;Cursor 1.0&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;一些embedding 基座模型更新&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://qwenlm.github.io/zh/blog/qwen3-embedding/&#34;&gt;Qwen3 Embedding&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://huggingface.co/jinaai/jina-embeddings-v4&#34;&gt;jinaai/jina-embeddings-v4&lt;/a&gt;&lt;/p&gt;
-&lt;h1 id=&#34;值得关注的研究和论文&#34;&gt;值得关注的研究和论文&lt;/h1&gt;
-&lt;h2 id=&#34;qwenlong-l1-towards-long-context-large-reasoning-models-with-reinforcement-learning&#34;&gt;&lt;strong&gt;QwenLong-L1: Towards Long-Context Large Reasoning Models with Reinforcement Learning&lt;/strong&gt;&lt;/h2&gt;
-&lt;p&gt;arXiv:&lt;a href=&#34;https://www.arxiv.org/abs/2505.17667&#34;&gt;2505.17667&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;使用RL提升LM的上下文长度&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;QWEN LONG-L1 框架设计&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Progressive Context Scaling：&lt;/strong&gt; 通过curriculum-based 逐步增加训练上下文长度，使模型平滑从短上下文迁移到长上下文，有效应对训练不稳定、熵塌陷等优化问题&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Curriculum-Guided Phased RL + Difficulty-Aware Retrospective Sampling：&lt;/strong&gt; 先SFT获得初始策略，然后分阶段RL，每阶段聚焦不同长度，利用难例回溯采样强化对困难样本的探索与适应&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Hybrid Reward：&lt;/strong&gt; 将“规则型（精确字符串比对）”奖励和“LLM-as-a-judge语义一致性”相结合&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;GRPO/DAPO&lt;/strong&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;三阶段训练流程&lt;/strong&gt;&lt;/p&gt;</description>
+      <description>从 MiniMax-M1 和 Kimi-Researcher 出发，选读长上下文推理、语言模型记忆、强化预训练与 TableRAG 相关研究。</description>
     </item>
     <item>
       <title>2025-05 月刊</title>
       <link>https://niraya666.github.io/monthly/2025-05-%E6%9C%88%E5%88%8A/</link>
       <pubDate>Fri, 30 May 2025 14:00:00 +0800</pubDate>
       <guid>https://niraya666.github.io/monthly/2025-05-%E6%9C%88%E5%88%8A/</guid>
-      <description>&lt;h1 id=&#34;值得关注的模型和新技术&#34;&gt;值得关注的模型和新技术&lt;/h1&gt;
-&lt;h2 id=&#34;google-2025-io-大会&#34;&gt;Google 2025 I/O 大会：&lt;/h2&gt;
-&lt;p&gt;&lt;a href=&#34;https://blog.google/technology/developers/google-io-2025-collection/&#34;&gt;I/O 2025&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google在2025年I/O大会上全面展示了AI的最新进展和深度整合战略，涵盖基础模型迭代（如Gemini 2.5、Gemini Diffusion、Gemma 3n、Veo 3和Imagen 4）及多模态创新&lt;/p&gt;
-&lt;h2 id=&#34;openai-codex&#34;&gt;OpenAI codex&lt;/h2&gt;
-&lt;p&gt;&lt;a href=&#34;https://openai.com/index/introducing-codex/&#34;&gt;Introducing Codex&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenAI 于 2025年5月16日推出了 Codex 软件工程代理及其驱动模型 codex-1 和 codex-mini-latest，专注提升软件开发的自动化与效率。codex-1 基于 o3 模型，优化并行处理、多轮测试和复杂项目支持，擅长代码生成、Bug 修复等任务；codex-mini-latest 则主打低延迟，适合快速命令行操作。Codex 平台通过云端隔离沙箱，安全模拟真实开发环境，自动化完成如重构、测试编写等任务，支持细致行为定制。&lt;/p&gt;</description>
+      <description>回顾 Google I/O、OpenAI Codex、Claude 4 和 DeepSeek-R1-0528，整理从软件工程转向 AI 工程的学习资源。</description>
     </item>
     <item>
       <title>2025-04 月刊</title>
       <link>https://niraya666.github.io/monthly/2025-04-%E6%9C%88%E5%88%8A/</link>
       <pubDate>Mon, 28 Apr 2025 19:00:00 +0800</pubDate>
       <guid>https://niraya666.github.io/monthly/2025-04-%E6%9C%88%E5%88%8A/</guid>
-      <description>&lt;h1 id=&#34;值得关注的模型和新技术&#34;&gt;值得关注的模型和新技术&lt;/h1&gt;
-&lt;h2 id=&#34;openai-更新系列模型&#34;&gt;OpenAI 更新系列模型&lt;/h2&gt;
-&lt;p&gt;发布了多款新一代AI模型，包括o3、o4-mini、GPT-4.1及其mini和nano版本。这些模型在推理能力、成本效益和多模态处理等方面实现了提升。o3专注于复杂推理和工具使用，已在ChatGPT Plus等产品中取代前代模型。o4-mini则以高性价比和多模态能力为亮点。GPT-4.1系列主打超长上下文和高效编码，mini和nano版本进一步降低成本和延迟。&lt;/p&gt;</description>
+      <description>梳理 GPT-4.1、o3、o4-mini、Kimi-VL 和 Qwen3 的更新，介绍 A2A 协议如何连接不同的智能体。</description>
     </item>
     <item>
       <title>2025-03 月刊</title>
       <link>https://niraya666.github.io/monthly/2025-03-%E6%9C%88%E5%88%8A/</link>
       <pubDate>Sat, 29 Mar 2025 17:00:00 +0800</pubDate>
       <guid>https://niraya666.github.io/monthly/2025-03-%E6%9C%88%E5%88%8A/</guid>
-      <description>&lt;h1 id=&#34;值得关注的模型和新技术&#34;&gt;值得关注的模型和新技术&lt;/h1&gt;
-&lt;h2 id=&#34;deepseek-v3-0324&#34;&gt;DeepSeek V3 0324&lt;/h2&gt;
+      <description>&lt;h2 id=&#34;值得关注的模型和新技术&#34;&gt;值得关注的模型和新技术&lt;/h2&gt;
+&lt;h3 id=&#34;deepseek-v3-0324&#34;&gt;DeepSeek V3 0324&lt;/h3&gt;
 &lt;p&gt;DeepSeek V3模型的更新版本；在多个基准测试中表现出色，整体表现接近领先的闭源模型如Claude Sonnet 3.5（但价格便宜很多）；针对多项能力做了针对性提升，如function calling，推理能力，前端代码能力等。更新版本在DeepSeek的官方网站、移动应用可体验。&lt;/p&gt;</description>
     </item>
     <item>
@@ -334,26 +174,21 @@
       <link>https://niraya666.github.io/monthly/2025-02-%E6%9C%88%E5%88%8A/</link>
       <pubDate>Fri, 28 Feb 2025 11:00:00 +0800</pubDate>
       <guid>https://niraya666.github.io/monthly/2025-02-%E6%9C%88%E5%88%8A/</guid>
-      <description>&lt;h1 id=&#34;值得关注的模型和新技术&#34;&gt;值得关注的模型和新技术&lt;/h1&gt;
-&lt;h2 id=&#34;o3-mini&#34;&gt;o3-mini&lt;/h2&gt;
-&lt;p&gt;OpenAI o3-mini 是一款高效且成本优化的推理模型，专为科学（Science）、技术（Technology）、工程（Engineering）和数学（Mathematics）（STEM）领域优化。它在数学、编程和科学推理方面表现出色，能够在 AIME 2024 和 GPQA 等基准测试中达到或超过 OpenAI o1 的水平。o3-mini 具备三种推理模式（低、中、高），可根据需求在速度和准确性之间进行权衡。此外，它支持函数调用、结构化输出和视觉任务。相比 o1-mini，o3-mini 的响应速度提高了 24%，平均响应时间为 7.7 秒。它的上下文窗口为 200k tokens，输入成本为每百万 tokens 1.10 美元，输出成本为 4.40 美元。&lt;/p&gt;</description>
+      <description>对比 o3-mini、QwQ-Max、Claude 3.7 Sonnet 与 Grok 3，看看推理模型如何走进编程工作流。</description>
     </item>
     <item>
       <title>2025-01 月刊</title>
       <link>https://niraya666.github.io/monthly/2025-01-%E6%9C%88%E5%88%8A/</link>
       <pubDate>Mon, 27 Jan 2025 18:00:00 +0800</pubDate>
       <guid>https://niraya666.github.io/monthly/2025-01-%E6%9C%88%E5%88%8A/</guid>
-      <description>&lt;h1 id=&#34;值得关注的新模型&#34;&gt;值得关注的新模型&lt;/h1&gt;
-&lt;h2 id=&#34;deepseek-r1&#34;&gt;Deepseek R1&lt;/h2&gt;
-&lt;p&gt;DeepSeek R1通过&lt;strong&gt;纯强化学习（RL）框架&lt;/strong&gt;实现了推理能力的突破，首次验证了无需依赖传统监督微调（SFT）或蒙特卡洛树搜索（MCTS）等复杂方法，仅通过两阶段RL优化即可显著提升模型逻辑推理性能。其综合能力直接对标OpenAI的o1模型，在数学（MATH-500达97.3%）、代码生成等核心指标上实现部分超越，同时&lt;strong&gt;全面开源模型权重、训练技术文档及6个蒸馏版本（1.5B-70B）&lt;/strong&gt;，使开发者可灵活适配不同算力场景。尤为引人注目的是，该模型在训练中展现出&lt;strong&gt;自发反思与多步骤验证能力&lt;/strong&gt;，研究者观察到其通过内部反馈机制主动修正推理路径的“顿悟时刻”，揭示了AI系统自我优化的新可能。此外，其研发成本仅为560万美元（基于2048块H800 GPU），相比同类模型降低1-2个数量级。&lt;/p&gt;</description>
+      <description>从 DeepSeek R1 到 Kimi K1，回顾推理模型的进展，整理 Qwen2.5-Max、Qwen2.5-VL 和 Phi-4 技术报告的要点。</description>
     </item>
     <item>
       <title>关于月刊的诞生</title>
       <link>https://niraya666.github.io/monthly/readme/</link>
       <pubDate>Thu, 09 Jan 2025 17:00:00 +0800</pubDate>
       <guid>https://niraya666.github.io/monthly/readme/</guid>
-      <description>&lt;p&gt;这份月刊最初只是我的个人知识管理实验。过去一年里，我逐渐养成了每月底整理收藏夹的习惯——清理read-it-later 软件中里积压的链接，归档散落在各个平台的技术文章，把零碎的信息重新分类到Notion笔记中。&lt;/p&gt;
-&lt;p&gt;面对每天涌现的新模型、论文和开源项目，这种月度整理成了对抗信息焦虑的锚点。与其被FOMO（错失恐惧症）驱使着追逐每个热点，不如让内容先经历时间筛选。留在月刊里的，通常是经过两周沉淀后仍值得反复阅读的内容。&lt;/p&gt;</description>
+      <description>从每月清理稍后阅读列表到公开写作，记录这份 AI 月刊的由来，以及我如何筛选值得反复阅读的模型、论文和开源项目。</description>
     </item>
   </channel>
 </rss>

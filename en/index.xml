@@ -32,28 +32,28 @@
       <link>https://niraya666.github.io/en/posts/agent-eval-guide-03/</link>
       <pubDate>Wed, 05 Aug 2026 12:00:00 +0800</pubDate>
       <guid>https://niraya666.github.io/en/posts/agent-eval-guide-03/</guid>
-      <description>Part three of the Agent Eval Practical Guide series: a deep comparison of three scoring approaches — Code-based Evaluators, LLM-as-a-Judge, and Human Evaluation — their applicable scenarios, selection criteria, common pitfalls, and how evaluators themselves should be calibrated.</description>
+      <description>Compare code-based graders, LLM judges and human evaluation. Learn when to use each approach and how to calibrate agent evaluators.</description>
     </item>
     <item>
       <title>Agent Eval Practical Guide 02: How to Build an Eval Set</title>
       <link>https://niraya666.github.io/en/posts/agent-eval-guide-02/</link>
       <pubDate>Fri, 17 Jul 2026 12:00:00 +0800</pubDate>
       <guid>https://niraya666.github.io/en/posts/agent-eval-guide-02/</guid>
-      <description>Building an eval set is more than collecting queries — every case needs explicit success criteria, world state, trajectory anchors, and metadata to enable stable scoring and regression testing.</description>
+      <description>Build agent evaluation sets with explicit success criteria, initial world state, trajectory checkpoints and metadata for regression testing.</description>
     </item>
     <item>
       <title>Agent Eval Practical Guide 01: The More Complex the System, the More Evaluation Must Come First</title>
       <link>https://niraya666.github.io/en/posts/agent-eval-guide-01/</link>
       <pubDate>Mon, 13 Jul 2026 12:00:00 +0800</pubDate>
       <guid>https://niraya666.github.io/en/posts/agent-eval-guide-01/</guid>
-      <description>The opening piece of the Agent Eval Practical Guide series: why LLM system evaluation is statistical rather than deterministic, why evaluation must precede optimization, and how human judgment is embedded into automated systems through the evaluation framework.</description>
+      <description>Learn why agent evaluation comes before optimization and how to build a fast feedback loop that turns human judgment into repeatable tests.</description>
     </item>
     <item>
       <title>Beyond SOTA: What Agent-Memory Benchmarks Actually Measure — and What They Miss</title>
       <link>https://niraya666.github.io/en/posts/agent-memory-benchmark-summary/</link>
       <pubDate>Thu, 09 Jul 2026 19:03:00 +0800</pubDate>
       <guid>https://niraya666.github.io/en/posts/agent-memory-benchmark-summary/</guid>
-      <description>A comprehensive survey of agent-memory benchmarks: from LoCoMo and LongMemEval to PersonaMem, covering evaluation methodology, metrics, and data synthesis pipelines across conversational memory, user profiling, and multimodal memory.</description>
+      <description>Compare LoCoMo, LongMemEval and PersonaMem across memory tasks, scoring methods and data generation for conversational and multimodal agents.</description>
     </item>
     <item>
       <title>The Hardest Part of AI Transformation Isn&#39;t AI — It&#39;s the Dirty Work Nobody Wants to Do</title>
